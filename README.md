@@ -8,6 +8,7 @@ The game only came with the player's half: it has no server you can run. This is
 It's reversed from the games code using Ghidra with Claude & the Wiki
 
 IT'S UNFINISHED WITH A LOT OF BUGS HOWEVER, THE GAME IS FULLY PLAYABLE
+I ENDORSE ANYONE TO CONTINUE THIS BIG PROJECT AS I'M STOPPING HERE WITH A LOT OF THE GROUNDWORK DONE
 
 - **Only on your PC.** It talks to `127.0.0.1` and sends nothing to the internet.
 - **Joined from the game's own menu**, under **Play, Community, Local**.
