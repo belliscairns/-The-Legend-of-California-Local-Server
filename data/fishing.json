@@ -1,0 +1,2616 @@
+{
+ "about": "Fishing, READ from the game's files (the printed scripts and recipes, the curve assets, the text tables). Game data: never into Git. Made by emulator_out/swarm4/on-screen/items/make_fishing.py",
+ "fight": {
+  "BaseEscapeSpeed": 175.0,
+  "BaseEscapeSpeedFight": 275.0,
+  "BaseReelSpeed": 100.0,
+  "BaseReelSpeedNoFish": 900.0,
+  "BaseTensionGainRate": 0.08,
+  "BaseTensionGainRateFight": 0.16,
+  "BrokenReelSpeedMult": 1.5,
+  "FishShowDuration": 3.3333333,
+  "FishShowOutroDuration": 0.43333334,
+  "MinDistForFight": 750.0,
+  "MinValidCastDistance": 1000.0,
+  "OverallTimeout": 60.0,
+  "RangeToCatch": 750.0,
+  "StaminaBreakTimeoutBonus": 15.0,
+  "StaminaGainWhenNotReeling": 0.075,
+  "StaminaLossWhenReeling": 0.2,
+  "TensionDecayRateNoReel": 0.25,
+  "BaseFightDelayRange": [
+   2.0,
+   6.0
+  ],
+  "FightDuration": [
+   6.0,
+   9.0
+  ],
+  "FishScaleRange": [
+   0.08,
+   3.6
+  ],
+  "InternalFishSizeRange": [
+   0.4,
+   1.2
+  ],
+  "ShowScaleRange": [
+   0.4,
+   1.2
+  ]
+ },
+ "size": {
+  "LengthTuning_BaseMeanPercentOfMax": 0.55,
+  "LengthTuning_MaxStatMeanPercentOfMax": 0.9,
+  "LengthTuning_MinPercentOfMax": 0.4,
+  "LengthTuning_StdDev": 0.075
+ },
+ "curves": {
+  "C_Quality_FishingPoleLuckyGatheringBonus": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 0.1,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 0.2,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.35,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Core/Components/Quality/C_Quality_FishingPoleLuckyGatheringBonus"
+  },
+  "C_Fish_LengthToEscapeSpeedMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 1.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 25.0,
+     "v": 1.1,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 100.0,
+     "v": 1.5,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 175.0,
+     "v": 1.6,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fish_LengthToEscapeSpeedMult"
+  },
+  "C_Fish_LengthToReelResistance": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.95,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 100.0,
+     "v": 0.75,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 175.0,
+     "v": 0.5,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fish_LengthToReelResistance"
+  },
+  "C_Fish_LengthToTensionMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 1.075,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 100.0,
+     "v": 1.9,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 175.0,
+     "v": 2.25,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fish_LengthToTensionMult"
+  },
+  "C_Fish_RarityToSellPriceMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 1.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 1.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 3.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 5.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fish_RarityToSellPriceMult"
+  },
+  "C_Fish_RelativeSizeToSellPriceMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 0.75,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 1.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.25,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 4.0,
+     "v": 1.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 5.0,
+     "v": 2.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 6.0,
+     "v": 4.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fish_RelativeSizeToSellPriceMult"
+  },
+  "C_Fishing_PoleAngleTensionMulti": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 1.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 70.0,
+     "v": 3.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_Fishing_PoleAngleTensionMulti"
+  },
+  "C_NormalCurve": {
+   "keys": [
+    {
+     "t": 0.001,
+     "v": -3.0,
+     "how": "cubic",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.023,
+     "v": -2.0,
+     "how": "cubic",
+     "arrive": 12.658229,
+     "leave": 12.658229
+    },
+    {
+     "t": 0.159,
+     "v": -1.0,
+     "how": "cubic",
+     "arrive": 4.192872,
+     "leave": 4.192872
+    },
+    {
+     "t": 0.5,
+     "v": 0.0,
+     "how": "cubic",
+     "arrive": 2.932551,
+     "leave": 2.932551
+    },
+    {
+     "t": 0.841,
+     "v": 1.0,
+     "how": "cubic",
+     "arrive": 4.192872,
+     "leave": 4.192872
+    },
+    {
+     "t": 0.977,
+     "v": 2.0,
+     "how": "cubic",
+     "arrive": 12.658229,
+     "leave": 12.658229
+    },
+    {
+     "t": 0.999,
+     "v": 3.0,
+     "how": "cubic",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Fishing/C_NormalCurve"
+  },
+  "C_Trophy_FishComfort_Rarity": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 2.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 2.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 3.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 5.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Trophy/C_Trophy_FishComfort_Rarity"
+  },
+  "C_Trophy_FishComfort_SizeMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.5,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 0.7,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 1.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.15,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 4.0,
+     "v": 1.4,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 5.0,
+     "v": 2.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 6.0,
+     "v": 3.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/Systems/Trophy/C_Trophy_FishComfort_SizeMult"
+  },
+  "C_Fish_LengthPercentToRelativeSizeMap": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.167,
+     "v": 1.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.333,
+     "v": 2.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 3.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.667,
+     "v": 4.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 0.833,
+     "v": 5.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 6.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/WorldObjects/Items/Fishing/Fish/FishStats/C_Fish_LengthPercentToRelativeSizeMap"
+  },
+  "C_Fish_LengthToCountModMult": {
+   "keys": [
+    {
+     "t": 5.0,
+     "v": 0.75,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 20.0,
+     "v": 0.9,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 50.0,
+     "v": 1.5,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 90.0,
+     "v": 2.0,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 125.0,
+     "v": 2.5,
+     "how": "linear",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/WorldObjects/Items/Fishing/Fish/FishStats/C_Fish_LengthToCountModMult"
+  },
+  "C_Fish_RelativeSizeToCountModMult": {
+   "keys": [
+    {
+     "t": 0.0,
+     "v": 0.8,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 0.9,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 2.0,
+     "v": 1.0,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.25,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 4.0,
+     "v": 1.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 5.0,
+     "v": 1.75,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    },
+    {
+     "t": 6.0,
+     "v": 2.5,
+     "how": "constant",
+     "arrive": 0.0,
+     "leave": 0.0
+    }
+   ],
+   "file": "/Game/Alta/Gameplay/WorldObjects/Items/Fishing/Fish/FishStats/C_Fish_RelativeSizeToCountModMult"
+  }
+ },
+ "texts": {
+  "perfect_cast": "PERFECT CAST!",
+  "rare_catch": "RARE CATCH!",
+  "too_close": "Your cast was too close",
+  "missed_water": "Your cast didn't land in water",
+  "hit_shore": "Move closer to catch fish",
+  "escaped": "The fish escaped!",
+  "line_snap": "Your fishing line snapped",
+  "tension": "Tension",
+  "stamina": "Fish Stamina",
+  "exhausted": "EXHAUSTED",
+  "name_with_size": "{0} {1}",
+  "hint_cast": "Cast",
+  "hint_start": "Start Casting",
+  "hint_reel": "Reel In",
+  "hint_catch": "Catch",
+  "hint_brace": "Brace",
+  "sizes": [
+   "Tiny",
+   "Small",
+   "Medium",
+   "Large",
+   "Huge",
+   "Enormous",
+   "Monstrous"
+  ],
+  "rarities": {
+   "Common": "Plentiful",
+   "Uncommon": "Frequent",
+   "Rare": "Scarce",
+   "UltraRare": "Elusive",
+   "Special": "Elusive"
+  }
+ },
+ "fish": {
+  "fish_albacore_tuna": {
+   "name": "Albacore",
+   "asset": "DCR_Item_Fish_AlbacoreTuna",
+   "line": 36738,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 55.0,
+   "scale": 1.4,
+   "pull": 1.4,
+   "tension": 0.75,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Tuna"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_black_bull_head": {
+   "name": "Black Bullhead",
+   "asset": "DCR_Item_Fish_BlackBullHead",
+   "line": 36819,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 24.0,
+   "scale": 0.7,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Catfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_black_crappie_sunfish": {
+   "name": "Black Crappie",
+   "asset": "DCR_Item_Fish_BlackCrappieSunfish",
+   "line": 36847,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 19.0,
+   "scale": 1.4,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_black_rockfish": {
+   "name": "Black Rockfish",
+   "asset": "DCR_Item_Fish_BlackRockfish",
+   "line": 36874,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 28.0,
+   "scale": 1.0,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Rockfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_bluefin_tuna": {
+   "name": "Bluefin Tuna",
+   "asset": "DCR_Item_Fish_BluefinTuna",
+   "line": 36901,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 140.0,
+   "scale": 2.9,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.4,
+   "unnamed": [
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Tuna"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_bluegill_sunfish": {
+   "name": "Bluegill",
+   "asset": "DCR_Item_Fish_BluegillSunfish",
+   "line": 36928,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 16.0,
+   "scale": 1.2,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.5
+   }
+  },
+  "fish_bocaccio": {
+   "name": "Bocaccio",
+   "asset": "DCR_Item_Fish_Bocaccio",
+   "line": 36954,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 36.0,
+   "scale": 1.2,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Rockfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_brook_trout": {
+   "name": "Brook Trout",
+   "asset": "DCR_Item_Fish_BrookTrout",
+   "line": 36981,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 34.0,
+   "scale": 1.1,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_brown_bullhead": {
+   "name": "Brown Bullhead",
+   "asset": "DCR_Item_Fish_BrownBullhead",
+   "line": 37006,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 21.0,
+   "scale": 0.6,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Catfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_brown_smoothhound": {
+   "name": "Brown Smoothhound",
+   "asset": "DCR_Item_Fish_BrownSmoothhound",
+   "line": 37034,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 59.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.67,
+   "escape": 1.2,
+   "unnamed": [],
+   "types": [
+    "Fish_Shark"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "SharkOilMult": 1.0
+   }
+  },
+  "fish_bull_trout": {
+   "name": "Bull Trout",
+   "asset": "DCR_Item_Fish_BullTrout",
+   "line": 37061,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 45.0,
+   "scale": 1.4,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_california_golden_trout": {
+   "name": "California Golden Trout",
+   "asset": "DCR_Item_Fish_CaliforniaGoldenTrout",
+   "line": 37087,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 28.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_california_halibut_flatfish": {
+   "name": "California Halibut",
+   "asset": "DCR_Item_Fish_CaliforniaHalibutFlatfish",
+   "line": 37113,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 60.0,
+   "scale": 2.0,
+   "pull": 1.0,
+   "tension": 0.9,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Flatfish"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_channel_catfish": {
+   "name": "Channel Catfish",
+   "asset": "DCR_Item_Fish_ChannelCatfish",
+   "line": 37140,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 52.0,
+   "scale": 1.5,
+   "pull": 0.8,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Catfish"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_chilipepper": {
+   "name": "Chilipepper",
+   "asset": "DCR_Item_Fish_Chilipepper",
+   "line": 37168,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 23.0,
+   "scale": 0.8,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Rockfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_chinook_salmon": {
+   "name": "Chinook Salmon",
+   "asset": "DCR_Item_Fish_ChinookSalmon",
+   "line": 37195,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 58.0,
+   "scale": 1.8,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Salmon"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_coastal_cutthroat_trout": {
+   "name": "Coastal Cutthroat Trout",
+   "asset": "DCR_Item_Fish_CoastalCutthroatTrout",
+   "line": 37223,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 30.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_coho_salmon": {
+   "name": "Coho Salmon",
+   "asset": "DCR_Item_Fish_CohoSalmon",
+   "line": 37249,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 44.0,
+   "scale": 1.3,
+   "pull": 1.0,
+   "tension": 1.1,
+   "fights": 1.67,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Salmon"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_copper_rockfish": {
+   "name": "Copper Rockfish",
+   "asset": "DCR_Item_Fish_CopperRockfish",
+   "line": 37275,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 26.0,
+   "scale": 0.9,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Rockfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_desert_pupfish": {
+   "name": "Desert Pupfish",
+   "asset": "DCR_Item_Fish_DesertPupfish",
+   "line": 37302,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 3.0,
+   "scale": 0.2,
+   "pull": 1.0,
+   "tension": 0.75,
+   "fights": 0.01,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Minnow"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.5
+   }
+  },
+  "fish_diamond_turbot_flatfish": {
+   "name": "Diamond Turbot",
+   "asset": "DCR_Item_Fish_DiamondTurbotFlatfish",
+   "line": 37328,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 18.0,
+   "scale": 0.6,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Flatfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_giant_sea_bass": {
+   "name": "Giant Sea Bass",
+   "asset": "DCR_Item_Fish_GiantSeaBass",
+   "line": 37354,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 98.0,
+   "scale": 2.4,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Gamefish"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_gray_smoothhound": {
+   "name": "Gray Smoothhound",
+   "asset": "DCR_Item_Fish_GraySmoothhound",
+   "line": 37380,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 60.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.67,
+   "escape": 1.2,
+   "unnamed": [],
+   "types": [
+    "Fish_Shark"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "SharkOilMult": 1.0
+   }
+  },
+  "fish_green_sturgeon": {
+   "name": "Green Sturgeon",
+   "asset": "DCR_Item_Fish_GreenSturgeon",
+   "line": 37407,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 105.0,
+   "scale": 2.3,
+   "pull": 1.0,
+   "tension": 1.2,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Sturgeon"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "CaviarMult": 1.0
+   }
+  },
+  "fish_green_sunfish": {
+   "name": "Green Sunfish",
+   "asset": "DCR_Item_Fish_GreenSunfish",
+   "line": 37436,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 12.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_hardhead": {
+   "name": "Hardhead",
+   "asset": "DCR_Item_Fish_Hardhead",
+   "line": 37463,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 30.0,
+   "scale": 0.9,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Minnow"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_kern_brook_lamprey": {
+   "name": "Kern Brook Lamprey",
+   "asset": "DCR_Item_Fish_KernBrookLamprey",
+   "line": 37489,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 7.0,
+   "scale": 0.5,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Lamprey"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0,
+    "SlimeMult": 1.0
+   }
+  },
+  "fish_klamath_river_lamprey": {
+   "name": "Klamath River Lamprey",
+   "asset": "DCR_Item_Fish_KlamathRiverLamprey",
+   "line": 37517,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 19.0,
+   "scale": 1.4,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Lamprey"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "SlimeMult": 1.0
+   }
+  },
+  "fish_kokanee_salmon": {
+   "name": "Kokanee Salmon",
+   "asset": "DCR_Item_Fish_KokaneeSalmon",
+   "line": 37545,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 24.0,
+   "scale": 0.7,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Salmon"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 1.0
+   }
+  },
+  "fish_lake_trout": {
+   "name": "Lake Trout",
+   "asset": "DCR_Item_Fish_LakeTrout",
+   "line": 37571,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 47.0,
+   "scale": 1.5,
+   "pull": 1.4,
+   "tension": 0.75,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_largemouth_bass": {
+   "name": "Largemouth Bass",
+   "asset": "DCR_Item_Fish_LargemouthBass",
+   "line": 37597,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 35.0,
+   "scale": 1.0,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Bass"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.25,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_leopard_shark": {
+   "name": "Leopard Shark",
+   "asset": "DCR_Item_Fish_LeopardShark",
+   "line": 37623,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 98.0,
+   "scale": 1.25,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.33,
+   "escape": 1.2,
+   "unnamed": [],
+   "types": [
+    "Fish_Shark"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "SharkOilMult": 1.0
+   }
+  },
+  "fish_lingcod": {
+   "name": "Lingcod",
+   "asset": "DCR_Item_Fish_Lingcod",
+   "line": 37650,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 60.0,
+   "scale": 2.1,
+   "pull": 1.0,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Gamefish"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_mojave_tui_chub": {
+   "name": "Mojave Tui Chub",
+   "asset": "DCR_Item_Fish_MojaveTuiChub",
+   "line": 37677,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 16.0,
+   "scale": 0.5,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Minnow"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.5
+   }
+  },
+  "fish_mountain_whitefish": {
+   "name": "Mountain Whitefish",
+   "asset": "DCR_Item_Fish_MountainWhitefish",
+   "line": 37703,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 28.0,
+   "scale": 0.9,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_pacific_halibut_flatfish": {
+   "name": "Pacific Halibut",
+   "asset": "DCR_Item_Fish_PacificHalibutFlatfish",
+   "line": 37729,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 105.0,
+   "scale": 3.0,
+   "pull": 0.6,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Flatfish"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_pauite_cutthroat_trout": {
+   "name": "Pauite Cutthroat Trout",
+   "asset": "DCR_Item_Fish_PauiteCutthroatTrout",
+   "line": 37756,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 20.0,
+   "scale": 0.6,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.5
+   }
+  },
+  "fish_pit_klamath_brook_lamprey": {
+   "name": "Pit Klamath Lamprey",
+   "asset": "DCR_Item_Fish_PitKlamathBrookLamprey",
+   "line": 37782,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 19.0,
+   "scale": 1.4,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Lamprey"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "SlimeMult": 1.0
+   }
+  },
+  "fish_pumpkinseed_sunfish": {
+   "name": "Pumpkinseed",
+   "asset": "DCR_Item_Fish_PumpkinseedSunfish",
+   "line": 37810,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 16.0,
+   "scale": 1.2,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_rainbow_trout": {
+   "name": "Rainbow Trout",
+   "asset": "DCR_Item_Fish_RainbowTrout",
+   "line": 37836,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 45.0,
+   "scale": 1.4,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 1.0
+   }
+  },
+  "fish_red_herring": {
+   "name": "Red Herring",
+   "asset": "DCR_Item_Fish_RedHerring",
+   "line": 37862,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 20.0,
+   "scale": 0.6,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_redear_sunfish": {
+   "name": "Redear Sunfish",
+   "asset": "DCR_Item_Fish_RedearSunfish",
+   "line": 37887,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 17.0,
+   "scale": 1.2,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.25
+   }
+  },
+  "fish_sacramento_perch": {
+   "name": "Sacramento Perch",
+   "asset": "DCR_Item_Fish_SacramentoPerch",
+   "line": 37914,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 17.0,
+   "scale": 1.2,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_santa_ana_sucker": {
+   "name": "Santa Ana Sucker",
+   "asset": "DCR_Item_Fish_SantaAnaSucker",
+   "line": 37941,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 17.0,
+   "scale": 0.5,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Minnow"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_silver_bass": {
+   "name": "Silver Bass",
+   "asset": "DCR_Item_Fish_SilverBass",
+   "line": 37968,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 18.0,
+   "scale": 0.5,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Bass"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 1.0
+   }
+  },
+  "fish_skipjack": {
+   "name": "Skipjack",
+   "asset": "DCR_Item_Fish_Skipjack",
+   "line": 37994,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 43.0,
+   "scale": 1.1,
+   "pull": 1.0,
+   "tension": 0.9,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Tuna"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_smallmouth_bass": {
+   "name": "Smallmouth Bass",
+   "asset": "DCR_Item_Fish_SmallmouthBass",
+   "line": 38021,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 27.0,
+   "scale": 0.7,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Bass"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_sockeye_salmon": {
+   "name": "Sockeye Salmon",
+   "asset": "DCR_Item_Fish_SockeyeSalmon",
+   "line": 38047,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 33.0,
+   "scale": 1.0,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Salmon"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.5,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.5
+   }
+  },
+  "fish_speckled_sanddab_flatfish": {
+   "name": "Speckled Sanddab",
+   "asset": "DCR_Item_Fish_SpeckledSanddabFlatfish",
+   "line": 38073,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 17.0,
+   "scale": 0.6,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Flatfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_starry_flounder_flatfish": {
+   "name": "Starry Flounder",
+   "asset": "DCR_Item_Fish_StarryFlounderFlatfish",
+   "line": 38100,
+   "rarity": "Common",
+   "rarity_number": 0,
+   "max_length": 35.0,
+   "scale": 1.2,
+   "pull": 1.2,
+   "tension": 0.9,
+   "fights": 0.25,
+   "escape": 0.8,
+   "unnamed": [],
+   "types": [
+    "Fish_Flatfish"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_steelhead_trout": {
+   "name": "Steelhead Trout",
+   "asset": "DCR_Item_Fish_SteelheadTrout",
+   "line": 38127,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 55.0,
+   "scale": 1.7,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Trout"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 1.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_striped_bass": {
+   "name": "Striped Bass",
+   "asset": "DCR_Item_Fish_StripedBass",
+   "line": 38155,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 77.0,
+   "scale": 2.2,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Gamefish"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_warmouth_sunfish": {
+   "name": "Warmouth",
+   "asset": "DCR_Item_Fish_WarmouthSunfish",
+   "line": 38183,
+   "rarity": "UltraRare",
+   "rarity_number": 3,
+   "max_length": 12.0,
+   "scale": 0.9,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_western_brook_lamprey": {
+   "name": "Western Brook Lamprey",
+   "asset": "DCR_Item_Fish_WesternBrookLamprey",
+   "line": 38210,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 8.0,
+   "scale": 0.6,
+   "pull": 0.6,
+   "tension": 1.2,
+   "fights": 1.0,
+   "escape": 1.4,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Lamprey"
+   ],
+   "plaque": "Small",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.0,
+    "SlimeMult": 1.0
+   }
+  },
+  "fish_white_sea_bass": {
+   "name": "White Sea Bass",
+   "asset": "DCR_Item_Fish_WhiteSeaBass",
+   "line": 38238,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 60.0,
+   "scale": 1.7,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Gamefish"
+   ],
+   "plaque": "Huge",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 1.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_white_sturgeon": {
+   "name": "White Sturgeon",
+   "asset": "DCR_Item_Fish_WhiteSturgeon",
+   "line": 38264,
+   "rarity": "Special",
+   "rarity_number": 3,
+   "max_length": 140.0,
+   "scale": 3.0,
+   "pull": 1.0,
+   "tension": 1.1,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti"
+   ],
+   "types": [
+    "Fish_Sturgeon"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0,
+    "CaviarMult": 1.0
+   }
+  },
+  "fish_widow_rockfish": {
+   "name": "Widow Rockfish",
+   "asset": "DCR_Item_Fish_WidowRockfish",
+   "line": 38294,
+   "rarity": "Uncommon",
+   "rarity_number": 1,
+   "max_length": 24.0,
+   "scale": 0.8,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.0,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "FightFrequencyMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Rockfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_yellow_bullhead": {
+   "name": "Yellow Bullhead",
+   "asset": "DCR_Item_Fish_YellowBullhead",
+   "line": 38320,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 19.0,
+   "scale": 0.5,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Catfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 0.0,
+    "OilChanceMult": 0.25,
+    "RoeChanceMult": 0.75,
+    "ShinyScaleMult": 0.0
+   }
+  },
+  "fish_yellow_perch": {
+   "name": "Yellow Perch",
+   "asset": "DCR_Item_Fish_YellowPerch",
+   "line": 38348,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 20.0,
+   "scale": 0.7,
+   "pull": 0.8,
+   "tension": 1.1,
+   "fights": 1.0,
+   "escape": 1.2,
+   "unnamed": [
+    "FightFrequencyMulti"
+   ],
+   "types": [
+    "Fish_Sunfish"
+   ],
+   "plaque": "Medium",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.0,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.75
+   }
+  },
+  "fish_yellowfin_tuna": {
+   "name": "Yellowfin Tuna",
+   "asset": "DCR_Item_Fish_YellowfinTuna",
+   "line": 38375,
+   "rarity": "Rare",
+   "rarity_number": 2,
+   "max_length": 95.0,
+   "scale": 2.1,
+   "pull": 1.0,
+   "tension": 1.0,
+   "fights": 1.33,
+   "escape": 1.0,
+   "unnamed": [
+    "EscapeSpeedMulti",
+    "PullSpeedMulti",
+    "TensionGainMulti"
+   ],
+   "types": [
+    "Fish_Tuna"
+   ],
+   "plaque": "Large",
+   "cut": {
+    "EnhancedMeat": 1.0,
+    "OilChanceMult": 0.75,
+    "RoeChanceMult": 0.0,
+    "ShinyScaleMult": 0.0
+   }
+  }
+ },
+ "cut_table": "LootTable_ProcessFish_Generic_Top",
+ "cut_seconds": 1.0,
+ "poles": {
+  "fishing_pole_t1": {
+   "name": "Crude Fishing Pole",
+   "asset": "DCR_Tool_FishingPole_T1",
+   "line": 41434,
+   "tier": 1,
+   "guid": "d46427e81742784683aac7b0453a4141",
+   "guid_numbers": [
+    3894895828,
+    1182286359,
+    2965875331,
+    1094793797
+   ],
+   "power_time": 2.0,
+   "cast_speed": 2500.0,
+   "reel": 1.2,
+   "tension": 0.95,
+   "durability": 50.0,
+   "shown": {
+    "Fishing_DisplayOnly_CastDistance": 20.0,
+    "Fishing_DisplayOnly_LineStrength": 30.0
+   },
+   "currency": "Cash_Personal",
+   "price": 25.0
+  },
+  "fishing_pole_t2": {
+   "name": "Rugged Fishing Pole",
+   "asset": "DCR_Tool_FishingPole_T2",
+   "line": 41464,
+   "tier": 2,
+   "guid": "d6c4ebb3800e8549a000b2b11a0bace7",
+   "guid_numbers": [
+    3018573014,
+    1233456768,
+    2981232800,
+    3886811930
+   ],
+   "power_time": 2.0,
+   "cast_speed": 3500.0,
+   "reel": 1.6,
+   "tension": 0.8,
+   "durability": 75.0,
+   "shown": {
+    "Fishing_DisplayOnly_CastDistance": 30.0,
+    "Fishing_DisplayOnly_LineStrength": 60.0
+   },
+   "currency": "Cash_Personal",
+   "price": 40.0,
+   "fish_heads": 10.0
+  },
+  "fishing_pole_t3": {
+   "name": "Balanced Fishing Pole",
+   "asset": "DCR_Tool_FishingPole_T3",
+   "line": 41498,
+   "tier": 3,
+   "guid": "5179337a7dd9da45a0cce8b3f3288817",
+   "guid_numbers": [
+    2050193745,
+    1171970429,
+    3018378400,
+    394799347
+   ],
+   "power_time": 2.0,
+   "cast_speed": 4500.0,
+   "reel": 2.25,
+   "tension": 0.7,
+   "durability": 140.0,
+   "shown": {
+    "Fishing_DisplayOnly_CastDistance": 45.0,
+    "Fishing_DisplayOnly_LineStrength": 100.0
+   },
+   "currency": "Cash_Personal",
+   "price": 70.0,
+   "fish_heads": 40.0
+  },
+  "fishing_pole_t4": {
+   "name": "Artisan Fishing Pole",
+   "asset": "DCR_Tool_FishingPole_T4",
+   "line": 41540,
+   "tier": 4,
+   "guid": "25685d520b139c469c70d30ca75fdbbd",
+   "guid_numbers": [
+    1381853221,
+    1184633611,
+    215183516,
+    3185270695
+   ],
+   "power_time": 2.0,
+   "cast_speed": 5500.0,
+   "reel": 2.5,
+   "tension": 0.55,
+   "durability": 175.0,
+   "shown": {
+    "Fishing_DisplayOnly_CastDistance": 55.0,
+    "Fishing_DisplayOnly_LineStrength": 150.0
+   },
+   "currency": "Cash_Personal",
+   "price": 150.0
+  }
+ },
+ "hand": {
+  "line": 41376,
+  "word": "FishingPole",
+  "graph": "AGV_Fishing_Rod_Default",
+  "mesh": "SK_Gameplay_FishingRod_A",
+  "card": "T_WeaponCard_FishingRod",
+  "draw": 0.560976,
+  "stow": 0.4,
+  "spot_chance_mult": 3.0,
+  "bait_most": 1.0,
+  "without_bait": true,
+  "mesh_path": "/Game/Alta/Gameplay/WorldObjects/FishingRod/",
+  "graph_path": "/Game/Alta/Animations/1P/Systems/Fishing/",
+  "asset_path": "/Game/Alta/Gameplay/WorldObjects/Items/Tools/"
+ },
+ "bait": {
+  "fishing_bait_basic": {
+   "name": "Basic Bait",
+   "asset": "DCR_FishingBait_Basic",
+   "line": 36609,
+   "stats": {
+    "FishingBait_EnableRareFish": 1.0,
+    "Fishing_CatchTimeMulti": -0.33
+   },
+   "currency": "Cash_Personal",
+   "price": 10.0,
+   "fish_heads": 3.0
+  },
+  "fishing_bait_improved": {
+   "name": "Improved Bait",
+   "asset": "DCR_FishingBait_Improved",
+   "line": 36628,
+   "stats": {
+    "FishingBait_EnableRareAndSpecialFish": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.15
+   },
+   "currency": "Cash_Personal",
+   "price": 15.0,
+   "fish_heads": 5.0
+  },
+  "fishing_bait_premium": {
+   "name": "Premium Bait",
+   "asset": "DCR_FishingBait_Premium",
+   "line": 36649,
+   "stats": {
+    "FishingBait_EnableAllFishRarities": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.25
+   },
+   "currency": "Cash_Personal",
+   "price": 25.0
+  },
+  "fishing_bait_signature_custom": {
+   "name": "Wild Bait",
+   "asset": "DCR_FishingBait_Signature_Custom",
+   "line": 36668,
+   "stats": {
+    "FishingBait_EnableAllFishRarities": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.35
+   },
+   "currency": "Cash_Personal",
+   "price": 40.0
+  }
+ },
+ "gear": {
+  "gloves_fishing_01": {
+   "name": "Angler's Gloves",
+   "asset": "DCR_Apparel_Gloves_Fishing_01",
+   "line": 32649,
+   "stats": {
+    "Fishing_LengthMult": 0.25
+   }
+  },
+  "hat_fishing_01": {
+   "name": "Angler's Hat",
+   "asset": "DCR_Apparel_Hat_Fishing_01",
+   "line": 32922,
+   "stats": {
+    "Fishing_LengthMult": 0.35
+   }
+  }
+ },
+ "spot": {
+  "line": 28507,
+  "size": 300.0,
+  "fish": [
+   3.0,
+   6.0
+  ],
+  "table": "LootTable_Fishing_FishingSpot_Top",
+  "reach": 500.0,
+  "keeps": 200.0,
+  "near_water": 15000.0,
+  "chance": 0.1,
+  "most": 2.0,
+  "shore_within": 4000.0,
+  "out": [
+   1000.0,
+   4000.0
+  ],
+  "again": [
+   20.0,
+   40.0
+  ],
+  "apart": 1000.0
+ },
+ "everywhere_table": "LootTable_Fishing_Everywhere_Top",
+ "backup_fish": "fish_red_herring",
+ "after_catch": {
+  "line": 28495,
+  "seconds": 300.0,
+  "stats": {
+   "Fishing_SpotSpawnChanceMult": 3.5
+  }
+ },
+ "vendor": {
+  "line": 30349,
+  "recipe": "DCR_FishingVendor",
+  "first_name": "Santiago",
+  "shop": {
+   "title": "Fishing Store",
+   "id": null,
+   "groups": [
+    {
+     "title": "Limited Time Only!",
+     "id": null,
+     "limited": true,
+     "own": false,
+     "tables": [
+      "VendorPicker_Fishing_Dynamic_Tools",
+      "VendorPicker_Fishing_Dynamic_Materials",
+      "VendorPicker_Fishing_Dynamic_Materials"
+     ],
+     "few": true,
+     "also_for": "fish_head"
+    },
+    {
+     "title": "Bait and Tackle",
+     "id": null,
+     "limited": false,
+     "own": false,
+     "tables": [
+      "VendorPicker_Fishing_Static_BaitAndTackle"
+     ],
+     "few": false,
+     "also_for": "fish_head"
+    },
+    {
+     "title": "Recipes",
+     "id": null,
+     "limited": false,
+     "own": false,
+     "tables": [
+      "VendorPicker_Fishing_Static_Recipes"
+     ],
+     "few": false,
+     "also_for": "fish_head"
+    },
+    {
+     "title": "Other Goods",
+     "id": null,
+     "limited": false,
+     "own": false,
+     "tables": [
+      "VendorPicker_Fishing_Static_Other"
+     ],
+     "few": true,
+     "also_for": "fish_head"
+    }
+   ]
+  },
+  "stock": {
+   "fishing_pole_t2": {
+    "name": "Rugged Fishing Pole",
+    "line": 41464,
+    "currency": "Cash_Personal",
+    "price": 40.0,
+    "fish_heads": 10.0
+   },
+   "fishing_pole_t3": {
+    "name": "Balanced Fishing Pole",
+    "line": 41498,
+    "currency": "Cash_Personal",
+    "price": 70.0,
+    "fish_heads": 40.0
+   },
+   "seaweed": {
+    "name": "Seaweed",
+    "line": 38716,
+    "price": 11.0
+   },
+   "fish_oil": {
+    "name": "Fish Oil",
+    "line": 14138,
+    "currency": "Coins_Ranch",
+    "price": 8.0
+   },
+   "fish_roe": {
+    "name": "Fish Roe",
+    "line": 14166,
+    "currency": "Coins_Ranch",
+    "price": 10.0
+   },
+   "fish_scales": {
+    "name": "Shiny Scales",
+    "line": 14201,
+    "currency": "Coins_Ranch",
+    "price": 9.0
+   },
+   "shark_oil": {
+    "name": "Shark Oil",
+    "line": 14964,
+    "currency": "Coins_Ranch",
+    "price": 40.0
+   },
+   "fish_caviar": {
+    "name": "Caviar",
+    "line": 14084,
+    "currency": "Coins_Ranch",
+    "price": 50.0
+   },
+   "fish_slime": {
+    "name": "Lamprey Slime",
+    "line": 14237,
+    "currency": "Coins_Ranch",
+    "price": 12.0
+   },
+   "fishing_bait_basic": {
+    "name": "Basic Bait",
+    "line": 36609,
+    "currency": "Cash_Personal",
+    "price": 10.0,
+    "fish_heads": 3.0
+   },
+   "fishing_bait_improved": {
+    "name": "Improved Bait",
+    "line": 36628,
+    "currency": "Cash_Personal",
+    "price": 15.0,
+    "fish_heads": 5.0
+   },
+   "inventory_expansion_fishing_bag_t2": {
+    "name": "Fisherman's Pouch",
+    "line": 28822,
+    "price": 40.0
+   },
+   "crafting_recipe_fishing_pole_t2": {
+    "name": null,
+    "line": 27621,
+    "currency": "Coins_Ranch",
+    "price": 40.0
+   },
+   "crafting_recipe_fishing_pole_t3": {
+    "name": null,
+    "line": 27632,
+    "currency": "Coins_Ranch",
+    "price": 75.0,
+    "fish_heads": 40.0
+   },
+   "crafting_recipe_fishing_pole_t4": {
+    "name": null,
+    "line": 27643,
+    "currency": "Coins_Ranch",
+    "price": 300.0,
+    "fish_heads": 200.0
+   },
+   "crafting_recipe_ammo_fishing_bait_improved": {
+    "name": null,
+    "line": 26670,
+    "currency": "Coins_Ranch",
+    "price": 45.0,
+    "fish_heads": 10.0
+   },
+   "crafting_recipe_ammo_fishing_bait_basic": {
+    "name": null,
+    "line": 26659,
+    "currency": "Coins_Ranch",
+    "price": 5.0,
+    "fish_heads": 5.0
+   },
+   "crafting_recipe_ammo_fishing_bait_premium": {
+    "name": null,
+    "line": 26681,
+    "currency": "Coins_Ranch",
+    "price": 100.0
+   },
+   "crafting_recipe_ammo_fishing_bait_signature_custom": {
+    "name": null,
+    "line": 26692,
+    "currency": "Coins_Ranch",
+    "price": 200.0
+   },
+   "crafting_recipe_food_fish_fry": {
+    "name": null,
+    "line": 27302,
+    "currency": "Coins_Ranch",
+    "price": 40.0,
+    "fish_heads": 10.0
+   },
+   "crafting_recipe_gloves_fishing_01": {
+    "name": null,
+    "line": 26859,
+    "currency": "Coins_Ranch",
+    "price": 80.0
+   },
+   "crafting_recipe_hat_fishing_01": {
+    "name": null,
+    "line": 26909,
+    "currency": "Coins_Ranch",
+    "price": 80.0
+   },
+   "crafting_recipe_fishing_bag_t3": {
+    "name": null,
+    "line": 27397,
+    "currency": "Coins_Ranch",
+    "price": 80.0,
+    "fish_heads": 50.0
+   },
+   "consumable_randomized_fishing_chest": {
+    "name": "Waterlogged Chest",
+    "line": 36539,
+    "currency": "Cash_Personal",
+    "price": 100.0,
+    "fish_heads": 50.0
+   }
+  }
+ }
+}

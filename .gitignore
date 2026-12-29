@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+altaproto/*_pb2.py
+
+# What happened while you played: private
+logs/
+captures/
+*.capture
+*.log
+*.pcap
+*.private.json
+*.private.jsonl
+
+# Your character, your settings and what the server writes down by itself
+data/saved_game*
+data/kept_look.*
+data/kept_posts/
+data/save-backups/
+data/test-area/
+data/progression.json*
+data/window_texts.txt
+data/*.reading.json
+settings/
+
+# The game's exe is handed over apart, never in Git
+*.exe

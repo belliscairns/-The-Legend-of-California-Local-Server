@@ -1,0 +1,60 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217143344 (0xcf15830), serialized length 1473 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum PolicyEffectProto {
+  POLICY_EFFECT_PROTO_UNSPECIFIED = 0;
+  POLICY_EFFECT_PROTO_PERMIT = 1;
+  POLICY_EFFECT_PROTO_DENY = 2;
+}
+
+enum PolicyUpdateChangeTypeProto {
+  POLICY_UPDATE_CHANGE_TYPE_PROTO_UNSPECIFIED = 0;
+  POLICY_UPDATE_CHANGE_TYPE_PROTO_ISSUED = 1;
+  POLICY_UPDATE_CHANGE_TYPE_PROTO_REVOKED = 2;
+  POLICY_UPDATE_CHANGE_TYPE_PROTO_EXPIRED = 3;
+}
+
+message PolicyProto {
+  string policy_id = 1;
+  string principal = 2;
+  PolicyEffectProto effect = 3;
+  string action = 4;
+  string resource = 5;
+  string not_before = 6;
+  string not_after = 7;
+  string reason_code = 8;
+  string reason_note = 9;
+  string player_facing_key = 10;
+  string appeal_url = 11;
+  string issuer_type = 12;
+  string issuer_id = 13;
+  string issued_at = 14;
+}
+
+message PolicyLookupRequest {
+  string principal = 1;
+  string server_context = 2;
+  string bundle_version = 3;
+}
+
+message PolicyLookupResponse {
+  string principal = 1;
+  string bundle_version = 2;
+  bool unchanged = 3;
+  repeated PolicyProto policies = 4;
+}
+
+message PolicyUpdateEvent {
+  string principal = 1;
+  string server_context = 2;
+  PolicyUpdateChangeTypeProto change_type = 3;
+  string policy_id = 4;
+  PolicyProto policy = 5;
+}

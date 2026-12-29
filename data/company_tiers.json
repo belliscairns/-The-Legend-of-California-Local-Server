@@ -1,0 +1,36 @@
+{
+  "about": "The four company tiers = the Ranch challenge group (STUI_ChallengeSetGroup_Ranch, NetId 2526). challenges/needed READ from each STUI_ChallengeSet_Ranch_Tier{1..4}; names from the owner's brief (ETier assets carry only value+colour). Game data: never into Git. Made by make_progression_data.py",
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "Outlanders",
+      "challenges": 10,
+      "needed": 7,
+      "unlocks": []
+    },
+    {
+      "tier": 2,
+      "name": "Desperados",
+      "challenges": 17,
+      "needed": 14,
+      "unlocks": [
+        "ranch"
+      ]
+    },
+    {
+      "tier": 3,
+      "name": "Syndicate",
+      "challenges": 14,
+      "needed": 11,
+      "unlocks": []
+    },
+    {
+      "tier": 4,
+      "name": "Legion Sangre",
+      "challenges": 14,
+      "needed": null,
+      "unlocks": []
+    }
+  ],
+  "source": "STUI_ChallengeSetGroup_Ranch -> STUI_ChallengeSet_Ranch_Tier1..4; STUI_ETier_1..4"
+}

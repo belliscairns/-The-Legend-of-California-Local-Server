@@ -1,0 +1,40 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217116592 (0xcf0efb0), serialized length 986 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+import "common.proto";
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message CloudSaveSaveRequest {
+  string key = 1;
+  CloudSaveRecordScope record_scope = 2;
+  bytes data = 3;
+  string user_id = 4;
+  CloudSaveStorageFormat storage_format = 5;
+}
+
+message CloudSaveLoadRequest {
+  string key = 1;
+  CloudSaveRecordScope record_scope = 2;
+  string user_id = 3;
+  CloudSaveStorageFormat storage_format = 4;
+}
+
+message CloudSaveDeleteRequest {
+  string key = 1;
+  CloudSaveRecordScope record_scope = 2;
+  string user_id = 3;
+  CloudSaveStorageFormat storage_format = 4;
+}
+
+message CloudSaveLoadResponse {
+  bool found = 1;
+  bytes data = 2;
+  int64 created_at_unix_seconds = 3;
+  int64 updated_at_unix_seconds = 4;
+}

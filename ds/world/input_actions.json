@@ -1,0 +1,572 @@
+{
+ "source": "read from Alta-WindowsClient.utoc/.ucas by emulator_out/recovered/tools/utoc_read.py: actions = /Game/Alta/Singletons/AltaInputActions InputActions in order (index = button bit); keys = first keyboard or mouse key mapped to the action in the IMC_ assets (IMC_DefaultContext first); all_keys = every mapping as key@context",
+ "actions": {
+  "0": "IA_PrimaryFire",
+  "1": "IA_SecondaryFire",
+  "2": "IA_Reload",
+  "3": "IA_WeaponSlot1",
+  "4": "IA_WeaponSlot2",
+  "5": "IA_WeaponSlot3",
+  "6": "IA_WeaponSlot4",
+  "7": "IA_WeaponSlot5",
+  "8": "IA_WeaponSlot6",
+  "9": "IA_WeaponSlot7",
+  "10": "IA_WeaponSlot8",
+  "11": "IA_WeaponSlot9",
+  "12": "IA_WeaponSlot10",
+  "13": "IA_NextWeaponSlot",
+  "14": "IA_PreviousWeaponSlot",
+  "15": "IA_DamageItem",
+  "16": "IA_HealItem",
+  "17": "IA_UtilityItem",
+  "18": "IA_Sprint",
+  "19": "IA_Crouch",
+  "20": "IA_Jump",
+  "21": "IA_ToggleGhost",
+  "22": "IA_ToggleAutoRun",
+  "23": "IA_ToggleView",
+  "24": "IA_LookAside",
+  "25": "IA_Interact",
+  "26": "IA_AlternateInteract",
+  "27": "IA_Inventory",
+  "28": "IA_Map",
+  "29": "IA_Emote",
+  "30": "IA_Chat",
+  "31": "IA_Escape",
+  "32": "IA_Crafting",
+  "33": "IA_Character",
+  "34": "IA_Journal",
+  "35": "IA_Challenges_Personal",
+  "36": "IA_Challenges_Party",
+  "37": "IA_Challenges_PrimaryLeft",
+  "38": "IA_Challenges_PrimaryRight",
+  "39": "IA_Challenges_SecondaryLeft",
+  "40": "IA_Challenges_SecondaryRight",
+  "41": "IA_Lore",
+  "42": "IA_Social",
+  "43": "IA_Settings",
+  "44": "IA_CloseAll",
+  "45": "IA_Cancel",
+  "46": "IA_Build",
+  "47": "IA_PickUp",
+  "48": "IA_Light",
+  "49": "IA_QuickMenu",
+  "50": "IA_Melee",
+  "51": "IA_HorsePanel",
+  "52": "IA_TradingPostBrowserPanel",
+  "53": "IA_PrimaryPanels",
+  "54": "IA_Delete",
+  "55": "IA_Undo",
+  "56": "IA_Redo",
+  "57": "IA_SheatheWeapon",
+  "58": "IA_ToggleUIVisibility",
+  "59": "IA_DSImGuiDebuggerOpened",
+  "60": "IA_Emote_Quick_Slot1",
+  "61": "IA_Emote_Quick_Slot2",
+  "62": "IA_Emote_Quick_Slot3",
+  "63": "IA_Emote_Quick_Slot4",
+  "64": "IA_Emote_Quick_Slot5",
+  "65": "IA_Emote_Quick_Slot6",
+  "66": "IA_Emote_Quick_Slot7",
+  "67": "IA_Emote_Quick_Slot8",
+  "68": "IA_BuildMode_PlaceMode",
+  "69": "IA_BuildMode_SelectMode",
+  "70": "IA_WeaponWheel",
+  "71": "IA_PlayerPing",
+  "72": "IA_MoveForward",
+  "73": "IA_MoveBackward",
+  "74": "IA_MoveLeft",
+  "75": "IA_MoveRight",
+  "76": "IA_BuildMode_Select",
+  "77": "IA_BuildMode_Flip",
+  "78": "IA_BuildMode_DeselectAll",
+  "79": "IA_Placement_Place",
+  "80": "IA_Placement_RotateCW",
+  "81": "IA_Placement_RotateCCW",
+  "82": "IA_Placement_Raise",
+  "83": "IA_Placement_Lower",
+  "84": "IA_Placement_Take",
+  "85": "IA_Placement_Cancel",
+  "86": "IA_PlayerPing_QuickSlot1",
+  "87": "IA_PlayerPing_QuickSlot2",
+  "88": "IA_PlayerPing_QuickSlot3",
+  "89": "IA_PlayerPing_QuickSlot4",
+  "90": "IA_SitToggleView"
+ },
+ "keys": {
+  "IA_AlternateInteract": "Z",
+  "IA_Build": "U",
+  "IA_BuildMode_DeselectAll": "LeftShift",
+  "IA_BuildMode_Flip": "F",
+  "IA_BuildMode_PlaceMode": "Two",
+  "IA_BuildMode_Select": "LeftMouseButton",
+  "IA_BuildMode_SelectMode": "One",
+  "IA_Cancel_Crafting": "End",
+  "IA_Challenges_Party": "J",
+  "IA_Challenges_Personal": "L",
+  "IA_Challenges_PrimaryLeft": "Q",
+  "IA_Challenges_PrimaryRight": "E",
+  "IA_Challenges_Rewards_Left": "Left",
+  "IA_Challenges_Rewards_Right": "Right",
+  "IA_Challenges_SecondaryLeft": "Z",
+  "IA_Challenges_SecondaryRight": "X",
+  "IA_Character": "C",
+  "IA_Chat": "Enter",
+  "IA_CloseAll": "Hyphen",
+  "IA_Crafting": "K",
+  "IA_Crouch": "LeftControl",
+  "IA_DamageItem": "E",
+  "IA_Delete": "Delete",
+  "IA_Emote": "B",
+  "IA_Emote_Quick_Slot1": "NumPadOne",
+  "IA_Emote_Quick_Slot2": "NumPadTwo",
+  "IA_Emote_Quick_Slot3": "NumPadThree",
+  "IA_Emote_Quick_Slot4": "NumPadFour",
+  "IA_Emote_Quick_Slot5": "NumPadFive",
+  "IA_Emote_Quick_Slot6": "NumPadSix",
+  "IA_Emote_Quick_Slot7": "NumPadSeven",
+  "IA_Emote_Quick_Slot8": "NumPadEight",
+  "IA_Escape": "Escape",
+  "IA_HealItem": "Q",
+  "IA_HorsePanel": "Y",
+  "IA_Interact": "F",
+  "IA_Inventory": "I",
+  "IA_Jump": "SpaceBar",
+  "IA_KeyboardModifierAlt": "LeftAlt",
+  "IA_KeyboardModifierCtrl": "LeftControl",
+  "IA_KeyboardModifierShift": "LeftShift",
+  "IA_Light": "T",
+  "IA_LookAside": "LeftAlt",
+  "IA_Map": "M",
+  "IA_Map_CenterOnPlayer": "Q",
+  "IA_Map_CurrentJob": "T",
+  "IA_Map_ToggleLegend": "Z",
+  "IA_Melee": "ThumbMouseButton",
+  "IA_MouseLook": "Mouse2D",
+  "IA_MoveBackward": "S",
+  "IA_MoveForward": "W",
+  "IA_MoveLeft": "A",
+  "IA_MoveRight": "D",
+  "IA_NextWeaponSlot": "MouseScrollDown",
+  "IA_Objective_NextPage": "PageUp",
+  "IA_PickUp": "P",
+  "IA_Placement_Cancel": "RightMouseButton",
+  "IA_Placement_Lower": "Q",
+  "IA_Placement_Place": "LeftMouseButton",
+  "IA_Placement_Raise": "E",
+  "IA_Placement_RotateCCW": "MouseScrollUp",
+  "IA_Placement_RotateCW": "MouseScrollDown",
+  "IA_Placement_Take": "P",
+  "IA_PlayerPing": "MiddleMouseButton",
+  "IA_PreviousWeaponSlot": "MouseScrollUp",
+  "IA_PrimaryFire": "LeftMouseButton",
+  "IA_PrimaryPanels": "Tab",
+  "IA_QuickMenu": "N",
+  "IA_Redo": "Y",
+  "IA_Reload": "R",
+  "IA_SecondaryFire": "RightMouseButton",
+  "IA_SheatheWeapon": "Zero",
+  "IA_SitToggleView": "F1",
+  "IA_Social": "O",
+  "IA_Sprint": "LeftShift",
+  "IA_StickLook": "Gamepad_Right2D",
+  "IA_StickMove": "Gamepad_Left2D",
+  "IA_ToggleAutoRun": "Backslash",
+  "IA_ToggleGhost": "Alt+Shift+E",
+  "IA_ToggleUIVisibility": "Alt+Z",
+  "IA_ToggleView": "Home",
+  "IA_Tooltips_Actions": "LeftMouseButton",
+  "IA_Tooltips_Collapse": "R",
+  "IA_Tooltips_Compare": "LeftAlt",
+  "IA_Tooltips_Hide": "F",
+  "IA_Tooltips_Primary": "RightMouseButton",
+  "IA_UI_GenericAccept": "Enter",
+  "IA_UI_GenericBack": "Escape",
+  "IA_UI_RandomizeCharacter": "R",
+  "IA_UI_RotateCharacter": "MouseX",
+  "IA_UI_ToggleEpicClothes": "E",
+  "IA_UI_ToggleSoftLock": "MiddleMouseButton",
+  "IA_UI_Zoom": "MouseWheelAxis",
+  "IA_Undo": "Z",
+  "IA_UtilityItem": "H",
+  "IA_VoicePushToTalk": "V",
+  "IA_WeaponSlot1": "One",
+  "IA_WeaponSlot10": "S",
+  "IA_WeaponSlot2": "Two",
+  "IA_WeaponSlot3": "Three",
+  "IA_WeaponSlot4": "Four",
+  "IA_WeaponSlot5": "Five",
+  "IA_WeaponSlot6": "Six",
+  "IA_WeaponSlot7": "Seven",
+  "IA_WeaponSlot8": "Eight",
+  "IA_WeaponSlot9": "W",
+  "IA_WeaponWheel": "X"
+ },
+ "all_keys": {
+  "IA_AlternateInteract": [
+   "Z@IMC_DefaultContext"
+  ],
+  "IA_Build": [
+   "U@IMC_DefaultContext"
+  ],
+  "IA_BuildMode_DeselectAll": [
+   "LeftShift@IMC_BuildMode",
+   "Gamepad_LeftThumbstick@IMC_BuildMode"
+  ],
+  "IA_BuildMode_Flip": [
+   "F@IMC_BuildMode",
+   "Gamepad_FaceButton_Top@IMC_BuildMode"
+  ],
+  "IA_BuildMode_PlaceMode": [
+   "Two@IMC_BuildMode"
+  ],
+  "IA_BuildMode_Select": [
+   "LeftMouseButton@IMC_BuildMode",
+   "Gamepad_RightTrigger@IMC_BuildMode"
+  ],
+  "IA_BuildMode_SelectMode": [
+   "One@IMC_BuildMode"
+  ],
+  "IA_Cancel_Crafting": [
+   "End@IMC_DefaultContext"
+  ],
+  "IA_Challenges_Party": [
+   "J@IMC_DefaultContext"
+  ],
+  "IA_Challenges_Personal": [
+   "L@IMC_DefaultContext"
+  ],
+  "IA_Challenges_PrimaryLeft": [
+   "Q@IMC_DefaultContext"
+  ],
+  "IA_Challenges_PrimaryRight": [
+   "E@IMC_DefaultContext"
+  ],
+  "IA_Challenges_Rewards_Left": [
+   "Left@IMC_DefaultContext"
+  ],
+  "IA_Challenges_Rewards_Right": [
+   "Right@IMC_DefaultContext"
+  ],
+  "IA_Challenges_SecondaryLeft": [
+   "Z@IMC_DefaultContext"
+  ],
+  "IA_Challenges_SecondaryRight": [
+   "X@IMC_DefaultContext"
+  ],
+  "IA_Character": [
+   "C@IMC_DefaultContext"
+  ],
+  "IA_Chat": [
+   "Enter@IMC_DefaultContext"
+  ],
+  "IA_CloseAll": [
+   "Hyphen@IMC_DefaultContext",
+   "Subtract@IMC_DefaultContext"
+  ],
+  "IA_Crafting": [
+   "K@IMC_DefaultContext"
+  ],
+  "IA_Crouch": [
+   "LeftControl@IMC_DefaultContext",
+   "Gamepad_FaceButton_Right@IMC_DefaultContext"
+  ],
+  "IA_DamageItem": [
+   "E@IMC_DefaultContext",
+   "Gamepad_RightShoulder@IMC_DefaultContext"
+  ],
+  "IA_Delete": [
+   "Delete@IMC_DefaultContext",
+   "BackSpace@IMC_DefaultContext",
+   "Gamepad_FaceButton_Left@IMC_DefaultContext"
+  ],
+  "IA_Emote": [
+   "B@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot1": [
+   "NumPadOne@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot2": [
+   "NumPadTwo@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot3": [
+   "NumPadThree@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot4": [
+   "NumPadFour@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot5": [
+   "NumPadFive@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot6": [
+   "NumPadSix@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot7": [
+   "NumPadSeven@IMC_DefaultContext"
+  ],
+  "IA_Emote_Quick_Slot8": [
+   "NumPadEight@IMC_DefaultContext"
+  ],
+  "IA_Escape": [
+   "Escape@IMC_DefaultContext",
+   "Gamepad_Special_Right@IMC_DefaultContext",
+   "Escape@IMC_UI_FrontendCommon"
+  ],
+  "IA_HealItem": [
+   "Q@IMC_DefaultContext",
+   "Gamepad_LeftShoulder@IMC_DefaultContext"
+  ],
+  "IA_HorsePanel": [
+   "Y@IMC_DefaultContext"
+  ],
+  "IA_Interact": [
+   "F@IMC_DefaultContext",
+   "Gamepad_FaceButton_Top@IMC_DefaultContext"
+  ],
+  "IA_Inventory": [
+   "I@IMC_DefaultContext"
+  ],
+  "IA_Jump": [
+   "SpaceBar@IMC_DefaultContext",
+   "Gamepad_FaceButton_Bottom@IMC_DefaultContext"
+  ],
+  "IA_KeyboardModifierAlt": [
+   "LeftAlt@IMC_KeyboardContext",
+   "RightAlt@IMC_KeyboardContext"
+  ],
+  "IA_KeyboardModifierCtrl": [
+   "LeftControl@IMC_KeyboardContext",
+   "RightControl@IMC_KeyboardContext"
+  ],
+  "IA_KeyboardModifierShift": [
+   "LeftShift@IMC_KeyboardContext",
+   "RightShift@IMC_KeyboardContext"
+  ],
+  "IA_Light": [
+   "T@IMC_DefaultContext"
+  ],
+  "IA_LookAside": [
+   "LeftAlt@IMC_DefaultContext"
+  ],
+  "IA_Map": [
+   "M@IMC_DefaultContext",
+   "G@IMC_DefaultContext"
+  ],
+  "IA_Map_CenterOnPlayer": [
+   "Q@IMC_DefaultContext"
+  ],
+  "IA_Map_CurrentJob": [
+   "T@IMC_DefaultContext"
+  ],
+  "IA_Map_ToggleLegend": [
+   "Z@IMC_DefaultContext"
+  ],
+  "IA_Melee": [
+   "ThumbMouseButton@IMC_DefaultContext"
+  ],
+  "IA_MouseLook": [
+   "Mouse2D@IMC_DefaultContext"
+  ],
+  "IA_MoveBackward": [
+   "S@IMC_DefaultContext"
+  ],
+  "IA_MoveForward": [
+   "W@IMC_DefaultContext"
+  ],
+  "IA_MoveLeft": [
+   "A@IMC_DefaultContext"
+  ],
+  "IA_MoveRight": [
+   "D@IMC_DefaultContext"
+  ],
+  "IA_NextWeaponSlot": [
+   "MouseScrollDown@IMC_DefaultContext",
+   "Gamepad_DPad_Right@IMC_DefaultContext"
+  ],
+  "IA_Objective_NextPage": [
+   "PageUp@IMC_DefaultContext"
+  ],
+  "IA_PickUp": [
+   "P@IMC_DefaultContext"
+  ],
+  "IA_Placement_Cancel": [
+   "RightMouseButton@IMC_BuildMode",
+   "RightMouseButton@IMC_Placement"
+  ],
+  "IA_Placement_Lower": [
+   "Q@IMC_Placement",
+   "Gamepad_LeftShoulder@IMC_Placement"
+  ],
+  "IA_Placement_Place": [
+   "LeftMouseButton@IMC_BuildMode",
+   "Gamepad_RightTrigger@IMC_BuildMode",
+   "LeftMouseButton@IMC_Placement",
+   "Gamepad_RightTrigger@IMC_Placement"
+  ],
+  "IA_Placement_Raise": [
+   "E@IMC_Placement",
+   "Gamepad_RightShoulder@IMC_Placement"
+  ],
+  "IA_Placement_RotateCCW": [
+   "MouseScrollUp@IMC_BuildMode",
+   "Gamepad_DPad_Left@IMC_BuildMode",
+   "MouseScrollUp@IMC_Placement",
+   "Gamepad_DPad_Left@IMC_Placement"
+  ],
+  "IA_Placement_RotateCW": [
+   "MouseScrollDown@IMC_BuildMode",
+   "Gamepad_DPad_Right@IMC_BuildMode",
+   "MouseScrollDown@IMC_Placement",
+   "Gamepad_DPad_Right@IMC_Placement"
+  ],
+  "IA_Placement_Take": [
+   "P@IMC_Placement"
+  ],
+  "IA_PlayerPing": [
+   "MiddleMouseButton@IMC_DefaultContext"
+  ],
+  "IA_PreviousWeaponSlot": [
+   "MouseScrollUp@IMC_DefaultContext",
+   "Gamepad_DPad_Left@IMC_DefaultContext"
+  ],
+  "IA_PrimaryFire": [
+   "LeftMouseButton@IMC_DefaultContext",
+   "Gamepad_RightTrigger@IMC_DefaultContext"
+  ],
+  "IA_PrimaryPanels": [
+   "Tab@IMC_DefaultContext"
+  ],
+  "IA_QuickMenu": [
+   "N@IMC_DefaultContext"
+  ],
+  "IA_Redo": [
+   "Y@IMC_DefaultContext",
+   "Gamepad_RightShoulder@IMC_DefaultContext"
+  ],
+  "IA_Reload": [
+   "R@IMC_DefaultContext",
+   "Gamepad_FaceButton_Left@IMC_DefaultContext"
+  ],
+  "IA_SecondaryFire": [
+   "RightMouseButton@IMC_DefaultContext",
+   "Gamepad_LeftTrigger@IMC_DefaultContext",
+   "RightMouseButton@IMC_GameWorldActiveContext",
+   "Gamepad_LeftTrigger@IMC_GameWorldActiveContext"
+  ],
+  "IA_SheatheWeapon": [
+   "Zero@IMC_DefaultContext"
+  ],
+  "IA_SitToggleView": [
+   "F1@IMC_DefaultContext"
+  ],
+  "IA_Social": [
+   "O@IMC_DefaultContext"
+  ],
+  "IA_Sprint": [
+   "LeftShift@IMC_DefaultContext",
+   "Gamepad_LeftThumbstick@IMC_DefaultContext"
+  ],
+  "IA_StickLook": [
+   "Gamepad_Right2D@IMC_DefaultContext"
+  ],
+  "IA_StickMove": [
+   "Gamepad_Left2D@IMC_DefaultContext"
+  ],
+  "IA_ToggleAutoRun": [
+   "Backslash@IMC_DefaultContext",
+   "ThumbMouseButton2@IMC_DefaultContext",
+   "Gamepad_DPad_Up@IMC_DefaultContext"
+  ],
+  "IA_ToggleGhost": [
+   "Alt+Shift+E@IMC_DefaultContext"
+  ],
+  "IA_ToggleUIVisibility": [
+   "Alt+Z@IMC_DefaultContext"
+  ],
+  "IA_ToggleView": [
+   "Home@IMC_DefaultContext"
+  ],
+  "IA_Tooltips_Actions": [
+   "LeftMouseButton@IMC_DefaultContext"
+  ],
+  "IA_Tooltips_Collapse": [
+   "R@IMC_DefaultContext"
+  ],
+  "IA_Tooltips_Compare": [
+   "LeftAlt@IMC_DefaultContext"
+  ],
+  "IA_Tooltips_Hide": [
+   "F@IMC_DefaultContext"
+  ],
+  "IA_Tooltips_Primary": [
+   "RightMouseButton@IMC_DefaultContext"
+  ],
+  "IA_UI_GenericAccept": [
+   "Enter@IMC_UI_FrontendCommon"
+  ],
+  "IA_UI_GenericBack": [
+   "Escape@IMC_UI_CharacterCreate",
+   "Escape@IMC_UI_FrontendCommon"
+  ],
+  "IA_UI_RandomizeCharacter": [
+   "R@IMC_UI_CharacterCreate",
+   "Gamepad_FaceButton_Left@IMC_UI_CharacterCreate"
+  ],
+  "IA_UI_RotateCharacter": [
+   "MouseX@IMC_UI_CharacterCreate"
+  ],
+  "IA_UI_ToggleEpicClothes": [
+   "E@IMC_UI_CharacterCreate"
+  ],
+  "IA_UI_ToggleSoftLock": [
+   "MiddleMouseButton@IMC_UI_Context"
+  ],
+  "IA_UI_Zoom": [
+   "MouseWheelAxis@IMC_UI_CharacterCreate"
+  ],
+  "IA_Undo": [
+   "Z@IMC_DefaultContext",
+   "Gamepad_LeftShoulder@IMC_DefaultContext"
+  ],
+  "IA_UtilityItem": [
+   "H@IMC_DefaultContext",
+   "Gamepad_DPad_Down@IMC_DefaultContext"
+  ],
+  "IA_VoicePushToTalk": [
+   "V@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot1": [
+   "One@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot10": [
+   "S@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot2": [
+   "Two@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot3": [
+   "Three@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot4": [
+   "Four@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot5": [
+   "Five@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot6": [
+   "Six@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot7": [
+   "Seven@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot8": [
+   "Eight@IMC_DefaultContext"
+  ],
+  "IA_WeaponSlot9": [
+   "W@IMC_DefaultContext"
+  ],
+  "IA_WeaponWheel": [
+   "X@IMC_DefaultContext"
+  ]
+ }
+}

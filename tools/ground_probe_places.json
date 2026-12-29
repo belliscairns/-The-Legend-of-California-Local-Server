@@ -1,0 +1,726 @@
+{
+ "about": "The places the ground probe visits (tools/ground_probe.py --make wrote this; do not edit by hand). x, y: where the body is put, whole units. put: the height it is put at, `drop` above the highest ground known there (in the wreck: above the old feet). grounds: what was known when the list was made: 'the old feet' MEASURED (where the game itself reported the body, old runs), 'the game's 1 m files' READ from the game's files (two triangles a cell), 'the server's land' the 8 m map, 'the server's land with its sites and pads' true_ground.low, 'the outpost's pad' the outpost's height + 100 (proven at Woodworking only). expect: the ground a measured place is held against, to `within` units; empty where nothing is sure. OURS: which places, the drops, the order (always the nearest next).",
+ "made": {
+  "when": "2026-12-29",
+  "feet": "truth.jsonl, 6112 places",
+  "left over": "tail_points.json, 57 places in 8 clumps",
+  "control": "55 standing places on wild land passed (stood 1 s or longer, files within 1 of the feet, slope at most 15 degrees, dry and no step for 3 m round, no known tree or rock within 3 m); taken: 4 where the 8 m map is 15 or more off, then 8 others, each the one farthest from all taken",
+  "outposts": "of each kind the one nearest the start; on its pad (full share, no house for 3 m round, 2 m where the pad is narrow, 3 m from every thing the outpost's table names) the spot where the wild land lies furthest from the pad's height, and a second one far from it",
+  "wreck": "5 standing places inside the site where the 8 m map lies 100 to 300 above the old feet",
+  "walk": "the key W for 0.25 s"
+ },
+ "sets": {
+  "control": [
+   {
+    "name": "control-01",
+    "x": -293244,
+    "y": -143954,
+    "put": 2548,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 2391.8,
+     "the game's 1 m files": 2391.7,
+     "the server's land": 2397.8,
+     "the server's land with its sites and pads": 2397.8
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 5 s in run 20261226-232043; the 8 m map is 6 off there"
+   },
+   {
+    "name": "control-02",
+    "x": -324581,
+    "y": -128229,
+    "put": 3642,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 3443.0,
+     "the game's 1 m files": 3443.0,
+     "the server's land": 3491.9,
+     "the server's land with its sites and pads": 3491.9
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 9 s in run 20261226-232043; the 8 m map is 49 off there"
+   },
+   {
+    "name": "control-03",
+    "x": -331456,
+    "y": -125342,
+    "put": 5188,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 5037.8,
+     "the game's 1 m files": 5037.5,
+     "the server's land": 5030.1,
+     "the server's land with its sites and pads": 5030.1
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 15 s in run 20261226-232043; the 8 m map is 8 off there"
+   },
+   {
+    "name": "control-04",
+    "x": -297745,
+    "y": -184181,
+    "put": 2380,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 2223.0,
+     "the game's 1 m files": 2223.0,
+     "the server's land": 2229.6,
+     "the server's land with its sites and pads": 2229.6
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 14 s in run 20261226-232043; the 8 m map is 7 off there"
+   },
+   {
+    "name": "control-05",
+    "x": -279109,
+    "y": -180612,
+    "put": 3904,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 3741.7,
+     "the game's 1 m files": 3741.7,
+     "the server's land": 3753.7,
+     "the server's land with its sites and pads": 3753.7
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 4 s in run 20261226-232043; the 8 m map is 12 off there"
+   },
+   {
+    "name": "control-06",
+    "x": -305603,
+    "y": -218613,
+    "put": 6740,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 6589.4,
+     "the game's 1 m files": 6589.5,
+     "the server's land": 6574.0,
+     "the server's land with its sites and pads": 6574.0
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 9 s in run 20261226-232043; the 8 m map is 15 off there"
+   },
+   {
+    "name": "control-07",
+    "x": -349007,
+    "y": -290026,
+    "put": 8072,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 7913.3,
+     "the game's 1 m files": 7913.4,
+     "the server's land": 7921.3,
+     "the server's land with its sites and pads": 7921.3
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 2 s in run 20261226-232043; the 8 m map is 8 off there"
+   },
+   {
+    "name": "control-08",
+    "x": -217817,
+    "y": -187029,
+    "put": 5955,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 5804.4,
+     "the game's 1 m files": 5804.4,
+     "the server's land": 5802.5,
+     "the server's land with its sites and pads": 5802.5
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 1 s in run 20261228-154851; the 8 m map is 2 off there"
+   },
+   {
+    "name": "control-09",
+    "x": -196974,
+    "y": -194203,
+    "put": 2307,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 2157.0,
+     "the game's 1 m files": 2156.9,
+     "the server's land": 2140.0,
+     "the server's land with its sites and pads": 2140.0
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 8 s in run 20261228-154851; the 8 m map is 17 off there"
+   },
+   {
+    "name": "control-10",
+    "x": -189230,
+    "y": -227827,
+    "put": 4573,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 4400.7,
+     "the game's 1 m files": 4400.6,
+     "the server's land": 4422.3,
+     "the server's land with its sites and pads": 4422.3
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 12 s in run 20261228-154851; the 8 m map is 21 off there"
+   },
+   {
+    "name": "control-11",
+    "x": -137512,
+    "y": -80444,
+    "put": 8564,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 8413.8,
+     "the game's 1 m files": 8413.8,
+     "the server's land": 8401.7,
+     "the server's land with its sites and pads": 8401.7
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 21 s in run 20261228-154851; the 8 m map is 12 off there"
+   },
+   {
+    "name": "control-12",
+    "x": -147779,
+    "y": -71435,
+    "put": 5214,
+    "drop": 150,
+    "grounds": {
+     "the old feet": 5045.5,
+     "the game's 1 m files": 5045.5,
+     "the server's land": 5063.9,
+     "the server's land with its sites and pads": 5063.9
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "wild land; the body stood here for 8 s in run 20261228-154851; the 8 m map is 18 off there"
+   }
+  ],
+  "outposts": [
+   {
+    "name": "woodworking-1",
+    "x": -312897,
+    "y": -130495,
+    "put": 2585,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 2384.4,
+     "the game's 1 m files": 2219.7,
+     "the server's land": 2221.2,
+     "the server's land with its sites and pads": 2384.4
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Woodworking at -313200, -130800: on its pad (its height 2284.4 + 100), no house within 3 m; the wild land is 165 from the pad's height there; the one kind where the pad is proven"
+   },
+   {
+    "name": "prospector-1",
+    "x": -275025,
+    "y": -245770,
+    "put": 2514,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 2313.2,
+     "the game's 1 m files": 2000.6,
+     "the server's land": 2019.0,
+     "the server's land with its sites and pads": 2313.2
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Prospector at -274800, -246800: on its pad (its height 2213.2 + 100), no house within 3 m; the wild land is 313 from the pad's height there"
+   },
+   {
+    "name": "prospector-2",
+    "x": -275552,
+    "y": -247244,
+    "put": 2514,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 2313.2,
+     "the game's 1 m files": 2210.9,
+     "the server's land": 2209.7,
+     "the server's land with its sites and pads": 2313.2
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Prospector at -274800, -246800: on its pad (its height 2213.2 + 100), no house within 3 m; the wild land is 102 from the pad's height there"
+   },
+   {
+    "name": "armor-2",
+    "x": -400096,
+    "y": -299371,
+    "put": 4040,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 3839.6,
+     "the game's 1 m files": 3737.1,
+     "the server's land": 3732.9,
+     "the server's land with its sites and pads": 3839.6
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Armor at -400400, -299600: on its pad (its height 3739.6 + 100), no house within 2 m; the wild land is 103 from the pad's height there"
+   },
+   {
+    "name": "armor-1",
+    "x": -399514,
+    "y": -300971,
+    "put": 4040,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 3839.6,
+     "the game's 1 m files": 3676.0,
+     "the server's land": 3678.8,
+     "the server's land with its sites and pads": 3839.6
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Armor at -400400, -299600: on its pad (its height 3739.6 + 100), no house within 2 m; the wild land is 164 from the pad's height there"
+   },
+   {
+    "name": "weapons-2",
+    "x": -194483,
+    "y": -78620,
+    "put": 696,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 424.9,
+     "the game's 1 m files": 495.7,
+     "the server's land": 490.7,
+     "the server's land with its sites and pads": 424.9
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Weapons at -194000, -77200: on its pad (its height 324.9 + 100), no house within 3 m; the wild land is 71 from the pad's height there"
+   },
+   {
+    "name": "weapons-1",
+    "x": -195197,
+    "y": -76434,
+    "put": 625,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 424.9,
+     "the game's 1 m files": 125.5,
+     "the server's land": 136.0,
+     "the server's land with its sites and pads": 424.9
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Weapons at -194000, -77200: on its pad (its height 324.9 + 100), no house within 3 m; the wild land is 299 from the pad's height there"
+   },
+   {
+    "name": "general-1",
+    "x": -229850,
+    "y": 22079,
+    "put": 1044,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 843.3,
+     "the game's 1 m files": 731.1,
+     "the server's land": 724.5,
+     "the server's land with its sites and pads": 843.3
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_General at -229200, 22800: on its pad (its height 743.3 + 100), no house within 3 m; the wild land is 112 from the pad's height there"
+   },
+   {
+    "name": "general-2",
+    "x": -228321,
+    "y": 22698,
+    "put": 1044,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 843.3,
+     "the game's 1 m files": 770.1,
+     "the server's land": 771.2,
+     "the server's land with its sites and pads": 843.3
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_General at -229200, 22800: on its pad (its height 743.3 + 100), no house within 3 m; the wild land is 73 from the pad's height there"
+   },
+   {
+    "name": "food-2",
+    "x": -189248,
+    "y": 121641,
+    "put": 1719,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 1518.3,
+     "the game's 1 m files": 1458.4,
+     "the server's land": 1458.7,
+     "the server's land with its sites and pads": 1518.3
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Food at -189200, 122800: on its pad (its height 1418.3 + 100), no house within 3 m; the wild land is 60 from the pad's height there"
+   },
+   {
+    "name": "food-1",
+    "x": -187950,
+    "y": 121519,
+    "put": 1719,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 1518.3,
+     "the game's 1 m files": 1374.1,
+     "the server's land": 1375.2,
+     "the server's land with its sites and pads": 1518.3
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Food at -189200, 122800: on its pad (its height 1418.3 + 100), no house within 3 m; the wild land is 144 from the pad's height there"
+   },
+   {
+    "name": "horse-1",
+    "x": -90538,
+    "y": -12758,
+    "put": 6770,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 6569.1,
+     "the game's 1 m files": 6467.0,
+     "the server's land": 6467.4,
+     "the server's land with its sites and pads": 6569.1
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Horse at -90000, -14000: on its pad (its height 6469.1 + 100), no house within 2 m; the wild land is 102 from the pad's height there"
+   },
+   {
+    "name": "horse-2",
+    "x": -88957,
+    "y": -12737,
+    "put": 6835,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 6569.1,
+     "the game's 1 m files": 6632.5,
+     "the server's land": 6634.1,
+     "the server's land with its sites and pads": 6569.1
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Horse at -90000, -14000: on its pad (its height 6469.1 + 100), no house within 2 m; the wild land is 63 from the pad's height there"
+   },
+   {
+    "name": "fishing-2",
+    "x": -401532,
+    "y": -646683,
+    "put": 300,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 100.0,
+     "the game's 1 m files": 86.5,
+     "the server's land": 94.6,
+     "the server's land with its sites and pads": 100.0
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Fishing at -401774, -647894: on its pad (its height 0.0 + 100), no house within 3 m; the wild land is 13 from the pad's height there"
+   },
+   {
+    "name": "fishing-1",
+    "x": -402985,
+    "y": -647652,
+    "put": 300,
+    "drop": 200,
+    "grounds": {
+     "the outpost's pad": 100.0,
+     "the game's 1 m files": -59.2,
+     "the server's land": -58.6,
+     "the server's land with its sites and pads": 100.0
+    },
+    "expect": "the outpost's pad",
+    "within": 15.0,
+    "what": "Outpost_Fishing at -401774, -647894: on its pad (its height 0.0 + 100), no house within 3 m; the wild land is 159 from the pad's height there"
+   }
+  ],
+  "clumps": [
+   {
+    "name": "clump-A-1",
+    "x": -301736,
+    "y": -133259,
+    "put": 2035,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 1781.6,
+     "the game's 1 m files": 1834.4,
+     "the server's land": 1832.8,
+     "the server's land with its sites and pads": 1832.8
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 1781.6 in run 20261226-232043, the 1 m files say +52.8 more; 27 such places in this clump"
+   },
+   {
+    "name": "clump-A-3",
+    "x": -300980,
+    "y": -134122,
+    "put": 2047,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 1828.0,
+     "the game's 1 m files": 1846.9,
+     "the server's land": 1846.6,
+     "the server's land with its sites and pads": 1846.6
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 1828.0 in run 20261226-232043, the 1 m files say +18.9 more; 27 such places in this clump"
+   },
+   {
+    "name": "clump-A-2",
+    "x": -303457,
+    "y": -132484,
+    "put": 2010,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 1794.0,
+     "the game's 1 m files": 1809.3,
+     "the server's land": 1802.1,
+     "the server's land with its sites and pads": 1802.1
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 1794.0 in run 20261226-232043, the 1 m files say +15.3 more; 27 such places in this clump"
+   },
+   {
+    "name": "clump-D-2",
+    "x": -310930,
+    "y": -132426,
+    "put": 2296,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 2075.8,
+     "the game's 1 m files": 2051.5,
+     "the server's land": 2046.6,
+     "the server's land with its sites and pads": 2095.6
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 2075.8 in run 20261226-232043, the 1 m files say -24.3 more; 6 such places in this clump"
+   },
+   {
+    "name": "clump-D-1",
+    "x": -311420,
+    "y": -132553,
+    "put": 2382,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 2170.5,
+     "the game's 1 m files": 2089.9,
+     "the server's land": 2080.5,
+     "the server's land with its sites and pads": 2181.6
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 2170.5 in run 20261226-232043, the 1 m files say -80.6 more; 6 such places in this clump"
+   },
+   {
+    "name": "clump-E-1",
+    "x": -297540,
+    "y": -138508,
+    "put": 2280,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 2079.7,
+     "the game's 1 m files": 2064.1,
+     "the server's land": 2065.3,
+     "the server's land with its sites and pads": 2065.3
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 2079.7 in run 20261226-232043, the 1 m files say -15.6 more; 2 such places in this clump"
+   },
+   {
+    "name": "clump-B-1",
+    "x": -290775,
+    "y": -181660,
+    "put": 4527,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 4231.8,
+     "the game's 1 m files": 4326.3,
+     "the server's land": 4324.5,
+     "the server's land with its sites and pads": 4324.5
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 4231.8 in run 20261226-232043, the 1 m files say +94.5 more; 10 such places in this clump"
+   },
+   {
+    "name": "clump-B-3",
+    "x": -290383,
+    "y": -181628,
+    "put": 4590,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 4364.0,
+     "the game's 1 m files": 4389.4,
+     "the server's land": 4389.0,
+     "the server's land with its sites and pads": 4389.0
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 4364.0 in run 20261226-232043, the 1 m files say +25.5 more; 10 such places in this clump"
+   },
+   {
+    "name": "clump-B-2",
+    "x": -291292,
+    "y": -182188,
+    "put": 4451,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 4223.0,
+     "the game's 1 m files": 4243.9,
+     "the server's land": 4250.8,
+     "the server's land with its sites and pads": 4250.8
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 4223.0 in run 20261226-232043, the 1 m files say +20.9 more; 10 such places in this clump"
+   },
+   {
+    "name": "clump-G-1",
+    "x": -272008,
+    "y": -178939,
+    "put": 2083,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 1882.5,
+     "the game's 1 m files": 1856.1,
+     "the server's land": 1856.6,
+     "the server's land with its sites and pads": 1856.6
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 1882.5 in run 20261226-232043, the 1 m files say -26.5 more; 1 such places in this clump"
+   },
+   {
+    "name": "clump-F-1",
+    "x": -204209,
+    "y": -191962,
+    "put": 2472,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 2271.5,
+     "the game's 1 m files": 2166.7,
+     "the server's land": 2176.1,
+     "the server's land with its sites and pads": 2176.1
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 2271.5 in run 20261228-154851, the 1 m files say -104.7 more; 2 such places in this clump"
+   },
+   {
+    "name": "clump-H-1",
+    "x": -147223,
+    "y": -71883,
+    "put": 5343,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 5142.9,
+     "the game's 1 m files": 5121.7,
+     "the server's land": 5131.5,
+     "the server's land with its sites and pads": 5131.5
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 5142.9 in run 20261228-154851, the 1 m files say -21.1 more; 1 such places in this clump"
+   },
+   {
+    "name": "clump-C-1",
+    "x": -322724,
+    "y": -259489,
+    "put": 7134,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 6888.0,
+     "the game's 1 m files": 6933.2,
+     "the server's land": 6926.1,
+     "the server's land with its sites and pads": 6926.1
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 6888.0 in run 20261226-232043, the 1 m files say +45.3 more; 8 such places in this clump"
+   },
+   {
+    "name": "clump-C-2",
+    "x": -322965,
+    "y": -260248,
+    "put": 7002,
+    "drop": 200,
+    "grounds": {
+     "the old feet": 6801.1,
+     "the game's 1 m files": 6780.5,
+     "the server's land": 6793.4,
+     "the server's land with its sites and pads": 6793.4
+    },
+    "expect": "",
+    "within": 5.0,
+    "what": "left over: the feet walked here at 6801.1 in run 20261226-232043, the 1 m files say -20.4 more; 8 such places in this clump"
+   }
+  ],
+  "wreck": [
+   {
+    "name": "wreck-1",
+    "x": -293125,
+    "y": -95287,
+    "put": 544,
+    "drop": 250,
+    "grounds": {
+     "the old feet": 293.8,
+     "the game's 1 m files": 602.2,
+     "the server's land": 564.6,
+     "the server's land with its sites and pads": 564.6
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "inside the ShipwreckC site by the start beach, where the sacks of 28 December hung; the body stood here in run 20261228-154851; the 8 m map lies 271 above those feet"
+   },
+   {
+    "name": "wreck-3",
+    "x": -293213,
+    "y": -95365,
+    "put": 612,
+    "drop": 250,
+    "grounds": {
+     "the old feet": 362.0,
+     "the game's 1 m files": 660.9,
+     "the server's land": 621.8,
+     "the server's land with its sites and pads": 621.8
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "inside the ShipwreckC site by the start beach, where the sacks of 28 December hung; the body stood here in run 20261228-154851; the 8 m map lies 260 above those feet"
+   },
+   {
+    "name": "wreck-2",
+    "x": -293494,
+    "y": -95136,
+    "put": 590,
+    "drop": 250,
+    "grounds": {
+     "the old feet": 339.8,
+     "the game's 1 m files": 637.0,
+     "the server's land": 622.9,
+     "the server's land with its sites and pads": 622.9
+    },
+    "expect": "the old feet",
+    "within": 5.0,
+    "what": "inside the ShipwreckC site by the start beach, where the sacks of 28 December hung; the body stood here in run 20261228-154851; the 8 m map lies 283 above those feet"
+   }
+  ]
+ }
+}

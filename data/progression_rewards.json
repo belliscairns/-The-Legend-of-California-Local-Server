@@ -1,0 +1,257 @@
+{
+  "about": "Company (Ranch) challenge/chapter rewards and world-job reward bases, READ from the game's own data assets (build 0.1.25612). Game data: never into Git. Made by emulator_out/swarm4/progression-b/3/make_progression_data.py",
+  "challenge": {
+    "CRI_Journal_TentPlaceables": {
+      "set": "company",
+      "tier": 1,
+      "reward": {
+        "items": [
+          [
+            "cooked_food_jerky",
+            2
+          ],
+          [
+            "cloth",
+            10
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier1 Challenges[0].Reward -> STUI_MailCreationInfo_Chapter1CabinRewards"
+    },
+    "CRI_Journal_Cooking_2": {
+      "set": "company",
+      "tier": 2,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_food_biscuits",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier2 Challenges[11].Reward -> STUI_MailCreationInfo_Chapter2_Cooking_Rewards"
+    },
+    "CRI_Journal_KillAnimals_2": {
+      "set": "company",
+      "tier": 2,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_food_pemmican",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier2 Challenges[14].Reward -> STUI_MailCreationInfo_Chapter2_KillAnimal_Rewards"
+    },
+    "CRI_Journal_PvP_T2": {
+      "set": "company",
+      "tier": 2,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_weapon_mod_sa_pistol_large_cylinder",
+            1
+          ],
+          [
+            "weapon_mod_bench",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier2 Challenges[16].Reward -> STUI_MailCreationInfo_Chapter2_PvP_Rewards"
+    },
+    "CRI_Journal_PvP_T3": {
+      "set": "company",
+      "tier": 3,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_weapon_mod_lever_action_rifle_scope",
+            1
+          ],
+          [
+            "crafting_recipe_weapon_mod_db_shotgun_sawed_off",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier3 Challenges[13].Reward -> STUI_MailCreationInfo_Chapter3_PvP_Rewards"
+    },
+    "CRI_Journal_KillAnimals_4": {
+      "set": "company",
+      "tier": 4,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_hunting_bag_t4",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier4 Challenges[5].Reward -> STUI_MailCreationInfo_Chapter4_KillAnimal_Rewards"
+    },
+    "CRI_Journal_PvP_T4": {
+      "set": "company",
+      "tier": 4,
+      "reward": {
+        "items": [
+          [
+            "crafting_recipe_weapon_mod_pump_shotgun_snap_port",
+            1
+          ],
+          [
+            "crafting_recipe_weapon_mod_bolt_action_rifle_power_stock",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier4 Challenges[12].Reward -> STUI_MailCreationInfo_Chapter4_PvP_Rewards"
+    },
+    "Ranch_Tier1": {
+      "set": "company",
+      "tier": 1,
+      "reward": {
+        "items": [
+          [
+            "processing_station_industrial_furnace",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier1 Rewards[0] (NextTier, Threshold 7) -> STUI_MailCreationInfo_Chapter1Rewards",
+      "kind": "next_tier",
+      "threshold": 7
+    },
+    "Ranch_Tier1_Full": {
+      "set": "company",
+      "tier": 1,
+      "reward": {
+        "money": {
+          "coins": 100
+        },
+        "items": [
+          [
+            "component_weapon_rare_t1_t2_t3",
+            2
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier1 Rewards[1] (full completion) -> STUI_MailCreationInfo_Chapter1Rewards_Full",
+      "kind": "full"
+    },
+    "Ranch_Tier2": {
+      "set": "company",
+      "tier": 2,
+      "reward": {
+        "money": {
+          "coins": 100
+        }
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier2 Rewards[0] (NextTier, Threshold 14) -> STUI_MailCreationInfo_Chapter2Rewards",
+      "kind": "next_tier",
+      "threshold": 14
+    },
+    "Ranch_Tier2_Full": {
+      "set": "company",
+      "tier": 2,
+      "reward": {
+        "money": {
+          "coins": 200
+        },
+        "items": [
+          [
+            "furniture_picture_frame_04",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier2 Rewards[1] (full completion) -> STUI_MailCreationInfo_Chapter2Rewards_Full",
+      "kind": "full"
+    },
+    "Ranch_Tier3": {
+      "set": "company",
+      "tier": 3,
+      "reward": {},
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier3 Rewards[0] (NextTier, Threshold 11); mail has no attachments -> STUI_MailCreationInfo_Chapter3Rewards",
+      "kind": "next_tier",
+      "threshold": 11
+    },
+    "Ranch_Tier3_Full": {
+      "set": "company",
+      "tier": 3,
+      "reward": {
+        "money": {
+          "coins": 250
+        },
+        "items": [
+          [
+            "consumable_challenge_random_uncommon_recipe",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier3 Rewards[1] (full completion) -> STUI_MailCreationInfo_Chapter3Rewards_Full",
+      "kind": "full"
+    },
+    "Ranch_Tier4_Full": {
+      "set": "company",
+      "tier": 4,
+      "reward": {
+        "money": {
+          "coins": 500
+        },
+        "items": [
+          [
+            "quartz",
+            50
+          ],
+          [
+            "consumable_challenge_random_rare_recipe",
+            1
+          ]
+        ]
+      },
+      "by_mail": true,
+      "source": "STUI_ChallengeSet_Ranch_Tier4 Rewards[0] (full completion) -> STUI_MailCreationInfo_Chapter4Rewards_Full",
+      "kind": "full"
+    }
+  },
+  "job": {
+    "world_job_party": {
+      "set": "company",
+      "tier": null,
+      "reward": {
+        "money": {
+          "coins": 30
+        }
+      },
+      "by_mail": true,
+      "source": "STUI_JobReward_All_Gold MinCount=30 DCR_Item_Coins_Gold; +1 random item pick (STUI_JobReward_All_Items 30%% animal / 70%% human-enemy). x C_JobReward_TierScaling_Gold x C_JobReward_KillScaling_Gold (curves UNKNOWN)."
+    },
+    "world_job_personal": {
+      "set": "personal",
+      "tier": null,
+      "reward": {
+        "money": {
+          "cash": 13
+        }
+      },
+      "by_mail": true,
+      "source": "STUI_JobReward_Personal_All_Cash MinCount=13 (MaxCount 17) DCR_Item_Currency_Cash_Dollars; +25%% item (ammo) and PvP tokens when PvP active (base 5-6). x C_JobReward_TierScaling_Gold x kill scaling (curves UNKNOWN)."
+    }
+  }
+}

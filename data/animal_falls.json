@@ -1,0 +1,111 @@
+{
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear": {
+  "clip": "/Game/Alta/Animations/Wildlife/Bear/CLP_WILD_Bear_Death_Ragdoll_Pose.CLP_WILD_Bear_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 41.4
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep": {
+  "clip": "/Game/Alta/Animations/Wildlife/BigHorn/CLP_WILD_BHSheep_Death_Impulse_Pose.CLP_WILD_BHSheep_Death_Impulse_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 21.8
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison": {
+  "clip": "/Game/Alta/Animations/Wildlife/Bison/CLP_WILD_Bison_Ragdoll_Pose.CLP_WILD_Bison_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 39.4
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar": {
+  "clip": "/Game/Alta/Animations/Wildlife/Boar/New/CLP_WILD_Boar_Death_Ragdoll_Pose.CLP_WILD_Boar_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 15.7
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar": {
+  "clip": "/Game/Alta/Animations/Wildlife/Cats/Cougar/CLP_WILD_Cougar_Death_Ragdoll_Pose.CLP_WILD_Cougar_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 17.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote": {
+  "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Death_Ragdoll_Pose.CLP_WILD_Canine_Coyote_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 12.1
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox": {
+  "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Death_Ragdoll_Pose.CLP_WILD_Canine_Coyote_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 12.1
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Rabbit.AGV_AI_Quadruped_Rabbit": {
+  "clip": "/Game/Alta/Animations/Wildlife/Rabbit/CLP_WILD_Rabbit_Death_Ragdoll_Pose.CLP_WILD_Rabbit_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 10.6
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Raccoon.AGV_AI_Quadruped_Raccoon": {
+  "clip": "/Game/Alta/Animations/Wildlife/Raccoon/CLP_WILD_Raccoon_Ragdoll_Death_Pose.CLP_WILD_Raccoon_Ragdoll_Death_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 12.9
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Snake.AGV_AI_Quadruped_Snake": {
+  "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Snake/CLP_WILD_Snake_Death_Pose.CLP_WILD_Snake_Death_Pose",
+  "seconds": 0.6,
+  "tip": 0.0,
+  "lift": 0.3
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Tortoise.AGV_AI_Quadruped_Tortoise": {
+  "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Tortoise/CLP_WILD_Tortoise_Death_Ragdoll_Pose.CLP_WILD_Tortoise_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 0.0,
+  "lift": 0.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf": {
+  "clip": "/Game/Alta/Animations/Wildlife/Wolf/CLP_WILD_Canine_Wolf_Death_Ragdoll_Pose.CLP_WILD_Canine_Wolf_Death_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 17.3
+ },
+ "horse": {
+  "clip": "/Game/Alta/Animations/Wildlife/Horse/CLP_WILD_Horse_Ragdoll_Pose.CLP_WILD_Horse_Ragdoll_Pose",
+  "seconds": 0.6,
+  "tip": 90.0,
+  "lift": 24.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Bat.AGV_AI_Bird_Bat": {
+  "clip": "/Game/Alta/Animations/Wildlife/Birds/Bat/CLP_WILD_Bat_Death.CLP_WILD_Bat_Death",
+  "seconds": 0.5333,
+  "tip": 0.0,
+  "lift": 0.0,
+  "plays": true
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow": {
+  "clip": "/Game/Alta/Animations/Wildlife/Birds/Crow/CLP_WILD_Bird_Crow_Idle_Perched.CLP_WILD_Bird_Crow_Idle_Perched",
+  "seconds": 0.5,
+  "tip": 90.0,
+  "lift": 5.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle": {
+  "clip": "/Game/Alta/Animations/Wildlife/Birds/Eagle/CLP_WILD_Bird_Eagle_Idle_Perched.CLP_WILD_Bird_Eagle_Idle_Perched",
+  "seconds": 0.5,
+  "tip": 90.0,
+  "lift": 10.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull": {
+  "clip": "/Game/Alta/Animations/Wildlife/Birds/Gull/CLP_WILD_Bird_Gull_Idle_Perched.CLP_WILD_Bird_Gull_Idle_Perched",
+  "seconds": 0.5,
+  "tip": 90.0,
+  "lift": 7.0
+ },
+ "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture": {
+  "clip": "/Game/Alta/Animations/Wildlife/Birds/Vulture/CLP_WILD_Bird_Vulture_Idle_Perched.CLP_WILD_Bird_Vulture_Idle_Perched",
+  "seconds": 0.5,
+  "tip": 90.0,
+  "lift": 14.0
+ }
+}

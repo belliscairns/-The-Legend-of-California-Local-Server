@@ -1,0 +1,36 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217107744 (0xcf0cd20), serialized length 664 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+import "common.proto";
+import "fleet_config.proto";
+import "text_filter.proto";
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum NameChangePhaseProto {
+  NAME_CHANGE_PHASE_UNSPECIFIED = 0;
+  NAME_CHANGE_PHASE_ISSUED = 1;
+  NAME_CHANGE_PHASE_COMPLETED = 2;
+}
+
+message NameChangeReportRequest {
+  string puid = 1;
+  NameChangePhaseProto phase = 2;
+  string old_name = 3;
+  string placeholder_name = 4;
+  string new_name = 5;
+  string source = 6;
+  string policy_id = 7;
+  string reason_code = 8;
+  string occurred_at = 9;
+}
+
+message NameChangeReportResponse {
+  string event_id = 1;
+  string recorded_at = 2;
+}

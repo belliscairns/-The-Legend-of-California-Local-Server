@@ -1,0 +1,516 @@
+{
+"parts": {
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_LargeMessy.STUI_CharacterFacialHair_Beard_Medium_LargeMessy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_LargeMessy.MMO_Beard_Medium_LargeMessy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_MuttonChops.STUI_CharacterFacialHair_Beard_Medium_MuttonChops": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_MuttonChops.MMO_Beard_Medium_MuttonChops",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_Scruffy.STUI_CharacterFacialHair_Beard_Medium_Scruffy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_Scruffy.MMO_Beard_Medium_Scruffy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_SoulPatchHungarian.STUI_CharacterFacialHair_Beard_Medium_SoulPatchHungarian": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_SoulPatchHungarian.MMO_Beard_Medium_SoulPatchHungarian",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_Stubble.STUI_CharacterFacialHair_Beard_Medium_Stubble": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_Stubble.MMO_Beard_Medium_Stubble",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_ThickScruffyGoatee.STUI_CharacterFacialHair_Beard_Medium_ThickScruffyGoatee": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_ThickyScruffyGoatee.MMO_Beard_Medium_ThickyScruffyGoatee",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Beard/STUI_CharacterFacialHair_Beard_Medium_ThinScruffyGoatee.STUI_CharacterFacialHair_Beard_Medium_ThinScruffyGoatee": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Beard/MMO_Beard_Medium_ThinScruffyGoatee.MMO_Beard_Medium_ThinScruffyGoatee",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_HandleBar.STUI_CharacterFacialHair_Mustache_Medium_HandleBar": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_HandleBar.MMO_Mustache_Medium_HandleBar",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_HandlebarCurledTip.STUI_CharacterFacialHair_Mustache_Medium_HandlebarCurledTip": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_HandlebarCurledTip.MMO_Mustache_Medium_HandlebarCurledTip",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_HandlebarHungarian.STUI_CharacterFacialHair_Mustache_Medium_HandlebarHungarian": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_HandlebarHungarian.MMO_Mustache_Medium_HandlebarHungarian",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_LargeMessy.STUI_CharacterFacialHair_Mustache_Medium_LargeMessy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_LargeMessy.MMO_Mustache_Medium_LargeMessy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_Scruffy.STUI_CharacterFacialHair_Mustache_Medium_Scruffy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_Scruffy.MMO_Mustache_Medium_Scruffy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_Stubble.STUI_CharacterFacialHair_Mustache_Medium_Stubble": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_Stubble.MMO_Mustache_Medium_Stubble",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_ThickyScruffy.STUI_CharacterFacialHair_Mustache_Medium_ThickyScruffy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_ThickyScruffy.MMO_Mustache_Medium_ThickyScruffy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/Mustache/STUI_CharacterFacialHair_Mustache_Medium_ThinScruffy.STUI_CharacterFacialHair_Mustache_Medium_ThinScruffy": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/Mustache/MMO_Mustache_Medium_ThinScruffy.MMO_Mustache_Medium_ThinScruffy",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Beard_LargeMessy_01.STUI_CharacterFacialHair_Medium_Beard_LargeMessy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_LargeMessy_01.MMO_Facial_Hair_Medium_Beard_LargeMessy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Beard_Scruffy_01.STUI_CharacterFacialHair_Medium_Beard_Scruffy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_Scruffy_01.MMO_Facial_Hair_Medium_Beard_Scruffy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Beard_SoulPatchHungarian_01.STUI_CharacterFacialHair_Medium_Beard_SoulPatchHungarian_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_SoulPatchHungarian_01.MMO_Facial_Hair_Medium_Beard_SoulPatchHungarian_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Beard_Stubble_01.STUI_CharacterFacialHair_Medium_Beard_Stubble_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_Stubble_01.MMO_Facial_Hair_Medium_Beard_Stubble_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Beard_ThickyScruffyGoatee_01.STUI_CharacterFacialHair_Medium_Beard_ThickyScruffyGoatee_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_ThickyScruffyGoatee_01.MMO_Facial_Hair_Medium_Beard_ThickyScruffyGoatee_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_HandleBar_01.STUI_CharacterFacialHair_Medium_Mustache_HandleBar_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_HandleBar_01.MMO_Facial_Hair_Medium_Mustache_HandleBar_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_HandlebarCurledTip_01.STUI_CharacterFacialHair_Medium_Mustache_HandlebarCurledTip_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_HandlebarCurledTip_01.MMO_Facial_Hair_Medium_Mustache_HandlebarCurledTip_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_HandlebarHungarian.STUI_CharacterFacialHair_Medium_Mustache_HandlebarHungarian": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_HandlebarHungarian_01.MMO_Facial_Hair_Medium_Mustache_HandlebarHungarian_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_LargeMessy_01.STUI_CharacterFacialHair_Medium_Mustache_LargeMessy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_LargeMessy_01.MMO_Facial_Hair_Medium_Mustache_LargeMessy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_MuttonChops_01.STUI_CharacterFacialHair_Medium_Mustache_MuttonChops_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Beard_MuttonChops_01.MMO_Facial_Hair_Medium_Beard_MuttonChops_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_Scruffy_01.STUI_CharacterFacialHair_Medium_Mustache_Scruffy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_Scruffy_01.MMO_Facial_Hair_Medium_Mustache_Scruffy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/Facial_Hair/old/STUI_CharacterFacialHair_Medium_Mustache_ThickyScruffy_01.STUI_CharacterFacialHair_Medium_Mustache_ThickyScruffy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/_Old/MMO_Facial_Hair_Medium_Mustache_ThickyScruffy_01.MMO_Facial_Hair_Medium_Mustache_ThickyScruffy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Coiled_Short_01.STUI_CharacterHair_Coiled_Short_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Coiled_Short_01.MMO_Hair_Coiled_Short_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Curly_PonytailCurly_01.STUI_CharacterHair_Curly_PonytailCurly_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Curly_PonytailCurly_01.MMO_Hair_Curly_PonytailCurly_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Curly_TiedBack_F_01.STUI_CharacterHair_Curly_TiedBack_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Curly_TiedBack_F_01.MMO_Hair_Curly_TiedBack_F_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_BraidPigtail_01.STUI_CharacterHair_Medium_BraidPigtail_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_BraidPigtails_01.MMO_Hair_Medium_BraidPigtails_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_BraidPigtail_F_01.STUI_CharacterHair_Medium_BraidPigtail_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_BraidPigtails_01.MMO_Hair_Medium_BraidPigtails_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Braid_01.STUI_CharacterHair_Medium_Braid_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_Braid_01.MMO_Hair_Medium_Braid_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Braid_F_01.STUI_CharacterHair_Medium_Braid_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_Braid_01.MMO_Hair_Medium_Braid_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_BrushedBack_01.STUI_CharacterHair_Medium_BrushedBack_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_BrushedBack_01.MMO_Hair_01_Medium_BrushedBack_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_BrushedBack_F_01.STUI_CharacterHair_Medium_BrushedBack_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_BrushedBack_01.MMO_Hair_01_Medium_BrushedBack_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_CowgirlBob_F_01.STUI_CharacterHair_Medium_CowgirlBob_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_CowgirlBob_F_01.MMO_Hair_Medium_CowgirlBob_F_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_HalfUp_01.STUI_CharacterHair_Medium_HalfUp_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_HalfUp_F_01.MMO_Hair_Medium_HalfUp_F_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_LooseBun_01.STUI_CharacterHair_Medium_LooseBun_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_LooseBun_F_01.MMO_Hair_Medium_LooseBun_F_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Loose_01.STUI_CharacterHair_Medium_Loose_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_Loose_01.MMO_Hair_01_Medium_Loose_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Loose_F_01.STUI_CharacterHair_Medium_Loose_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_Loose_01.MMO_Hair_01_Medium_Loose_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_PonyTailCurls_01.STUI_CharacterHair_Medium_PonyTailCurls_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_PonyTailCurls_01.MMO_Hair_Medium_PonyTailCurls_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_PonyTailCurls_F_01.STUI_CharacterHair_Medium_PonyTailCurls_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_PonyTailCurls_01.MMO_Hair_Medium_PonyTailCurls_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_PonytailWavy_01.STUI_CharacterHair_Medium_PonytailWavy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_PonytailWavy_01.MMO_Hair_01_Medium_PonytailWavy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_PonytailWavy_F_01.STUI_CharacterHair_Medium_PonytailWavy_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Medium_PonytailWavy_01.MMO_Hair_01_Medium_PonytailWavy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Straight_01.STUI_CharacterHair_Medium_Straight_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_Straight_01.MMO_Hair_Medium_Straight_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Medium_Straight_F_01.STUI_CharacterHair_Medium_Straight_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Medium_Straight_01.MMO_Hair_Medium_Straight_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_BrushedBack_01.STUI_CharacterHair_Short_BrushedBack_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Short_BrushedBack_01.MMO_Hair_01_Short_BrushedBack_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Buzzcut_01.STUI_CharacterHair_Short_Buzzcut_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Buzzcut_01.MMO_Hair_Short_Buzzcut_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Buzzcut_F_01.STUI_CharacterHair_Short_Buzzcut_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Buzzcut_01.MMO_Hair_Short_Buzzcut_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Messy_01.STUI_CharacterHair_Short_Messy_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Messy_01.MMO_Hair_Short_Messy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Messy_F_01.STUI_CharacterHair_Short_Messy_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Messy_01.MMO_Hair_Short_Messy_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Pixie_01.STUI_CharacterHair_Short_Pixie_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Pixie_01.MMO_Hair_Short_Pixie_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_Pixie_F_01.STUI_CharacterHair_Short_Pixie_F_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_Short_Pixie_01.MMO_Hair_Short_Pixie_01",
+"/Game/Alta/UI/Widgets/Character/Hair/STUI_CharacterHair_Short_SidePart_01.STUI_CharacterHair_Short_SidePart_01": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hair/MMO_Hair_01_Short_Side_Part_01.MMO_Hair_01_Short_Side_Part_01",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Anna.STUI_CharacterHead_Anna": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Anna.MMO_Head_Anna",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Cody.STUI_CharacterHead_Cody": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Cody.MMO_Head_Cody",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Dale.STUI_CharacterHead_Dale": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Dale.MMO_Head_Dale",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Diego.STUI_CharacterHead_Diego": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Diego.MMO_Head_Diego",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Flint.STUI_CharacterHead_Flint": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Flint.MMO_Head_Flint",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Isabelle.STUI_CharacterHead_Isabelle": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Isabelle.MMO_Head_Isabelle",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Jessie.STUI_CharacterHead_Jessie": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Jessie.MMO_Head_Jessie",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Joseph.STUI_CharacterHead_Joseph": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Joseph.MMO_Head_Joseph",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Knox.STUI_CharacterHead_Knox": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Knox.MMO_Head_Knox",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Mae.STUI_CharacterHead_Mae": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Mae.MMO_Head_Mae",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Rosa.STUI_CharacterHead_Rosa": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Rosa.MMO_Head_Rosa",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Sofia.STUI_CharacterHead_Sofia": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Sofia.MMO_Head_Sofia",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Suna.STUI_CharacterHead_Suna": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Suna.MMO_Head_Suna",
+"/Game/Alta/UI/Widgets/Character/Heads/STUI_CharacterHead_Takwin.STUI_CharacterHead_Takwin": "/Game/Alta/Characters/MeshMixer/Human/Objects/Heads/MMO_Head_Takwin.MMO_Head_Takwin"
+},
+"undergarment": "/Game/Alta/Characters/MeshMixer/Human/Objects/MMO_Player_Undergarment.MMO_Player_Undergarment",
+"moves": {
+"pistol": {
+"walk": {
+"clip": "/Game/Alta/Animations/AI/Pistol/Patrol/CLP_CHAR_AI_Pistol_Patrol_Walk_F.CLP_CHAR_AI_Pistol_Patrol_Walk_F",
+"seconds": 5.1,
+"travel": 275.2,
+"side": 0.0
+},
+"run": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_Hip_Run_F.CLP_CHAR_AI_Pistol_Hip_Run_F",
+"seconds": 0.8,
+"travel": 340.0,
+"side": 0.0
+},
+"aim_walk": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Walk_F.CLP_CHAR_AI_Pistol_ADS_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"aim_walk_back": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Walk_B.CLP_CHAR_AI_Pistol_ADS_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"aim_walk_left": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Walk_L.CLP_CHAR_AI_Pistol_ADS_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.2
+},
+"aim_walk_right": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Walk_R.CLP_CHAR_AI_Pistol_ADS_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"creep": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Crouch_F.CLP_CHAR_AI_Pistol_ADS_Crouch_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"creep_back": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Crouch_B.CLP_CHAR_AI_Pistol_ADS_Crouch_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Crouch_L.CLP_CHAR_AI_Pistol_ADS_Crouch_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.2
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Crouch_R.CLP_CHAR_AI_Pistol_ADS_Crouch_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"idle": {
+"clip": "/Game/Alta/Animations/AI/Pistol/Factions/Desperado/CLP_CHAR_AI_Pistol_Patrol_Guard_Desperado_01.CLP_CHAR_AI_Pistol_Patrol_Guard_Desperado_01",
+"seconds": 65.5667
+},
+"aim": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Idle.CLP_CHAR_AI_Pistol_ADS_Idle",
+"seconds": 1.6667
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/AI/Pistol/CLP_CHAR_AI_Pistol_ADS_Crouch_Idle.CLP_CHAR_AI_Pistol_ADS_Crouch_Idle",
+"seconds": 1.0
+}
+},
+"carbine": {
+"walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Walk_F.CLP_CHAR_AI_Patrol_Rifle_Walk_F",
+"seconds": 5.0667,
+"travel": 297.9,
+"side": 0.0
+},
+"run": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_Hip_Run_F.CLP_CHAR_AI_Rifle_Hip_Run_F",
+"seconds": 0.8,
+"travel": 340.0,
+"side": 0.0
+},
+"aim_walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_F.CLP_CHAR_Ai_Rifle_ADS_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"aim_walk_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_B.CLP_CHAR_Ai_Rifle_ADS_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"aim_walk_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_L.CLP_CHAR_AI_Rifle_ADS_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"aim_walk_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_R.CLP_CHAR_AI_Rifle_ADS_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"creep": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F",
+"seconds": 1.0,
+"travel": 170.0,
+"side": 0.0
+},
+"creep_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.0
+},
+"idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Idle.CLP_CHAR_AI_Patrol_Rifle_Idle",
+"seconds": 38.0
+},
+"aim": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Idle.CLP_CHAR_AI_Rifle_ADS_Idle",
+"seconds": 1.6667
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Idle.CLP_CHAR_AI_Rifle_ADS_Crouch_Idle",
+"seconds": 1.6667
+}
+},
+"shotgun": {
+"walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Walk_F.CLP_CHAR_AI_Patrol_Rifle_Walk_F",
+"seconds": 5.0667,
+"travel": 297.9,
+"side": 0.0
+},
+"run": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_Hip_Run_F.CLP_CHAR_AI_Rifle_Hip_Run_F",
+"seconds": 0.8,
+"travel": 340.0,
+"side": 0.0
+},
+"aim_walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_F.CLP_CHAR_Ai_Rifle_ADS_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"aim_walk_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_B.CLP_CHAR_Ai_Rifle_ADS_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"aim_walk_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_L.CLP_CHAR_AI_Rifle_ADS_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"aim_walk_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_R.CLP_CHAR_AI_Rifle_ADS_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"creep": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F",
+"seconds": 1.0,
+"travel": 170.0,
+"side": 0.0
+},
+"creep_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.0
+},
+"idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Idle.CLP_CHAR_AI_Patrol_Rifle_Idle",
+"seconds": 38.0
+},
+"aim": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Idle.CLP_CHAR_AI_Rifle_ADS_Idle",
+"seconds": 1.6667
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Idle.CLP_CHAR_AI_Rifle_ADS_Crouch_Idle",
+"seconds": 1.6667
+}
+},
+"breech": {
+"walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Walk_F.CLP_CHAR_AI_Patrol_Rifle_Walk_F",
+"seconds": 5.0667,
+"travel": 297.9,
+"side": 0.0
+},
+"run": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_Hip_Run_F.CLP_CHAR_AI_Rifle_Hip_Run_F",
+"seconds": 0.8,
+"travel": 340.0,
+"side": 0.0
+},
+"aim_walk": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_F.CLP_CHAR_Ai_Rifle_ADS_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"aim_walk_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_Ai_Rifle_ADS_Walk_B.CLP_CHAR_Ai_Rifle_ADS_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"aim_walk_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_L.CLP_CHAR_AI_Rifle_ADS_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"aim_walk_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Walk_R.CLP_CHAR_AI_Rifle_ADS_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"creep": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_F",
+"seconds": 1.0,
+"travel": 170.0,
+"side": 0.0
+},
+"creep_back": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_B",
+"seconds": 1.0,
+"travel": -170.0,
+"side": 0.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.0
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R.CLP_CHAR_AI_Rifle_ADS_Crouch_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.0
+},
+"idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/Patrol/CLP_CHAR_AI_Patrol_Rifle_Idle.CLP_CHAR_AI_Patrol_Rifle_Idle",
+"seconds": 38.0
+},
+"aim": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Idle.CLP_CHAR_AI_Rifle_ADS_Idle",
+"seconds": 1.6667
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/AI/Rifle/CLP_CHAR_AI_Rifle_ADS_Crouch_Idle.CLP_CHAR_AI_Rifle_ADS_Crouch_Idle",
+"seconds": 1.6667
+}
+},
+"bow": {
+"walk": {
+"clip": "/Game/Alta/Animations/AI/Bow/Patrol/CLP_CHAR_Ai_Bow_NC_Walk_F_OneHand.CLP_CHAR_Ai_Bow_NC_Walk_F_OneHand",
+"seconds": 5.1,
+"travel": 275.2,
+"side": 0.0
+},
+"run": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_Hip_Run_F.CLP_CHAR_AI_Bow_Hip_Run_F",
+"seconds": 0.8,
+"travel": 360.0,
+"side": 0.0
+},
+"aim_walk": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Walk_F.CLP_CHAR_AI_Bow_ADS_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"aim_walk_back": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Walk_B.CLP_CHAR_AI_Bow_ADS_Walk_B",
+"seconds": 1.0,
+"travel": -169.8,
+"side": 0.0
+},
+"aim_walk_left": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Walk_L.CLP_CHAR_AI_Bow_ADS_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -169.8
+},
+"aim_walk_right": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Walk_R.CLP_CHAR_AI_Bow_ADS_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.0
+},
+"creep": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Crouch_Walk_F.CLP_CHAR_AI_Bow_ADS_Crouch_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"creep_back": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Crouch_Walk_B.CLP_CHAR_AI_Bow_ADS_Crouch_Walk_B",
+"seconds": 1.0,
+"travel": -169.8,
+"side": 0.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Crouch_Walk_L.CLP_CHAR_AI_Bow_ADS_Crouch_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -169.8
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Crouch_Walk_R.CLP_CHAR_AI_Bow_ADS_Crouch_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"idle": {
+"clip": "/Game/Alta/Animations/AI/Bow/Patrol/CLP_CHAR_AI_Bow_NC_Idle_OneHand_var01.CLP_CHAR_AI_Bow_NC_Idle_OneHand_var01",
+"seconds": 21.6667
+},
+"aim": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Idle.CLP_CHAR_AI_Bow_ADS_Idle",
+"seconds": 1.6667
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/AI/Bow/CLP_CHAR_AI_Bow_ADS_Crouch_Idle.CLP_CHAR_AI_Bow_ADS_Crouch_Idle",
+"seconds": 0.0333
+}
+},
+"none": {
+"walk": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Pistol_Base/CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_F.CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_F",
+"seconds": 1.0,
+"travel": 170.2,
+"side": 0.0
+},
+"walk_back": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Pistol_Base/CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_B.CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_B",
+"seconds": 1.0,
+"travel": -169.8,
+"side": 0.0
+},
+"walk_left": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Pistol_Base/CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_L.CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_L",
+"seconds": 1.0,
+"travel": 0.0,
+"side": -170.2
+},
+"walk_right": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Pistol_Base/CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_R.CLP_CHAR_C3P_Human_S1H_Pistol_NC_Walk_R",
+"seconds": 1.0,
+"travel": 0.0,
+"side": 170.2
+},
+"run": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_Unarmed_Run_F.CLP_CHAR_C3P_Human_Unarmed_Run_F",
+"seconds": 0.8,
+"travel": 340.0,
+"side": 0.0
+},
+"run_back": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_Unarmed_Run_B.CLP_CHAR_C3P_Human_Unarmed_Run_B",
+"seconds": 0.8,
+"travel": -340.0,
+"side": 0.0
+},
+"run_left": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_Unarmed_Run_L.CLP_CHAR_C3P_Human_Unarmed_Run_L",
+"seconds": 0.8,
+"travel": 0.0,
+"side": -340.0
+},
+"run_right": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_Unarmed_Run_R.CLP_CHAR_C3P_Human_Unarmed_Run_R",
+"seconds": 0.8,
+"travel": 0.0,
+"side": 340.0
+},
+"creep_left": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Sidestep_Left.CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Sidestep_Left",
+"seconds": 0.8333,
+"travel": 0.0,
+"side": -141.7
+},
+"creep_right": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Sidestep_Right.CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Sidestep_Right",
+"seconds": 0.8333,
+"travel": 0.0,
+"side": 141.7
+},
+"idle": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_S1H_Unarmed_NC_Idle.CLP_CHAR_C3P_Human_S1H_Unarmed_NC_Idle",
+"seconds": 2.0
+},
+"creep_idle": {
+"clip": "/Game/Alta/Animations/3P/Weapons/Shared_1H/Unarmed/CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Idle.CLP_CHAR_C3P_Human_S1H_Unarmed_Crouch_Idle",
+"seconds": 1.0
+}
+}
+}
+}

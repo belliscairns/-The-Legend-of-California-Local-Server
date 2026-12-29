@@ -1,0 +1,5231 @@
+{
+ "about": "every creature recipe of the game; made by emulator_out/swarm2/animals/tools/make_creatures.py",
+ "graphs": {
+  "/Game/Alta/Characters/Wildlife/Boar/Poses/AGV_Boar_Poses_Default.AGV_Boar_Poses_Default": {},
+  "/Game/Alta/Characters/Wildlife/Deer/Poses/AGV_Deer_Poses_Default.AGV_Deer_Poses_Default": {},
+  "/Game/Alta/Characters/Wildlife/Wolf/Poses/AGV_Wolf_Poses_Default.AGV_Wolf_Poses_Default": {},
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Deer/CLP_WILD_Deer_Idle_A.CLP_WILD_Deer_Idle_A",
+    "seconds": 4.2333
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Deer/CLP_WILD_Deer_NC_Idle_Eat_Loop.CLP_WILD_Deer_NC_Idle_Eat_Loop",
+    "seconds": 10.2667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Deer/CLP_WILD_Deer_Walk_F.CLP_WILD_Deer_Walk_F",
+    "seconds": 1.0
+   },
+   "walk_speed": 150.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Bat.AGV_AI_Bird_Bat": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Birds/Bat/CLP_WILD_Bat_Idle_Perched_UpsideDown.CLP_WILD_Bat_Idle_Perched_UpsideDown",
+    "seconds": 0.2667
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Bear/CLP_WILD_Bear_Idle.CLP_WILD_Bear_Idle",
+    "seconds": 1.6667
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Bear/CLP_WILD_Bear_Idle_Eating.CLP_WILD_Bear_Idle_Eating",
+    "seconds": 3.9333
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Bear/CLP_WILD_Bear_Walk_F.CLP_WILD_Bear_Walk_F",
+    "seconds": 2.2
+   },
+   "walk_speed": 90.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/BigHorn/CLP_WILD_BHSheep_Idle_Aggro.CLP_WILD_BHSheep_Idle_Aggro",
+    "seconds": 6.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/BigHorn/CLP_WILD_BHSheep_Walk_F.CLP_WILD_BHSheep_Walk_F",
+    "seconds": 1.0
+   },
+   "walk_speed": 150.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Bison/CLP_WILD_Bison_Idle.CLP_WILD_Bison_Idle",
+    "seconds": 6.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Bison/CLP_WILD_Bison_Walk_F.CLP_WILD_Bison_Walk_F",
+    "seconds": 1.2
+   },
+   "walk_speed": 103.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Boar/New/CLP_WILD_Boar_Idle.CLP_WILD_Boar_Idle",
+    "seconds": 1.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Boar/New/CLP_WILD_Boar_Walk_F.CLP_WILD_Boar_Walk_F",
+    "seconds": 1.0
+   },
+   "walk_speed": 105.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Cats/Cougar/CLP_WILD_Cougar_Idle.CLP_WILD_Cougar_Idle",
+    "seconds": 1.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Cats/Cougar/CLP_WILD_Cougar_Walk_F.CLP_WILD_Cougar_Walk_F",
+    "seconds": 1.3333
+   },
+   "walk_speed": 120.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Birds/Vulture/CLP_WILD_Bird_Vulture_Idle_Perched.CLP_WILD_Bird_Vulture_Idle_Perched",
+    "seconds": 2.6667
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Idle_NC.CLP_WILD_Canine_Coyote_Idle_NC",
+    "seconds": 6.6667
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Eat_Idle.CLP_WILD_Canine_Coyote_Eat_Idle",
+    "seconds": 4.0
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Walk_F.CLP_WILD_Canine_Coyote_Walk_F",
+    "seconds": 1.1
+   },
+   "walk_speed": 70,
+   "turn_rate": 90.0
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Birds/Crow/CLP_WILD_Bird_Crow_Idle_Perched.CLP_WILD_Bird_Crow_Idle_Perched",
+    "seconds": 4.8333
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_Wolf_Temp_Default.AGV_Wolf_Temp_Default": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Wolf/CLP_WILD_Canine_Idle_NC.CLP_WILD_Canine_Idle_NC",
+    "seconds": 6.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Wolf/CLP_WILD_Canine_Wolf_Walk_F.CLP_WILD_Canine_Wolf_Walk_F",
+    "seconds": 1.1
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Birds/Eagle/CLP_WILD_Bird_Eagle_Idle_Perched.CLP_WILD_Bird_Eagle_Idle_Perched",
+    "seconds": 2.0
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Elk/CLP_WILD_Elk_Idle_A.CLP_WILD_Elk_Idle_A",
+    "seconds": 4.2333
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Elk/CLP_WILD_Elk_NC_Idle_Eat_Loop.CLP_WILD_Elk_NC_Idle_Eat_Loop",
+    "seconds": 10.2667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Elk/CLP_WILD_Elk_Walk_F.CLP_WILD_Elk_Walk_F",
+    "seconds": 1.4667
+   },
+   "walk_speed": 146.591003,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Idle_NC.CLP_WILD_Canine_Coyote_Idle_NC",
+    "seconds": 6.6667
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Eat_Idle.CLP_WILD_Canine_Coyote_Eat_Idle",
+    "seconds": 4.0
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Coyote/CLP_WILD_Canine_Coyote_Walk_F.CLP_WILD_Canine_Coyote_Walk_F",
+    "seconds": 1.1
+   },
+   "walk_speed": 70,
+   "turn_rate": 90.0
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Birds/Gull/CLP_WILD_Bird_Gull_Idle_Perched.CLP_WILD_Bird_Gull_Idle_Perched",
+    "seconds": 2.6667
+   }
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Rabbit.AGV_AI_Quadruped_Rabbit": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Rabbit/CLP_WILD_Rabbit_Idle.CLP_WILD_Rabbit_Idle",
+    "seconds": 4.1
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Rabbit/CLP_WILD_Rabbit_Walk_F.CLP_WILD_Rabbit_Walk_F",
+    "seconds": 0.6
+   },
+   "walk_speed": 150.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Raccoon.AGV_AI_Quadruped_Raccoon": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Raccoon/CLP_WILD_Raccoon_Idle.CLP_WILD_Raccoon_Idle",
+    "seconds": 1.0
+   },
+   "eat": {
+    "clip": "/Game/Alta/Animations/Wildlife/Raccoon/CLP_WILD_Raccoon_Idle_Eat_Loop.CLP_WILD_Raccoon_Idle_Eat_Loop",
+    "seconds": 2.2667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Raccoon/CLP_WILD_Raccoon_Walk_F.CLP_WILD_Raccoon_Walk_F",
+    "seconds": 1.0
+   },
+   "walk_speed": 100.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Snake.AGV_AI_Quadruped_Snake": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Snake/CLP_WILD_Snake_Idle.CLP_WILD_Snake_Idle",
+    "seconds": 1.0
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Snake/CLP_WILD_Snake_Walk.CLP_WILD_Snake_Walk",
+    "seconds": 3.3333
+   },
+   "walk_speed": 129.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Tortoise.AGV_AI_Quadruped_Tortoise": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Tortoise/CLP_WILD_Tortoise_Idle.CLP_WILD_Tortoise_Idle",
+    "seconds": 2.0
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Reptiles/Tortoise/CLP_WILD_Tortoise_Walk.CLP_WILD_Tortoise_Walk",
+    "seconds": 4.0
+   },
+   "walk_speed": 5.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Wolf/CLP_WILD_Canine_Wolf_Idle_NC.CLP_WILD_Canine_Wolf_Idle_NC",
+    "seconds": 6.6667
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Wolf/CLP_WILD_Canine_Wolf_Walk_F.CLP_WILD_Canine_Wolf_Walk_F",
+    "seconds": 1.1
+   },
+   "walk_speed": 81.0,
+   "turn_rate": 90
+  },
+  "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male": {},
+  "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default": {},
+  "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default": {},
+  "horse": {
+   "idle": {
+    "clip": "/Game/Alta/Animations/Wildlife/Horse/CLP_WILD_Horse_Idle.CLP_WILD_Horse_Idle",
+    "seconds": 10.0
+   },
+   "walk": {
+    "clip": "/Game/Alta/Animations/Wildlife/Horse/CLP_WILD_Horse_Walk_Forward.CLP_WILD_Horse_Walk_Forward",
+    "seconds": 1.1333
+   },
+   "walk_speed": 113.5,
+   "turn_rate": 90
+  }
+ },
+ "creatures": {
+  "boar_poses": {
+   "dcr": "/Game/Alta/Characters/Wildlife/Boar/Poses/DCR_Boar_Poses.DCR_Boar_Poses",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3e82771d5ab31b46b8d9e73e5d1046bd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Characters/Wildlife/Boar/Poses/AGV_Boar_Poses_Default.AGV_Boar_Poses_Default",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 150,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ]
+  },
+  "deer_poses": {
+   "dcr": "/Game/Alta/Characters/Wildlife/Deer/Poses/DCR_Deer_Poses.DCR_Deer_Poses",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "21c1b5be6860324aa60981ad222f8cc3",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Characters/Wildlife/Deer/Poses/AGV_Deer_Poses_Default.AGV_Deer_Poses_Default",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    175.0
+   ]
+  },
+  "wolf_poses": {
+   "dcr": "/Game/Alta/Characters/Wildlife/Wolf/Poses/DCR_Wolf_Poses.DCR_Wolf_Poses",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3246aa626f1ae849b0202926126313eb",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Characters/Wildlife/Wolf/Poses/AGV_Wolf_Poses_Default.AGV_Wolf_Poses_Default",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ]
+  },
+  "biped": {
+   "dcr": "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "239331ea966cbd48b022282cda115629",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "biped_no_behavior": {
+   "dcr": "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ccbe0347c9daf84591995170aceb53fe",
+   "chain": [],
+   "name": "<ABSTRACT BIPED>",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "antelope_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4df8e2acb3709f4f8aadefa2098cae12",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "antelope_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier1.DCR_AIAgent_Antelope_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b77033e15f533a449a15e27754f24bbc",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 80
+  },
+  "antelope_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier2.DCR_AIAgent_Antelope_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f318ab083d18a9429585ee0f42dc4b2e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 160,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 80
+  },
+  "antelope_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier3.DCR_AIAgent_Antelope_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a250b8209d39fd439fc2ce39dd4901f5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 240,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 80
+  },
+  "antelope_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier4.DCR_AIAgent_Antelope_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "86bd00db9605cd4089679d1c506ebedb",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 360,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 80
+  },
+  "antelope_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier5.DCR_AIAgent_Antelope_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "94063082c9ccaa46b840531bd20306a8",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base.DCR_AIAgent_Antelope_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Pronghorn/SK_Pronghorn.SK_Pronghorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 540,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 80
+  },
+  "bat": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bat/DCR_AIAgent_Bat.DCR_AIAgent_Bat",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "79054b4d5d62774ea45a9c354154306d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bat/SK_Bat.SK_Bat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Bat.AGV_AI_Bird_Bat",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bat/HV_Bat.HV_Bat",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.5,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "bat_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bat/DCR_AIAgent_Bat_POIPerch.DCR_AIAgent_Bat_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f19663eeef6da74f805f1f2b63e57391",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bat/DCR_AIAgent_Bat.DCR_AIAgent_Bat",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bat/SK_Bat.SK_Bat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Bat.AGV_AI_Bird_Bat",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bat/HV_Bat.HV_Bat",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.5,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "bear_albino_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Albino_RareSpawn.DCR_AIAgent_Bear_Albino_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "17836bcd3528db46b384d64f0ffa5bf5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears.SK_Bears",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.3,
+   "health": 3750,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Bear/Bears/Materials/MI_Bears_Albino_Skin_01.MI_Bears_Albino_Skin_01"
+   ]
+  },
+  "bear_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7f5aa36858931849a5fc0635450a8912",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears.SK_Bears",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 600,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ]
+  },
+  "bear_for_matt": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_ForMatt.DCR_AIAgent_Bear_ForMatt",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8b53bb989e184342901fd6571f7759c7",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer RootMotion",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/SK_Bear_A_base.SK_Bear_A_base",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 150,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ]
+  },
+  "bear_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier2.DCR_AIAgent_Bear_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0e4b03dc79257c4b9f2fcff9670003f7",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears_blackbear.SK_Bears_blackbear",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.75,
+   "health": 900,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ],
+   "health_base": 600
+  },
+  "bear_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier3.DCR_AIAgent_Bear_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d7d585e3ffa2654599587941a2e92f01",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears_brownbear.SK_Bears_brownbear",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 1350,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ],
+   "health_base": 600
+  },
+  "bear_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier4.DCR_AIAgent_Bear_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "2503785b676ea44988cc8b1fbe807432",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears.SK_Bears",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 2025,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ],
+   "health_base": 600
+  },
+  "bear_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier5.DCR_AIAgent_Bear_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b85b5e6daf1f5b459c62de253332527c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base.DCR_AIAgent_Bear_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bear/Bears/SK_Bears.SK_Bears",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bear.AGV_AI_Quadruped_Bear",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bear/HV_Bear.HV_Bear",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.15,
+   "health": 3038,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    400.0
+   ],
+   "health_base": 600
+  },
+  "big_horn_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "41299a9199aadb42a9031a9dd1ac5387",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 100,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "big_horn_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier1.DCR_AIAgent_BigHorn_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b0b8025af398f84caddb20e482954343",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 100,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 100
+  },
+  "big_horn_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier2.DCR_AIAgent_BigHorn_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "37e04d9aedccee4391f25ad8eb9e8a4f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 200,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 100
+  },
+  "big_horn_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier3.DCR_AIAgent_BigHorn_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "289ab9c5a4230a4ab93e7cc590300927",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 300,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 100
+  },
+  "big_horn_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier4.DCR_AIAgent_BigHorn_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7ed243bce9a5984eb5df9d872836a85a",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 450,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 100
+  },
+  "big_horn_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier5.DCR_AIAgent_BigHorn_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "97ab907935e57e4282014d68379ab3e7",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base.DCR_AIAgent_BigHorn_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/SK_Bighorn.SK_Bighorn",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_BigHornSheep.AGV_AI_Quadruped_BigHornSheep",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/Bighorn/HV_Bighorn.HV_Bighorn",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 675,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 100
+  },
+  "bison_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f16d1e02939d264b9ce1f74ab4ff65e9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 300,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ]
+  },
+  "bison_temp_prey_only": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Temp_PreyOnly.DCR_AIAgent_Bison_Temp_PreyOnly",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "93cc677eeaf01949b7266e37e4a2e32b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Bison (Tier 2)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 300,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ]
+  },
+  "bison_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier2.DCR_AIAgent_Bison_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "68bc1ad4edd1034996a312914ba45340",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 600,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ],
+   "health_base": 300
+  },
+  "bison_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier3.DCR_AIAgent_Bison_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "5f8e7fa546cfbe4cb784592203ab608b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 900,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ],
+   "health_base": 300
+  },
+  "bison_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier4.DCR_AIAgent_Bison_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6edfbe95cfb79749abd9c3797e8cbada",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 1350,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ],
+   "health_base": 300
+  },
+  "bison_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier5.DCR_AIAgent_Bison_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3022d491c90ed643b6583d4b83463aa5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_Bison_02.SK_Bison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 2025,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ],
+   "health_base": 300
+  },
+  "great_bison_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_GreatBison_RareSpawn.DCR_AIAgent_GreatBison_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "2dde00eb35cc8443946044777e0ea6c5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base.DCR_AIAgent_Bison_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Bovine/Bison/SK_GreatBison_02.SK_GreatBison_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Bison.AGV_AI_Quadruped_Bison",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bovine/HV_Bison.HV_Bison",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.5,
+   "health": 3000,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    225.0,
+    100.0,
+    220.0
+   ]
+  },
+  "boar_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0d3cd1c88c17bb44804def2a6ea78562",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 120,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ]
+  },
+  "boar_giant_boar_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_GiantBoar_RareSpawn.DCR_AIAgent_Boar_GiantBoar_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3dd20f448eedfc4b91c59078e3678763",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.2,
+   "health": 2250,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Boar/Body_Fur/MI_Boar_Skin_Giant.MI_Boar_Skin_Giant",
+    "/Game/Alta/Characters/Wildlife/Boar/Body_Fur/MI_Boar_Skin_Giant.MI_Boar_Skin_Giant"
+   ]
+  },
+  "boar_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier1.DCR_AIAgent_Boar_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b6edc50b89e7c844bd0ee8cfd9bd2c33",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 120,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "health_base": 120
+  },
+  "boar_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier2.DCR_AIAgent_Boar_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "e1c8c033ef7b2a4ba907674c3f2d843c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 240,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "health_base": 120
+  },
+  "boar_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier3.DCR_AIAgent_Boar_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "81ac2dc7eaf8ed478b5d847353bb290f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 360,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "health_base": 120
+  },
+  "boar_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier4.DCR_AIAgent_Boar_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6ed2e719cc346742992daaffad917497",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 540,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "health_base": 120
+  },
+  "boar_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier5.DCR_AIAgent_Boar_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "baac873dd4a0b04f82d026ae8bd509da",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base.DCR_AIAgent_Boar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Boar/SK_Boar.SK_Boar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Boar.AGV_AI_Quadruped_Boar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Boar/HV_Boar.HV_Boar",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 810,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "health_base": 120
+  },
+  "bobcat_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "79e2281072017b49a469e0a9fd0e1b93",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 60,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ]
+  },
+  "bobcat_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier1.DCR_AIAgent_Bobcat_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "33898baf1107764db659fc49ab035974",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 60,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 60
+  },
+  "bobcat_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier2.DCR_AIAgent_Bobcat_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d1463d635fca0e48b76560b3668ed393",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 90,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 60
+  },
+  "bobcat_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier3.DCR_AIAgent_Bobcat_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ae7cd0a9cd55a64aa1a455fbeef33b87",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 135,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 60
+  },
+  "bobcat_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier4.DCR_AIAgent_Bobcat_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9b47b297bc4c77489679d25db32cb0e2",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 203,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 60
+  },
+  "bobcat_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier5.DCR_AIAgent_Bobcat_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b4ef71ec84747640b7172461d7832d17",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base.DCR_AIAgent_Bobcat_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Bobcat/SK_Bobcat.SK_Bobcat",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.85,
+   "health": 304,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 60
+  },
+  "condor": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor.DCR_AIAgent_Condor",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d30956086c82f749907b36428a8904a5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Condor",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Condor/SK_Condor.SK_Condor",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 30,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "condor_kettle": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor_Kettle.DCR_AIAgent_Condor_Kettle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7923b2f360d44e48bf09aba2bebdfebc",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor.DCR_AIAgent_Condor",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Condor (Kettle)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Condor/SK_Condor.SK_Condor",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 30,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "condor_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor_POIPerch.DCR_AIAgent_Condor_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "437b1b7d29818f4ca156c1c807f1b74d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor.DCR_AIAgent_Condor",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Condor (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Condor/SK_Condor.SK_Condor",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 30,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "condor_stationary": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor_Stationary.DCR_AIAgent_Condor_Stationary",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "2862b5b2d5e1cb4a8b814743a873093b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Condor/DCR_AIAgent_Condor.DCR_AIAgent_Condor",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Condor",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Condor/SK_Condor.SK_Condor",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 30,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "cougar_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Base.DCR_AIAgent_Cougar_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a528235b24a3cb4ab2fa2d85a9c72484",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Cougar/SK_Cougar.SK_Cougar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 333.34,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ]
+  },
+  "cougar_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier3.DCR_AIAgent_Cougar_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8712455eee069a44aeb51f088199b38a",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Base.DCR_AIAgent_Cougar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Cougar/SK_Cougar.SK_Cougar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 751,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 333.34
+  },
+  "cougar_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier4.DCR_AIAgent_Cougar_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d52b0501c6b184439e4aeba4d3b588bd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Base.DCR_AIAgent_Cougar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Cougar/SK_Cougar.SK_Cougar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 1126,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 333.34
+  },
+  "cougar_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier5.DCR_AIAgent_Cougar_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b4fd5a4d998bbe449ebb72d29acbfc9d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Base.DCR_AIAgent_Cougar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Cougar/SK_Cougar.SK_Cougar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 1688,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 333.34
+  },
+  "coyote_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a548a42b9840fd49a8aa2216a6576dac",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 60,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ]
+  },
+  "coyote_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier1.DCR_AIAgent_Coyote_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "bdae02db30e3df4dbca950b2ab2e7b46",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 60,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 60
+  },
+  "coyote_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier2.DCR_AIAgent_Coyote_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a694e7321312614db03308abc4bf16de",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 90,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 60
+  },
+  "coyote_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier3.DCR_AIAgent_Coyote_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8ecc539227dcdc45923911f302e787d4",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 135,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 60
+  },
+  "coyote_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier4.DCR_AIAgent_Coyote_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a03e6e1f47f9934f93bad53af4fe8607",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 203,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 60
+  },
+  "coyote_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier5.DCR_AIAgent_Coyote_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "fe01367a822ad94b9c46768cb6e629d1",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 304,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 60
+  },
+  "crow": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow.DCR_AIAgent_Crow",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "95593dbf96b5814babf4fc86bb19cb2b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Crow/SK_Crow.SK_Crow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Crow/HV_Crow.HV_Crow",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "crow_flock_member": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow_FlockMember.DCR_AIAgent_Crow_FlockMember",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "559942dea296e54f8ee1577468420019",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow.DCR_AIAgent_Crow",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Crow/SK_Crow.SK_Crow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Crow/HV_Crow.HV_Crow",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "crow_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow_POIPerch.DCR_AIAgent_Crow_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "24ebf7c4c429c54b9b665150aedec383",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow.DCR_AIAgent_Crow",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Crow (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Crow/SK_Crow.SK_Crow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Crow/HV_Crow.HV_Crow",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "crow_stationary": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow_Stationary.DCR_AIAgent_Crow_Stationary",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "97200d93bedde8488402999a246d8f57",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow.DCR_AIAgent_Crow",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Crow (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Crow/SK_Crow.SK_Crow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Crow/HV_Crow.HV_Crow",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "crow_stationary_no_nest": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow_Stationary_NoNest.DCR_AIAgent_Crow_Stationary_NoNest",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3a4f75a7b00e36438310ff5c284dcb1c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow_Stationary.DCR_AIAgent_Crow_Stationary",
+    "/Game/Alta/Gameplay/AI/Fauna/Crow/DCR_AIAgent_Crow.DCR_AIAgent_Crow",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Crow (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Crow/SK_Crow.SK_Crow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Crow.AGV_AI_Bird_Crow",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Crow/HV_Crow.HV_Crow",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "bird_new": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "66ec9893a4070546868daf2184ba356a",
+   "chain": [],
+   "static_bounds": true
+  },
+  "canine": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "5c3b81a3b4f6bc4e850590bd456cc574",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true
+  },
+  "quadruped": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "04ccf43edb53494dbb10f49efef117b6",
+   "chain": [],
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true
+  },
+  "quadruped_predator": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "e4293e570a57a24f9de6b748c406a2b6",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true
+  },
+  "quadruped_prey": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8ef977bcfcaf4646a0521f46771cf0bc",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true
+  },
+  "deer_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9fab37246a3ab34eb3ec74679888e60f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer (Base)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "54eaf181af06af4d8d46475297784e64",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer (Base)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier1.DCR_AIAgent_Deer_Doe_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "03fe1846fa03da4abab15050da9b029b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Doe (Tier 1)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.9,
+   "health": 60,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier2.DCR_AIAgent_Deer_Doe_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b0b876829912e9489f5f018e34ce59f6",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Doe (Tier 2)",
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.95,
+   "health": 105,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier3.DCR_AIAgent_Deer_Doe_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7f457f2e89a4bb4798dd4f807943eec5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Doe (Tier 3)",
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.0,
+   "health": 180,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier4.DCR_AIAgent_Deer_Doe_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f4332925fe9ae24f8a37a1b79e3525d9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Doe (Tier 4)",
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.05,
+   "health": 240,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_doe_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier5.DCR_AIAgent_Deer_Doe_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7e5875b1cc98894681ec7e964256fc6f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base.DCR_AIAgent_Deer_Doe_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer (Base)",
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_doe.SK_MuleDeer_doe",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 360,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_stag_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier1.DCR_AIAgent_Deer_Stag_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ea12e8c5838efe489d97f075a091bdab",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer Buck (Tier 1)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.95,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_stag_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier2.DCR_AIAgent_Deer_Stag_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6b99eee65e24f74e80be121d3667900b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer Buck (Tier 2)",
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 175,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_stag_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier3.DCR_AIAgent_Deer_Stag_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "1af6fc525089624b8cea8e68233c39fd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer Buck (Tier 3)",
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.05,
+   "health": 300,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_stag_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier4.DCR_AIAgent_Deer_Stag_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "696457825d2be34880ecf9291773c98a",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer Buck (Tier 4)",
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 400,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_stag_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier5.DCR_AIAgent_Deer_Stag_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "2dd4f974c07e4b4ebc65b9f02a6e4145",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Deer (Base)",
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer.SK_MuleDeer",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.15,
+   "health": 600,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "deer_white_stag_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_WhiteStag_RareSpawn.DCR_AIAgent_Deer_WhiteStag_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "781f7372e8839b4189b774cc713ebfb5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base.DCR_AIAgent_Deer_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "White Stag (Rare)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/MuleDeer/SK_MuleDeer_White.SK_MuleDeer_White",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Deer.AGV_AI_Quadruped_Deer",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Deer.HV_Deer",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 800,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "dog": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Dog/DCR_AIAgent_Dog.DCR_AIAgent_Dog",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d693d62bbfa02b47aafc71ad494d5a9e",
+   "chain": [],
+   "name": "Dog",
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_Wolf_Temp_Default.AGV_Wolf_Temp_Default",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.75,
+   "health": 300,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    100.0,
+    50.0,
+    100.0
+   ],
+   "materials": [
+    "/Game/3rdParty/Wolves/Materials/Wolf_M.Wolf_M",
+    "/Game/3rdParty/Wolves/Materials/Fur_M.Fur_M"
+   ]
+  },
+  "eagle_kettle": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_Kettle.DCR_AIAgent_Eagle_Kettle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d6504cc6919a89429c47e92aad3b24c9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_New.DCR_AIAgent_Eagle_New",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Eagle (Kettle)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Eagle/SK_Eagle.SK_Eagle",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "eagle_new": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_New.DCR_AIAgent_Eagle_New",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "e5f9895722b9e84e83d14feaeed3491a",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Eagle <abstract>",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Eagle/SK_Eagle.SK_Eagle",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "eagle_poiperch_new": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_POIPerch_New.DCR_AIAgent_Eagle_POIPerch_New",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3f9e8b55af21f44eabbc9ce29521a077",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_New.DCR_AIAgent_Eagle_New",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Eagle (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Eagle/SK_Eagle.SK_Eagle",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "eagle_stationary_new": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_Stationary_New.DCR_AIAgent_Eagle_Stationary_New",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "e42ba89ac60e9545bf8f0729eb9c34e6",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Eagle/DCR_AIAgent_Eagle_New.DCR_AIAgent_Eagle_New",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Eagle (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Eagle/SK_Eagle.SK_Eagle",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "elk_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9568b625d5d2034e818be8d653c32469",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 120,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_bull_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b919842678e4024f8fdf3b4e6f8e83f5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 110,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_bull_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier1.DCR_AIAgent_Elk_Bull_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ba7cccde470c06479531ccf7b85aae4f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.95,
+   "health": 110,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 110
+  },
+  "elk_bull_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier2.DCR_AIAgent_Elk_Bull_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "71aa88ab2024d2429831a86aa16f1e93",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 220,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 110
+  },
+  "elk_bull_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier3.DCR_AIAgent_Elk_Bull_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3a5a3ad4d209964085fc04d46025d05f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.05,
+   "health": 330,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 110
+  },
+  "elk_bull_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier4.DCR_AIAgent_Elk_Bull_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "cef5153a7345ba4ca7a5b2a91afb2476",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 495,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 110
+  },
+  "elk_bull_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier5.DCR_AIAgent_Elk_Bull_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "db15f5a5a307bd45ad9b0e171f926cf1",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base.DCR_AIAgent_Elk_Bull_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_bull_02.SK_Elk_bull_02",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.15,
+   "health": 743,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ],
+   "health_base": 110
+  },
+  "elk_cow_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "967f0b684a691443a196bfb33987c7a3",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_cow_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier1.DCR_AIAgent_Elk_Cow_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3ac2027a40d9654bb06498292f632aaf",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk Cow (Tier 1)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.95,
+   "health": 80,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_cow_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier2.DCR_AIAgent_Elk_Cow_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "26cf1e8e2340e04f9479004044bb14bd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk Cow (Tier 2)",
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 225.0,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_cow_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier3.DCR_AIAgent_Elk_Cow_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "384b16e2c2b9d643a09140ca370007f8",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.05,
+   "health": 400,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_cow_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier4.DCR_AIAgent_Elk_Cow_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "64aafb8937706246baa3322b645addea",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 600,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "elk_cow_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier5.DCR_AIAgent_Elk_Cow_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d8ab043935d00146be44d3d756225c9c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base.DCR_AIAgent_Elk_Cow_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base.DCR_AIAgent_Elk_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Elk (Base)",
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Deer/Elk/SK_Elk_cow.SK_Elk_cow",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Elk.AGV_AI_Quadruped_Elk",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Deer/Elk/HV_Elk.HV_Elk",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.15,
+   "health": 900,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -100.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    100.0,
+    200.0
+   ]
+  },
+  "fox_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Base.DCR_AIAgent_Fox_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0f3835de1736a5469c383cb832695e7c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Fox/SK_Red_Fox.SK_Red_Fox",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Fox/HV_Fox.HV_Fox",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.8,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ]
+  },
+  "fox_grey_regional_color_variant": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Grey_RegionalColorVariant.DCR_AIAgent_Fox_Grey_RegionalColorVariant",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "c7529c3b2168e647be2e28af852aa32e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Base.DCR_AIAgent_Fox_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Fox (Grey)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Fox/SK_Grey_Fox.SK_Grey_Fox",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Fox/HV_Fox.HV_Fox",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.8,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ]
+  },
+  "fox_kit_regional_color_variant": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Kit_RegionalColorVariant.DCR_AIAgent_Fox_Kit_RegionalColorVariant",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "5c5f06644fa4084abb69bda314eaf577",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Base.DCR_AIAgent_Fox_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Fox (Kit)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Fox/SK_Kit_Fox.SK_Kit_Fox",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Fox/HV_Fox.HV_Fox",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.7,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ]
+  },
+  "fox_red_regional_color_variant": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Red_RegionalColorVariant.DCR_AIAgent_Fox_Red_RegionalColorVariant",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4c1e8b283963cf44a22fdc6188389077",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Base.DCR_AIAgent_Fox_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "name": "Fox (Red)",
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Fox/SK_Red_Fox.SK_Red_Fox",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Fox.AGV_AI_Quadruped_Fox",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Fox/HV_Fox.HV_Fox",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.8,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ]
+  },
+  "gull": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull.DCR_AIAgent_Gull",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f94de29510c48749a15278cd4cddb681",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Seagull <abstract>",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Gull/SK_Gull.SK_Gull",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Gull/HV_Gull.HV_Gull",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "gull_flock_member": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull_FlockMember.DCR_AIAgent_Gull_FlockMember",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b7dcd9784bf4d94786287f5d6dbdee9c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull.DCR_AIAgent_Gull",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Seagull <abstract>",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Gull/SK_Gull.SK_Gull",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Gull/HV_Gull.HV_Gull",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "gull_kettle": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull_Kettle.DCR_AIAgent_Gull_Kettle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8d1bd06417b5d94a9dd27ae880919cf2",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull.DCR_AIAgent_Gull",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Seagull (Kettle)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Gull/SK_Gull.SK_Gull",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Gull/HV_Gull.HV_Gull",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "gull_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull_POIPerch.DCR_AIAgent_Gull_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "736b31709c3014408403ca8d24ddc362",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull.DCR_AIAgent_Gull",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Gull (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Gull/SK_Gull.SK_Gull",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Gull/HV_Gull.HV_Gull",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "gull_stationary": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull_Stationary.DCR_AIAgent_Gull_Stationary",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6665ed52bcccae40ac9c58c2422b931e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Gull/DCR_AIAgent_Gull.DCR_AIAgent_Gull",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Seagull (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Gull/SK_Gull.SK_Gull",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Gull.AGV_AI_Bird_Gull",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Gull/HV_Gull.HV_Gull",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "hawk": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk.DCR_AIAgent_Hawk",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8abe033fb4678445902560c48f219b54",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Hawk <abstract>",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Hawk/SK_Hawk.SK_Hawk",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.6,
+   "health": 20,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "hawk_kettle": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk_Kettle.DCR_AIAgent_Hawk_Kettle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0137ab41a30bd548bcdc9233de48cba5",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk.DCR_AIAgent_Hawk",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Hawk (Kettle)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Hawk/SK_Hawk.SK_Hawk",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.6,
+   "health": 20,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "hawk_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk_POIPerch.DCR_AIAgent_Hawk_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0d69030c0e1bb54f821f729f225ef019",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk.DCR_AIAgent_Hawk",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Hawk (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Hawk/SK_Hawk.SK_Hawk",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.6,
+   "health": 20,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "hawk_stationary": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk_Stationary.DCR_AIAgent_Hawk_Stationary",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4dc25a3158a9e943a65e44e4c1cca9be",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Hawk/DCR_AIAgent_Hawk.DCR_AIAgent_Hawk",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Hawk (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Hawk/SK_Hawk.SK_Hawk",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Eagle.AGV_AI_Bird_Eagle",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Eagle/HV_Eagle.HV_Eagle",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.6,
+   "health": 20,
+   "static_bounds": true,
+   "bounds_min": [
+    -200.0,
+    -200.0,
+    -100.0
+   ],
+   "bounds_max": [
+    200.0,
+    200.0,
+    100.0
+   ]
+  },
+  "black_panther_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_BlackPanther_RareSpawn.DCR_AIAgent_BlackPanther_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3eb39642f0966a4a91ba95870c240794",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base.DCR_AIAgent_Jaguar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Jaguar/SK_Jaguar_Black.SK_Jaguar_Black",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.2,
+   "health": 1875,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ]
+  },
+  "jaguar_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base.DCR_AIAgent_Jaguar_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "003fd4bed4697244b199eeeb87fc2254",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Jaguar/SK_Jaguar.SK_Jaguar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 400,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ]
+  },
+  "jaguar_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier3.DCR_AIAgent_Jaguar_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "5689a805f4aaf04a9b15ff8fb20e758f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base.DCR_AIAgent_Jaguar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Jaguar/SK_Jaguar.SK_Jaguar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 900,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 400
+  },
+  "jaguar_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier4.DCR_AIAgent_Jaguar_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6c6189436663d64f894c02c0e7d2033d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base.DCR_AIAgent_Jaguar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Jaguar/SK_Jaguar.SK_Jaguar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 1350,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 400
+  },
+  "jaguar_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier5.DCR_AIAgent_Jaguar_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "1e39c1c76ce93044ae946af47bcc6ad3",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base.DCR_AIAgent_Jaguar_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Cats/Jaguar/SK_Jaguar.SK_Jaguar",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Cougar.AGV_AI_Quadruped_Cougar",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Cats/HV_MountainLion.HV_MountainLion",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.1,
+   "health": 2025,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -125.0,
+    -20.0
+   ],
+   "bounds_max": [
+    165.0,
+    165.0,
+    200.0
+   ],
+   "health_base": 400
+  },
+  "rabbit_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Rabbit/DCR_AIAgent_Rabbit_Base.DCR_AIAgent_Rabbit_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "28479dd613502f46b94d7b2356b416cd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Hare/Jackrabbit/SK_Jackrabbit.SK_Jackrabbit",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Rabbit.AGV_AI_Quadruped_Rabbit",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Hare/Jackrabbit/HV_Rabbit.HV_Rabbit",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 40,
+   "static_bounds": true,
+   "bounds_min": [
+    -50.0,
+    -25.0,
+    0.0
+   ],
+   "bounds_max": [
+    50.0,
+    25.0,
+    70.0
+   ]
+  },
+  "raccoon": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Raccoon/DCR_AIAgent_Raccoon.DCR_AIAgent_Raccoon",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "bced4ccbc90adf44a57ec97b7b5fdb7b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Raccoon/SK_Raccoon.SK_Raccoon",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Raccoon.AGV_AI_Quadruped_Raccoon",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Raccoon/HV_Raccoon.HV_Raccoon",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 40,
+   "static_bounds": true,
+   "bounds_min": [
+    -50.0,
+    -25.0,
+    0.0
+   ],
+   "bounds_max": [
+    50.0,
+    25.0,
+    70.0
+   ]
+  },
+  "snake": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Snake/DCR_AIAgent_Snake.DCR_AIAgent_Snake",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4a01a483aa27de4e9229435b977c3d0c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Reptiles/Snakes/SK_Snakes.SK_Snakes",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Snake.AGV_AI_Quadruped_Snake",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Reptiles/Snakes/HV_Snakes.HV_Snakes",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.5,
+   "health": 50,
+   "static_bounds": true,
+   "bounds_min": [
+    -150.0,
+    -150.0,
+    -25.0
+   ],
+   "bounds_max": [
+    150.0,
+    150.0,
+    150.0
+   ]
+  },
+  "tortoise": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Tortoise/DCR_AIAgent_Tortoise.DCR_AIAgent_Tortoise",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "41ff1372491370498f60714bcb218ee9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Prey.DCR_AIAgent_Quadruped_Prey",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Reptiles/Tortoise/SK_Tortoise.SK_Tortoise",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Tortoise.AGV_AI_Quadruped_Tortoise",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Reptiles/Tortoise/HV_Tortoise.HV_Tortoise",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 100,
+   "static_bounds": true,
+   "bounds_min": [
+    -150.0,
+    -150.0,
+    -25.0
+   ],
+   "bounds_max": [
+    150.0,
+    150.0,
+    150.0
+   ]
+  },
+  "vulture": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture.DCR_AIAgent_Vulture",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "913ae5a331641d439333d1a081a1fdec",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Vulture <abstract>",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Vulture/SK_Vulture.SK_Vulture",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.9,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "vulture_kettle": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture_Kettle.DCR_AIAgent_Vulture_Kettle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "17afa706939e9442b840cfecf88174b1",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture.DCR_AIAgent_Vulture",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Vulture (Kettle)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Vulture/SK_Vulture.SK_Vulture",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.9,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "vulture_poiperch": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture_POIPerch.DCR_AIAgent_Vulture_POIPerch",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "badbd5a85bf0f547b806d803f457f975",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture.DCR_AIAgent_Vulture",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Vulture (Perch)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Vulture/SK_Vulture.SK_Vulture",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.9,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "vulture_stationary": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture_Stationary.DCR_AIAgent_Vulture_Stationary",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9edae8b4e17b784d86a410c053af4a55",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Vulture/DCR_AIAgent_Vulture.DCR_AIAgent_Vulture",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_BirdNew.DCR_AIAgent_BirdNew"
+   ],
+   "name": "Vulture (Stationary)",
+   "mesh": "/Game/Alta/Characters/Wildlife/Bird/Vulture/SK_Vulture.SK_Vulture",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Bird_Vulture.AGV_AI_Bird_Vulture",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/Bird/Vulture/HV_Vulture.HV_Vulture",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 0.9,
+   "health": 25,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -100.0,
+    -100.0
+   ],
+   "bounds_max": [
+    100.0,
+    100.0,
+    100.0
+   ]
+  },
+  "dire_wolf_feral_rare_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Feral_RareSpawn.DCR_AIAgent_DireWolf_Feral_RareSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b3a97d6d7de6114daef63d2af9680e1f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Wolf_Nightfang.SK_Wolf_Nightfang",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 2400,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Wolf/Materials/MI_Wolf_Skin_Nightfang_01.MI_Wolf_Skin_Nightfang_01"
+   ]
+  },
+  "dire_wolf_static_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_StaticSpawn.DCR_AIAgent_DireWolf_StaticSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9b05af29364a084ab65f70ceb3812ec8",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier4.DCR_AIAgent_Wolf_Tier4",
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 338,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ]
+  },
+  "dire_wolf_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier3.DCR_AIAgent_DireWolf_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d057f6b68e29cf41867c8c0d7204ca8a",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 376,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Wolf/Materials/MI_Wolf_Skin_Direwolf_01.MI_Wolf_Skin_Direwolf_01"
+   ],
+   "health_base": 166.67
+  },
+  "dire_wolf_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier4.DCR_AIAgent_DireWolf_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7d1ffed8ce8d3e42b55c5f58a6f32252",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 563,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Wolf/Materials/MI_Wolf_Skin_Direwolf_01.MI_Wolf_Skin_Direwolf_01"
+   ],
+   "health_base": 166.67
+  },
+  "dire_wolf_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier5.DCR_AIAgent_DireWolf_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0d345fe75197af4da513f521d5cefed1",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1.25,
+   "health": 844,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    200.0,
+    50.0,
+    150.0
+   ],
+   "materials": [
+    "/Game/Alta/Characters/Wildlife/Wolf/Materials/MI_Wolf_Skin_Direwolf_01.MI_Wolf_Skin_Direwolf_01"
+   ],
+   "health_base": 166.67
+  },
+  "wolf_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "15534396a37a7b42aa11d7e63f27204f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 90,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ]
+  },
+  "wolf_static_spawn": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_StaticSpawn.DCR_AIAgent_Wolf_StaticSpawn",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "88cc724d0438f9418197f0b9622578a6",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier4.DCR_AIAgent_Wolf_Tier4",
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 338,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ]
+  },
+  "wolf_tier1": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier1.DCR_AIAgent_Wolf_Tier1",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "a9fb3c959a61ce4984c089f5274b6afb",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 90,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ],
+   "health_base": 90
+  },
+  "wolf_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier2.DCR_AIAgent_Wolf_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "c6797b5dcb8b54419cd6509f84447428",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 2,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 135,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ],
+   "health_base": 90
+  },
+  "wolf_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier3.DCR_AIAgent_Wolf_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9378651b9385fe40880586f92d188aba",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 3,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 203,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ],
+   "health_base": 90
+  },
+  "wolf_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier4.DCR_AIAgent_Wolf_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8ad6fa7eb1d19c47bf578e0c8ea3a56e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 4,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 304,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ],
+   "health_base": 90
+  },
+  "wolf_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier5.DCR_AIAgent_Wolf_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "26f04228f3e85246b6b1249d3c962b2d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base.DCR_AIAgent_Wolf_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 5,
+   "mesh": "/Game/Alta/Characters/Wildlife/Wolf/SK_Gray_Wolf.SK_Gray_Wolf",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Wolf.AGV_AI_Quadruped_Wolf",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Wolf.HV_Wolf",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 456,
+   "static_bounds": true,
+   "bounds_min": [
+    -125.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    165.0,
+    50.0,
+    370.0
+   ],
+   "health_base": 90
+  },
+  "bow": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Bow.DCR_AIAgent_Bow",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "955c9d50b2b55843833c4ea6d9f95044",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Bow (Tier 1)",
+   "tier": 1,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier1/ALD_BowEnemy_T1.ALD_BowEnemy_T1",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 70,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "breech_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Breech_Base.DCR_AIAgent_Breech_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "02cfce8112b05247833f3bc0924df40e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_RifleEnemy_T2.ALD_RifleEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "breech_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Breech_Tier2.DCR_AIAgent_Breech_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9f2e3f1c75ff264d9c3dfbb7220f1684",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Breech_Base.DCR_AIAgent_Breech_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_RifleEnemy_T2.ALD_RifleEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "carbine_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "0f8c37223c58444bbe460e19d178d74b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_RifleEnemy_T2.ALD_RifleEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "carbine_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Tier2.DCR_AIAgent_Carbine_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "c0a69543f8fafc44b82f48c9372c1b6d",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_RifleEnemy_T2.ALD_RifleEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "carbine_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Tier3.DCR_AIAgent_Carbine_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "1fbaafdff1bed74a85c2dba3ff78b362",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine (Tier 3)",
+   "tier": 3,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_RifleEnemy_T3.ALD_RifleEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "carbine_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Tier4.DCR_AIAgent_Carbine_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "6f0b4759fe5a7a40b5857568f8b51397",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine (Tier 4)",
+   "tier": 4,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_RifleEnemy_T4.ALD_RifleEnemy_T4",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "carbine_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Tier5.DCR_AIAgent_Carbine_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "fc4d3d4de2606240aad2cd80f1b5ad24",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Tier4.DCR_AIAgent_Carbine_Tier4",
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine (Tier 4)",
+   "tier": 5,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_RifleEnemy_T4_Elite.ALD_RifleEnemy_T4_Elite",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "pistol_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "cd5227e87b370f41a747dfa235dd98d0",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "pistol_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier2.DCR_AIAgent_Pistol_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ebdf59ce881eb042ba8c96c39cd1f8d9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "pistol_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier3.DCR_AIAgent_Pistol_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ecfdbab3d5dc4942bbd80d0c2785d9bb",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 3)",
+   "tier": 3,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_PistolEnemy_T3.ALD_PistolEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "pistol_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier4.DCR_AIAgent_Pistol_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f7648a766f80a8488144a8055f361bf1",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 4)",
+   "tier": 4,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_PistolEnemy_T4.ALD_PistolEnemy_T4",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "pistol_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier5.DCR_AIAgent_Pistol_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ef7c816540576a4292d493b3f32810bc",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier4.DCR_AIAgent_Pistol_Tier4",
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 4)",
+   "tier": 5,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_PistolEnemy_T4_Elite.ALD_PistolEnemy_T4_Elite",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "sapistol_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_SAPistol_Base.DCR_AIAgent_SAPistol_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "fcf5a913c5349c498b5e81bf5910c0a7",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "sapistol_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_SAPistol_Tier2.DCR_AIAgent_SAPistol_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "53b3da1d249e6241927c43e11f8a21ff",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_SAPistol_Base.DCR_AIAgent_SAPistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "shotgunner_base": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7f9a7d5720f33849af8d1d5a9036d697",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Base)",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_ShotgunEnemy_T3.ALD_ShotgunEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "shotgunner_tier2": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Tier2.DCR_AIAgent_Shotgunner_Tier2",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "76ffaade8fcf38408489cd6f4d9187fd",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_ShotgunEnemy_T3.ALD_ShotgunEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 92,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "shotgunner_tier3": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Tier3.DCR_AIAgent_Shotgunner_Tier3",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "b6f90c46bfa4434896c6605df2032f8c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Tier 3)",
+   "tier": 3,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_ShotgunEnemy_T3.ALD_ShotgunEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 92,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "shotgunner_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Tier4.DCR_AIAgent_Shotgunner_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "ebec32a4fdef9d4aacd0ff2259ed866b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Tier 4)",
+   "tier": 4,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_ShotgunEnemy_T4.ALD_ShotgunEnemy_T4",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 92,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "shotgunner_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Tier5.DCR_AIAgent_Shotgunner_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "1ef2899ce882d9419525968510feab4c",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Tier4.DCR_AIAgent_Shotgunner_Tier4",
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Tier 4)",
+   "tier": 5,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_ShotgunEnemy_T4_Elite.ALD_ShotgunEnemy_T4_Elite",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 92,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "sniper_tier4": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Sniper_Tier4.DCR_AIAgent_Sniper_Tier4",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4bf7bf7169aa23429b78ad5b2fb0477e",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Sniper (Tier 4)",
+   "tier": 4,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_SniperEnemy_T4.ALD_SniperEnemy_T4",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "sniper_tier5": {
+   "dcr": "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Sniper_Tier5.DCR_AIAgent_Sniper_Tier5",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "e032e948eca9324d8723bf7a30391940",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Sniper_Tier4.DCR_AIAgent_Sniper_Tier4",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Sniper (Tier 4)",
+   "tier": 5,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier4/ALD_SniperEnemy_T4_Elite.ALD_SniperEnemy_T4_Elite",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "target_dummy": {
+   "dcr": "/Game/Alta/Gameplay/AI/Testing/DCR_AIAgent_TargetDummy.DCR_AIAgent_TargetDummy",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "19425c0c843bc046b00c30fc917f60ed",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 10000,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "horse": {
+   "dcr": "/Game/Alta/Gameplay/Vehicles/Horse/DCR_Horse.DCR_Horse",
+   "root": "/Game/Alta/Gameplay/Vehicles/Horse/DR_Horse.DR_Horse",
+   "guid": "d625dc4a02eb824b86a23cb55743c66d",
+   "chain": []
+  },
+  "mule": {
+   "dcr": "/Game/Alta/Gameplay/Vehicles/Horse/DCR_Mule.DCR_Mule",
+   "root": "/Game/Alta/Gameplay/Vehicles/Horse/DR_Horse.DR_Horse",
+   "guid": "793d4f5da4951b44836c3934fabdc2bc",
+   "chain": [
+    "/Game/Alta/Gameplay/Vehicles/Horse/DCR_PlayerHorse.DCR_PlayerHorse"
+   ],
+   "name": "Mule"
+  },
+  "player_horse": {
+   "dcr": "/Game/Alta/Gameplay/Vehicles/Horse/DCR_PlayerHorse.DCR_PlayerHorse",
+   "root": "/Game/Alta/Gameplay/Vehicles/Horse/DR_Horse.DR_Horse",
+   "guid": "87c46836fdd6fc40962b9396229fb197",
+   "chain": [],
+   "name": "Horse"
+  },
+  "npchorse": {
+   "dcr": "/Game/Developers/adwang/NPCHorseRiding/DCR_NPCHorse.DCR_NPCHorse",
+   "root": "/Game/Alta/Gameplay/Vehicles/Horse/DR_Horse.DR_Horse",
+   "guid": "f56f5e21ba183e40b1960ea772e93068",
+   "chain": [
+    "/Game/Alta/Gameplay/Vehicles/Horse/DCR_PlayerHorse.DCR_PlayerHorse"
+   ],
+   "name": "Horse"
+  },
+  "test_mounted_carbine": {
+   "dcr": "/Game/Developers/adwang/NPCHorseRiding/DCR_Test_MountedCarbine.DCR_Test_MountedCarbine",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "7b5961913f7f0e4fba8f52b5f0718a56",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Carbine_Base.DCR_AIAgent_Carbine_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Carbine",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_RifleEnemy_T2.ALD_RifleEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "test_mounted_pistol": {
+   "dcr": "/Game/Developers/adwang/NPCHorseRiding/DCR_Test_MountedPistol.DCR_Test_MountedPistol",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "eac9f28e92c83a478bf9e313013ffb35",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Tier2.DCR_AIAgent_Pistol_Tier2",
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Pistol_Base.DCR_AIAgent_Pistol_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Pistol (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier2/ALD_PistolEnemy_T2.ALD_PistolEnemy_T2",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "test_mounted_shotgunner": {
+   "dcr": "/Game/Developers/adwang/NPCHorseRiding/DCR_Test_MountedShotgunner.DCR_Test_MountedShotgunner",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4b3851c74e449b42bb7f7a6f03f0d843",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Base)",
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_ShotgunEnemy_T3.ALD_ShotgunEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "coyote_erin_high_hp": {
+   "dcr": "/Game/Developers/erinc/DCR_AIAgent_Coyote_Erin_HighHP.DCR_AIAgent_Coyote_Erin_HighHP",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "40befff8bf633a44baf35846cee178dc",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base.DCR_AIAgent_Coyote_Base",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Canine.DCR_AIAgent_Canine",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped_Predator.DCR_AIAgent_Quadruped_Predator",
+    "/Game/Alta/Gameplay/AI/Fauna/DCR_AIAgent_Quadruped.DCR_AIAgent_Quadruped"
+   ],
+   "tier": 1,
+   "mesh": "/Game/Alta/Characters/Wildlife/Coyote/SK_Coyote_A.SK_Coyote_A",
+   "graph": "/Game/Alta/Animations/Wildlife/AGV_AI_Quadruped_Coyote.AGV_AI_Quadruped_Coyote",
+   "hit_volumes": "/Game/Alta/Characters/Wildlife/HV_Coyote.HV_Coyote",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_AnimalRim.M_PP_AnimalRim",
+   "scale": 1,
+   "health": 40000000,
+   "static_bounds": true,
+   "bounds_min": [
+    -100.0,
+    -50.0,
+    0.0
+   ],
+   "bounds_max": [
+    120.0,
+    50.0,
+    300.0
+   ],
+   "health_base": 40000000.0
+  },
+  "shotgunner_erin_high_hp": {
+   "dcr": "/Game/Developers/erinc/DCR_AIAgent_Shotgunner_Erin_HighHP.DCR_AIAgent_Shotgunner_Erin_HighHP",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "eec532693f5cc6408c82646bc161dae9",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/HumanoidAgents/DCR_AIAgent_Shotgunner_Base.DCR_AIAgent_Shotgunner_Base",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped.DCR_AIAgent_Biped",
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "Shotgunner (Tier 2)",
+   "tier": 2,
+   "graph": "/Game/Alta/Animations/AI/AGV_Biped_AI_Male.AGV_Biped_AI_Male",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Alta/Characters/NPC/CharacterLooks/Tier3/ALD_ShotgunEnemy_T3.ALD_ShotgunEnemy_T3",
+   "rim": "/Game/Alta/VFX/PostProcess/M_PP_CharacterRim.M_PP_CharacterRim",
+   "scale": 1,
+   "health": 920000,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_cody": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Cody.DCR_Face_Pose_Cody",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "789b059bb059384bbb84408a633418ab",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Cody.ALD_Face_Pose_Test_Cody",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_dale": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Dale.DCR_Face_Pose_Dale",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "81172554d4ae1c498be385ef7afa6fe2",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Dale.ALD_Face_Pose_Test_Dale",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_diego": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Diego.DCR_Face_Pose_Diego",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "09cc462fff7b7b41bdc8360381d82392",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Diego.ALD_Face_Pose_Test_Diego",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_flint": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Flint.DCR_Face_Pose_Flint",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "eb8133c64d203848963ac92ade52c346",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Flint.ALD_Face_Pose_Test_Flint",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_joseph": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Joseph.DCR_Face_Pose_Joseph",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "3af8f2bdce86524d941fee0db9c58452",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Joseph.ALD_Face_Pose_Test_Joseph",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_knox": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Knox.DCR_Face_Pose_Knox",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "713d9a7a8592f54b9f4950212bcb3144",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Knox.ALD_Face_Pose_Test_Knox",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_takwin": {
+   "dcr": "/Game/Developers/nelson/face_demo/DCR_Face_Pose_Takwin.DCR_Face_Pose_Takwin",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "1002e95e63291146ad00ee730163db09",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/AGV_Face_Pose_Test_Default.AGV_Face_Pose_Test_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/ALD_Face_Pose_Test_Takwin.ALD_Face_Pose_Test_Takwin",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_anna": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Anna.DCR_Face_Pose_Anna",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "f11531be0d36cf478b3fe03bfd37b391",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Anna.ALD_Face_Pose_Anna",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_isabelle": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Isabelle.DCR_Face_Pose_Isabelle",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "9dad86945164a64d94e8d4437a62b36f",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Isabelle.ALD_Face_Pose_Isabelle",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_jessie": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Jessie.DCR_Face_Pose_Jessie",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "8dcd2d69d723d749bbbbfb5da183bdf7",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Jessie.ALD_Face_Pose_Jessie",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_mae": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Mae.DCR_Face_Pose_Mae",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "15bd57ba10eb024e946f382534703523",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Mae.ALD_Face_Pose_Mae",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_rosa": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Rosa.DCR_Face_Pose_Rosa",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "c003a6bdf64b1241852508ffc820c5d8",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Rosa.ALD_Face_Pose_Rosa",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_sofia": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Sofia.DCR_Face_Pose_Sofia",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "d47d37891f5beb4faae0062e32b8051b",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Sofia.ALD_Face_Pose_Sofia",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  },
+  "face_pose_suna": {
+   "dcr": "/Game/Developers/nelson/face_demo/Female/DCR_Face_Pose_Suna.DCR_Face_Pose_Suna",
+   "root": "/Game/Alta/Gameplay/AI/DR_AIAgent.DR_AIAgent",
+   "guid": "4b998cb6fa5b5a4988b1219876d3d238",
+   "chain": [
+    "/Game/Alta/Gameplay/AI/DCR_AIAgent_Biped_NoBehavior.DCR_AIAgent_Biped_NoBehavior"
+   ],
+   "name": "<ABSTRACT BIPED>",
+   "graph": "/Game/Developers/nelson/face_demo/female/AGV_Female_3P_animpreview_Default.AGV_Female_3P_animpreview_Default",
+   "hit_volumes": "/Game/Alta/Characters/Player/Player_Male_A/HV_Player.HV_Player",
+   "look": "/Game/Developers/nelson/face_demo/female/ALD_Face_Pose_Suna.ALD_Face_Pose_Suna",
+   "scale": 1,
+   "health": 80,
+   "bounds_min": [
+    -35.0,
+    -35.0,
+    -20.0
+   ],
+   "bounds_max": [
+    35.0,
+    35.0,
+    200.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,1356 @@
+{
+ "about": "Made by emulator_out/swarm9/worker9/make_weather.py from the game's own files. Game data: never into Git.",
+ "kinds": {
+  "Blizzard": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 8443,
+   "sky": 8408
+  },
+  "Clear": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 2795,
+   "sky": 2927
+  },
+  "Cloudy": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 3542,
+   "sky": 3674
+  },
+  "Cloudy_Alpine": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 5884,
+   "sky": 6043
+  },
+  "Cloudy_Light_Fog": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 6055,
+   "sky": 5741
+  },
+  "Duststorm": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 7936,
+   "sky": 8079
+  },
+  "Dusty": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 7415,
+   "sky": 7475
+  },
+  "Foggy": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 5472,
+   "sky": 5533
+  },
+  "Foggy_Alpine": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 7921,
+   "sky": 8024
+  },
+  "Foggy_Rain": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": true,
+   "number": 9123,
+   "sky": 8791
+  },
+  "Light_Dust": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 7585,
+   "sky": 7691
+  },
+  "Light_Fog": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 3884,
+   "sky": 3832
+  },
+  "Light_Fog_Alpine": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 7947,
+   "sky": 7556
+  },
+  "Light_Fog_Light_Rain": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": true,
+   "number": 7264,
+   "sky": 7145
+  },
+  "Light_Fog_OldForest": {
+   "minutes": [
+    10.0,
+    15.0
+   ],
+   "wet": false,
+   "number": 7545,
+   "sky": 7544
+  },
+  "Light_Rain": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 4673,
+   "sky": 4663
+  },
+  "Light_Snow": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 7274,
+   "sky": 7241
+  },
+  "Overcast": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 4119,
+   "sky": 4062
+  },
+  "Overcast_Alpine": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 7168,
+   "sky": 7328
+  },
+  "Partly_Cloudy": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 2863,
+   "sky": 2835
+  },
+  "Partly_Cloudy_Alpine": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 4650,
+   "sky": 4796
+  },
+  "Partly_Cloudy_Light_Fog": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": false,
+   "number": 5452,
+   "sky": 5436
+  },
+  "Rainy": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 5906,
+   "sky": 5686
+  },
+  "Snowy": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 7302,
+   "sky": 6886
+  },
+  "Thunderstorm": {
+   "minutes": [
+    15.0,
+    20.0
+   ],
+   "wet": true,
+   "number": 7760,
+   "sky": 8083
+  }
+ },
+ "tables": {
+  "CentralCoast": [
+   [
+    "Clear",
+    21.0,
+    false
+   ],
+   [
+    "Light_Fog",
+    15.0,
+    false
+   ],
+   [
+    "Foggy",
+    8.0,
+    false
+   ],
+   [
+    "Partly_Cloudy",
+    10.0,
+    false
+   ],
+   [
+    "Cloudy_Light_Fog",
+    13.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Light_Fog",
+    25.0,
+    false
+   ],
+   [
+    "Light_Fog_Light_Rain",
+    8.0,
+    false
+   ]
+  ],
+  "CentralValley": [
+   [
+    "Light_Fog",
+    8.0,
+    false
+   ],
+   [
+    "Foggy",
+    2.0,
+    false
+   ],
+   [
+    "Clear",
+    20.0,
+    false
+   ],
+   [
+    "Partly_Cloudy",
+    30.0,
+    false
+   ],
+   [
+    "Cloudy",
+    20.0,
+    false
+   ],
+   [
+    "Overcast",
+    10.0,
+    false
+   ],
+   [
+    "Thunderstorm",
+    2.0,
+    false
+   ],
+   [
+    "Rainy",
+    3.0,
+    false
+   ],
+   [
+    "Light_Rain",
+    5.0,
+    false
+   ]
+  ],
+  "Klamath": [
+   [
+    "Light_Fog",
+    7.0,
+    false
+   ],
+   [
+    "Foggy",
+    5.0,
+    false
+   ],
+   [
+    "Clear",
+    12.0,
+    false
+   ],
+   [
+    "Rainy",
+    10.0,
+    true
+   ],
+   [
+    "Partly_Cloudy",
+    12.0,
+    false
+   ],
+   [
+    "Cloudy",
+    12.0,
+    true
+   ],
+   [
+    "Overcast",
+    12.0,
+    true
+   ],
+   [
+    "Thunderstorm",
+    4.0,
+    true
+   ],
+   [
+    "Light_Rain",
+    20.0,
+    true
+   ],
+   [
+    "Light_Fog_Light_Rain",
+    5.0,
+    true
+   ],
+   [
+    "Foggy_Rain",
+    3.0,
+    true
+   ]
+  ],
+  "Klamath_MtShasta": [
+   [
+    "Light_Fog_Alpine",
+    13.0,
+    false
+   ],
+   [
+    "Foggy_Alpine",
+    9.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Alpine",
+    18.0,
+    false
+   ],
+   [
+    "Cloudy_Alpine",
+    18.0,
+    false
+   ],
+   [
+    "Overcast_Alpine",
+    13.0,
+    false
+   ],
+   [
+    "Light_Snow",
+    12.0,
+    false
+   ],
+   [
+    "Snowy",
+    12.0,
+    false
+   ],
+   [
+    "Blizzard",
+    5.0,
+    false
+   ]
+  ],
+  "Klamath_OldForest": [
+   [
+    "Light_Fog_OldForest",
+    100.0,
+    false
+   ]
+  ],
+  "Modoc": [
+   [
+    "Partly_Cloudy",
+    24.0,
+    false
+   ],
+   [
+    "Clear",
+    21.0,
+    false
+   ],
+   [
+    "Cloudy",
+    30.0,
+    false
+   ],
+   [
+    "Overcast",
+    15.0,
+    false
+   ],
+   [
+    "Light_Fog",
+    6.0,
+    false
+   ],
+   [
+    "Foggy",
+    4.0,
+    false
+   ]
+  ],
+  "Modoc_WarnerMountainPlateaus": [
+   [
+    "Light_Fog_Alpine",
+    5.0,
+    false
+   ],
+   [
+    "Foggy_Alpine",
+    3.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Alpine",
+    58.0,
+    false
+   ],
+   [
+    "Cloudy_Alpine",
+    18.0,
+    false
+   ],
+   [
+    "Overcast_Alpine",
+    8.0,
+    false
+   ],
+   [
+    "Light_Snow",
+    4.0,
+    false
+   ],
+   [
+    "Snowy",
+    3.0,
+    false
+   ],
+   [
+    "Blizzard",
+    1.0,
+    false
+   ]
+  ],
+  "Mojave": [
+   [
+    "Clear",
+    42.0,
+    false
+   ],
+   [
+    "Partly_Cloudy",
+    20.0,
+    false
+   ],
+   [
+    "Cloudy",
+    10.0,
+    false
+   ],
+   [
+    "Overcast",
+    5.0,
+    false
+   ],
+   [
+    "Duststorm",
+    5.0,
+    false
+   ],
+   [
+    "Light_Dust",
+    10.0,
+    false
+   ],
+   [
+    "Dusty",
+    8.0,
+    false
+   ]
+  ],
+  "Mojave_BigBear": [
+   [
+    "Light_Fog_Alpine",
+    5.0,
+    false
+   ],
+   [
+    "Foggy_Alpine",
+    2.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Alpine",
+    48.0,
+    false
+   ],
+   [
+    "Cloudy_Alpine",
+    16.0,
+    false
+   ],
+   [
+    "Overcast_Alpine",
+    8.0,
+    false
+   ],
+   [
+    "Light_Snow",
+    11.0,
+    false
+   ],
+   [
+    "Snowy",
+    8.0,
+    false
+   ],
+   [
+    "Blizzard",
+    2.0,
+    false
+   ]
+  ],
+  "Mojave_SanJacinto": [
+   [
+    "Light_Fog_Alpine",
+    3.0,
+    false
+   ],
+   [
+    "Foggy_Alpine",
+    1.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Alpine",
+    61.0,
+    false
+   ],
+   [
+    "Cloudy_Alpine",
+    14.0,
+    false
+   ],
+   [
+    "Overcast_Alpine",
+    7.0,
+    false
+   ],
+   [
+    "Light_Snow",
+    7.0,
+    false
+   ],
+   [
+    "Snowy",
+    5.0,
+    false
+   ],
+   [
+    "Blizzard",
+    2.0,
+    false
+   ]
+  ],
+  "Sierra": [
+   [
+    "Light_Fog",
+    9.0,
+    false
+   ],
+   [
+    "Foggy",
+    5.0,
+    false
+   ],
+   [
+    "Light_Rain",
+    10.0,
+    false
+   ],
+   [
+    "Rainy",
+    9.0,
+    false
+   ],
+   [
+    "Partly_Cloudy",
+    43.0,
+    false
+   ],
+   [
+    "Cloudy",
+    13.0,
+    false
+   ],
+   [
+    "Overcast",
+    9.0,
+    false
+   ],
+   [
+    "Thunderstorm",
+    2.0,
+    false
+   ]
+  ],
+  "Sierra_MtWhitney": [
+   [
+    "Light_Fog_Alpine",
+    8.0,
+    false
+   ],
+   [
+    "Foggy_Alpine",
+    3.0,
+    false
+   ],
+   [
+    "Partly_Cloudy_Alpine",
+    32.0,
+    false
+   ],
+   [
+    "Cloudy_Alpine",
+    15.0,
+    false
+   ],
+   [
+    "Overcast_Alpine",
+    10.0,
+    false
+   ],
+   [
+    "Light_Snow",
+    17.0,
+    false
+   ],
+   [
+    "Snowy",
+    11.0,
+    false
+   ],
+   [
+    "Blizzard",
+    4.0,
+    false
+   ]
+  ],
+  "SouthCoast": [
+   [
+    "Light_Fog",
+    12.0,
+    false
+   ],
+   [
+    "Foggy",
+    4.0,
+    false
+   ],
+   [
+    "Partly_Cloudy",
+    20.0,
+    false
+   ],
+   [
+    "Clear",
+    37.0,
+    false
+   ],
+   [
+    "Cloudy",
+    14.0,
+    false
+   ],
+   [
+    "Overcast",
+    9.0,
+    false
+   ],
+   [
+    "Light_Rain",
+    4.0,
+    false
+   ]
+  ]
+ },
+ "regions": {
+  "1": {
+   "name": "Lost Coast",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -492961,
+    -483027
+   ],
+   "radius": 167758
+  },
+  "2": {
+   "name": "Trinity Alps",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -345744,
+    -389843
+   ],
+   "radius": 142785
+  },
+  "3": {
+   "name": "Napa and Sonoma",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -332464,
+    -202515
+   ],
+   "radius": 108325
+  },
+  "4": {
+   "name": "Mendocino Coast",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -448046,
+    -226682
+   ],
+   "radius": 124083
+  },
+  "5": {
+   "name": "Rogue Coast",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -376170,
+    -650122
+   ],
+   "radius": 142512
+  },
+  "6": {
+   "name": "Redwood Forests",
+   "of": "Klamath",
+   "table": "Klamath",
+   "own": false,
+   "middle": [
+    -312856,
+    -554520
+   ],
+   "radius": 146636
+  },
+  "7": {
+   "name": "Mount Shasta",
+   "of": "Klamath",
+   "table": "Klamath_MtShasta",
+   "own": true,
+   "middle": [
+    -209764,
+    -458354
+   ],
+   "radius": 108723
+  },
+  "8": {
+   "name": "Shasta Lake",
+   "of": "Central Valley",
+   "table": "CentralValley",
+   "own": false,
+   "middle": [
+    -204236,
+    -290295
+   ],
+   "radius": 128130
+  },
+  "9": {
+   "name": "Sacramento Valley",
+   "of": "Central Valley",
+   "table": "CentralValley",
+   "own": false,
+   "middle": [
+    -225197,
+    -160233
+   ],
+   "radius": 119191
+  },
+  "10": {
+   "name": "San Joaquin Valley",
+   "of": "Central Valley",
+   "table": "CentralValley",
+   "own": false,
+   "middle": [
+    -98747,
+    14944
+   ],
+   "radius": 145322
+  },
+  "11": {
+   "name": "Tulare Basin",
+   "of": "Central Valley",
+   "table": "CentralValley",
+   "own": false,
+   "middle": [
+    57225,
+    160277
+   ],
+   "radius": 133138
+  },
+  "12": {
+   "name": "Western Foothills",
+   "of": "Central Valley",
+   "table": "CentralValley",
+   "own": false,
+   "middle": [
+    -139589,
+    56858
+   ],
+   "radius": 155037
+  },
+  "13": {
+   "name": "Mono Lake Coast",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    210180,
+    -157187
+   ],
+   "radius": 259091
+  },
+  "14": {
+   "name": "Aspen Eastern Sierra Foothills",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    51773,
+    -255737
+   ],
+   "radius": 87905
+  },
+  "15": {
+   "name": "Mammoth Lakes",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    211581,
+    -80991
+   ],
+   "radius": 116470
+  },
+  "16": {
+   "name": "Sequoia Western Foothills",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    49125,
+    61546
+   ],
+   "radius": 235715
+  },
+  "17": {
+   "name": "Lake Isabella & Alabama Hills",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    257625,
+    85549
+   ],
+   "radius": 152056
+  },
+  "18": {
+   "name": "Mt. Whitney",
+   "of": "Sierra",
+   "table": "Sierra_MtWhitney",
+   "own": true,
+   "middle": [
+    165714,
+    51750
+   ],
+   "radius": 113591
+  },
+  "19": {
+   "name": "Yosemite Valley",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    -2095,
+    -121163
+   ],
+   "radius": 179110
+  },
+  "20": {
+   "name": "Lake Tahoe",
+   "of": "Sierra",
+   "table": "Sierra",
+   "own": false,
+   "middle": [
+    -55269,
+    -246500
+   ],
+   "radius": 139250
+  },
+  "21": {
+   "name": "The Bay Delta",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -317999,
+    -28804
+   ],
+   "radius": 164172
+  },
+  "22": {
+   "name": "Big Sur",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -188102,
+    201950
+   ],
+   "radius": 68819
+  },
+  "23": {
+   "name": "Monterey & Carmel",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -225190,
+    107338
+   ],
+   "radius": 126949
+  },
+  "24": {
+   "name": "SLO Green Valley",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -76253,
+    253701
+   ],
+   "radius": 116010
+  },
+  "25": {
+   "name": "Cambria, Morro Bay, Pismo Beach",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -98562,
+    325157
+   ],
+   "radius": 101227
+  },
+  "26": {
+   "name": "Los Padres Forest",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    61180,
+    271516
+   ],
+   "radius": 108372
+  },
+  "27": {
+   "name": "Santa Barbara Malibu",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    38328,
+    364839
+   ],
+   "radius": 84397
+  },
+  "28": {
+   "name": "Paso Robles",
+   "of": "Central Coast",
+   "table": "CentralCoast",
+   "own": false,
+   "middle": [
+    -69668,
+    168774
+   ],
+   "radius": 105365
+  },
+  "29": {
+   "name": "Death Valley",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    467207,
+    183026
+   ],
+   "radius": 236895
+  },
+  "30": {
+   "name": "High Desert",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    331303,
+    209349
+   ],
+   "radius": 164909
+  },
+  "31": {
+   "name": "Colorado River",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    706629,
+    463972
+   ],
+   "radius": 181025
+  },
+  "32": {
+   "name": "Palm Springs",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    592712,
+    378090
+   ],
+   "radius": 133834
+  },
+  "33": {
+   "name": "Big Bear Lake",
+   "of": "Mojave",
+   "table": "Mojave_BigBear",
+   "own": true,
+   "middle": [
+    436255,
+    306477
+   ],
+   "radius": 85567
+  },
+  "34": {
+   "name": "Anza Borrega Salton Seas",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    601084,
+    567003
+   ],
+   "radius": 91288
+  },
+  "35": {
+   "name": "Desert Coast",
+   "of": "Mojave",
+   "table": "Mojave",
+   "own": false,
+   "middle": [
+    681688,
+    296738
+   ],
+   "radius": 268946
+  },
+  "36": {
+   "name": "Mount San Jacinto",
+   "of": "Mojave",
+   "table": "Mojave_SanJacinto",
+   "own": true,
+   "middle": [
+    571739,
+    429291
+   ],
+   "radius": 69751
+  },
+  "37": {
+   "name": "OC & LA",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    295974,
+    436889
+   ],
+   "radius": 166853
+  },
+  "38": {
+   "name": "Santa Monica Los Angeles",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    171063,
+    425285
+   ],
+   "radius": 79958
+  },
+  "39": {
+   "name": "Laguna Canyon / Laguna Niguel",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    282836,
+    541115
+   ],
+   "radius": 99543
+  },
+  "40": {
+   "name": "San Gabriel Mountains / Los Angeles Forest",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    229140,
+    303431
+   ],
+   "radius": 165347
+  },
+  "41": {
+   "name": "Saddleback Mountain",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    407624,
+    462699
+   ],
+   "radius": 108013
+  },
+  "42": {
+   "name": "Laguna and Newport Beaches",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    242547,
+    544953
+   ],
+   "radius": 119863
+  },
+  "43": {
+   "name": "San Diego Bay",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    462688,
+    663540
+   ],
+   "radius": 142901
+  },
+  "44": {
+   "name": "Palomar Mountains",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    546814,
+    531813
+   ],
+   "radius": 126281
+  },
+  "45": {
+   "name": "Escondido",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    436604,
+    582213
+   ],
+   "radius": 92310
+  },
+  "46": {
+   "name": "San Bernadino Valley & Temecula Valley",
+   "of": "South Coast",
+   "table": "SouthCoast",
+   "own": false,
+   "middle": [
+    444923,
+    406585
+   ],
+   "radius": 130779
+  },
+  "47": {
+   "name": "Tule Wetlands",
+   "of": "Modoc",
+   "table": "Modoc",
+   "own": false,
+   "middle": [
+    -150233,
+    -688887
+   ],
+   "radius": 105135
+  },
+  "48": {
+   "name": "Medicine Highlands",
+   "of": "Modoc",
+   "table": "Modoc",
+   "own": false,
+   "middle": [
+    -119587,
+    -555077
+   ],
+   "radius": 68406
+  },
+  "49": {
+   "name": "Surprise Valley Coast",
+   "of": "Modoc",
+   "table": "Modoc",
+   "own": false,
+   "middle": [
+    23955,
+    -617834
+   ],
+   "radius": 209589
+  },
+  "50": {
+   "name": "Pit River",
+   "of": "Modoc",
+   "table": "Modoc",
+   "own": false,
+   "middle": [
+    -108655,
+    -410005
+   ],
+   "radius": 135509
+  },
+  "51": {
+   "name": "Warner Mountain Plateaus",
+   "of": "Modoc",
+   "table": "Modoc_WarnerMountainPlateaus",
+   "own": true,
+   "middle": [
+    -34332,
+    -589510
+   ],
+   "radius": 175472
+  },
+  "52": {
+   "name": "Lassen Volcanic",
+   "of": "Modoc",
+   "table": "Modoc",
+   "own": false,
+   "middle": [
+    -19974,
+    -363581
+   ],
+   "radius": 125314
+  },
+  "68": {
+   "name": "Yosemite Peaks",
+   "of": "Sierra",
+   "table": "Klamath_MtShasta",
+   "own": true,
+   "middle": [
+    37630,
+    -94306
+   ],
+   "radius": 183619
+  },
+  "69": {
+   "name": "Old Forest",
+   "of": "Klamath",
+   "table": "Klamath_OldForest",
+   "own": true,
+   "middle": [
+    -208093,
+    -611504
+   ],
+   "radius": 71199
+  },
+  "70": {
+   "name": "Snow Moutain",
+   "of": "Modoc",
+   "table": "Modoc_WarnerMountainPlateaus",
+   "own": true,
+   "middle": [
+    -125475,
+    -298888
+   ],
+   "radius": 42692
+  },
+  "71": {
+   "name": "Trinty Peaks",
+   "of": "Klamath",
+   "table": "Klamath_MtShasta",
+   "own": true,
+   "middle": [
+    -404218,
+    -477703
+   ],
+   "radius": 61798
+  }
+ }
+}

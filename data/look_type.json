@@ -1,0 +1,14 @@
+{
+ "type_id": 601,
+ "store": 1,
+ "members": [
+  "Head",
+  "SkinTone",
+  "Hair",
+  "FacialHair",
+  "HairColor",
+  "Gender",
+  "FacialHair_Beard",
+  "FacialHair_Mustache"
+ ]
+}

@@ -1,0 +1,718 @@
+{
+ "about": "What an optional crafting material (a pelt, a special timber) gives the piece it is crafted into, or its wearer. READ from the game's own recipes: reader/out/all_DCR.txt, ITF_ICraftingIngredientInfo.BonusList (RequiredItemTypes, StatsAddedToEquipper, StatsAddedToItem, BuffsAddedToEquipper) and the DCR_Buff_* each names. Meal and fishing bait bonuses are left out (survival.py and fishing.py have them). Made by a scratch script of claude-code-1 on 24 December 2026. Game data: never into Git.",
+ "rules": {
+  "reduction": "READ DR_Apparel_DamageReductionMulti*: only while the piece's durability is above 0; full_health = HealthCurrentPercent >= 1; wounded = IHealth.WhileWounded; given to ITF_IAttributes as MultiplicativeDamageReduction (the same sum as the day and night reductions)",
+  "next_hit": "READ DR_Apparel_PeriodicDamageMultiEffect: bonus damage multi (amount / 100) on a hit of the named types that took health; then EffectCooldown seconds without it",
+  "carry_sprint": "READ DR_Apparel_CarrySprint: SprintSpeedMulti in per cent while carrying (-50 = half speed, -100 as printed; the wiki reads the HQ one as full speed: UNKNOWN which)"
+ },
+ "items": {
+  "antelope_pelt": {
+   "recipe": "DCR_Item_AntelopePelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_MeleeDamageOnSwing_T2",
+       "script": "DR_Apparel_PeriodicDamageMultiEffect",
+       "kind": "next_hit",
+       "amount": 100.0,
+       "cooldown": 10.0,
+       "damage_types": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "antelope_pelt_hq": {
+   "recipe": "DCR_Item_AntelopePelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_MeleeDamageOnSwing_T4",
+       "script": "DR_Apparel_PeriodicDamageMultiEffect",
+       "kind": "next_hit",
+       "amount": 300.0,
+       "cooldown": 10.0,
+       "damage_types": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "bear_pelt": {
+   "recipe": "DCR_Item_BearPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiFullHP",
+       "script": "DR_Apparel_DamageReductionMultiFullHP",
+       "kind": "reduction",
+       "when": "full_health",
+       "amount": 30.0
+      }
+     ]
+    }
+   ]
+  },
+  "bear_pelt_hq": {
+   "recipe": "DCR_Item_BearPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiFullHP_HQ",
+       "script": "DR_Apparel_DamageReductionMultiFullHP",
+       "kind": "reduction",
+       "when": "full_health",
+       "amount": 50.0
+      }
+     ]
+    }
+   ]
+  },
+  "bison_pelt": {
+   "recipe": "DCR_Item_BisonPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "ProjectileSpeed_Throwing": 0.3,
+      "DamageIncrease_Throwing": 0.75
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_DamageToHorseFromTramplingMulti": -0.5
+     }
+    }
+   ]
+  },
+  "bison_pelt_hq": {
+   "recipe": "DCR_Item_BisonPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "ProjectileSpeed_Throwing": 0.6,
+      "DamageIncrease_Throwing": 1.0
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_DamageToHorseFromTramplingMulti": -1.0
+     }
+    }
+   ]
+  },
+  "boar_pelt": {
+   "recipe": "DCR_Item_BoarPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiFullHP",
+       "script": "DR_Apparel_DamageReductionMultiFullHP",
+       "kind": "reduction",
+       "when": "full_health",
+       "amount": 30.0
+      }
+     ]
+    }
+   ]
+  },
+  "boar_pelt_hq": {
+   "recipe": "DCR_Item_BoarPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiFullHP_HQ",
+       "script": "DR_Apparel_DamageReductionMultiFullHP",
+       "kind": "reduction",
+       "when": "full_health",
+       "amount": 50.0
+      }
+     ]
+    }
+   ]
+  },
+  "bobcat_pelt": {
+   "recipe": "DCR_Item_BobcatPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "SprintSpeed": 0.1,
+      "CanSprintWhileInjured": 1.0
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_ReloadSpeedWhileMountedMulti": 0.25
+     }
+    }
+   ]
+  },
+  "bobcat_pelt_hq": {
+   "recipe": "DCR_Item_BobcatPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "SprintSpeed": 0.15,
+      "CanSprintWhileInjured": 1.0
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_ReloadSpeedWhileMountedMulti": 0.4
+     }
+    }
+   ]
+  },
+  "cougar_pelt": {
+   "recipe": "DCR_Item_CougarPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "Weapon_ReloadSpeedMulti": 0.2
+     }
+    }
+   ]
+  },
+  "cougar_pelt_hq": {
+   "recipe": "DCR_Item_CougarPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "Weapon_ReloadSpeedMulti": 0.3
+     }
+    }
+   ]
+  },
+  "coyote_pelt": {
+   "recipe": "DCR_Item_CoyotePelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_MeleeDamageOnSwing_T2",
+       "script": "DR_Apparel_PeriodicDamageMultiEffect",
+       "kind": "next_hit",
+       "amount": 100.0,
+       "cooldown": 10.0,
+       "damage_types": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "coyote_pelt_hq": {
+   "recipe": "DCR_Item_CoyotePelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Hat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_MeleeDamageOnSwing_T4",
+       "script": "DR_Apparel_PeriodicDamageMultiEffect",
+       "kind": "next_hit",
+       "amount": 300.0,
+       "cooldown": 10.0,
+       "damage_types": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "dire_wolf_pelt": {
+   "recipe": "DCR_Item_DireWolfPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "wearer_stats": {
+      "DirewolfPeltRecoveryChance": 0.33
+     }
+    }
+   ]
+  },
+  "direwolf_pelt_hq": {
+   "recipe": "DCR_Item_DirewolfPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "wearer_stats": {
+      "DirewolfPeltRecoveryChance": 0.66
+     }
+    }
+   ]
+  },
+  "elk_pelt": {
+   "recipe": "DCR_Item_ElkPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiLowHP",
+       "script": "DR_Apparel_DamageReductionMultiLowHP",
+       "kind": "reduction",
+       "when": "wounded",
+       "amount": 20.0
+      }
+     ]
+    },
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "Weapon_ReloadSpeedMulti": 0.2
+     }
+    }
+   ]
+  },
+  "elk_pelt_hq": {
+   "recipe": "DCR_Item_ElkPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiLowHP_HQ",
+       "script": "DR_Apparel_DamageReductionMultiLowHP",
+       "kind": "reduction",
+       "when": "wounded",
+       "amount": 30.0
+      }
+     ]
+    },
+    {
+     "for": [
+      "Hat"
+     ],
+     "wearer_stats": {
+      "Weapon_ReloadSpeedMulti": 0.3
+     }
+    }
+   ]
+  },
+  "fox_pelt": {
+   "recipe": "DCR_Item_FoxPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "buffs": [
+      {
+       "buff": "CanSprintWhileCarrying",
+       "script": "DR_Apparel_CarrySprint",
+       "kind": "carry_sprint",
+       "sprint_speed_multi": -50.0
+      }
+     ]
+    }
+   ]
+  },
+  "fox_pelt_hq": {
+   "recipe": "DCR_Item_FoxPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "buffs": [
+      {
+       "buff": "CanSprintWhileCarrying_HQ",
+       "script": "DR_Apparel_CarrySprint",
+       "kind": "carry_sprint",
+       "sprint_speed_multi": -100.0
+      }
+     ]
+    }
+   ]
+  },
+  "jaguar_pelt": {
+   "recipe": "DCR_Item_JaguarPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiLowHP",
+       "script": "DR_Apparel_DamageReductionMultiLowHP",
+       "kind": "reduction",
+       "when": "wounded",
+       "amount": 20.0
+      }
+     ]
+    }
+   ]
+  },
+  "jaguar_pelt_hq": {
+   "recipe": "DCR_Item_JaguarPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "Apparel_DamageReductionMultiLowHP_HQ",
+       "script": "DR_Apparel_DamageReductionMultiLowHP",
+       "kind": "reduction",
+       "when": "wounded",
+       "amount": 30.0
+      }
+     ]
+    }
+   ]
+  },
+  "rabbit_pelt": {
+   "recipe": "DCR_Item_RabbitPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "SprintSpeed": 0.1,
+      "CanSprintWhileInjured": 1.0
+     }
+    }
+   ]
+  },
+  "rabbit_pelt_hq": {
+   "recipe": "DCR_Item_RabbitPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "SprintSpeed": 0.15,
+      "CanSprintWhileInjured": 1.0
+     }
+    }
+   ]
+  },
+  "raccoon_pelt": {
+   "recipe": "DCR_Item_RaccoonPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "Climbing_ClimbingStaminaDrainMulti": -0.3
+     }
+    }
+   ]
+  },
+  "raccoon_pelt_hq": {
+   "recipe": "DCR_Item_RaccoonPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "Climbing_ClimbingStaminaDrainMulti": -0.6
+     }
+    }
+   ]
+  },
+  "sheep_pelt": {
+   "recipe": "DCR_Item_SheepPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "Climbing_ClimbingStaminaDrainMulti": -0.3
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_RiderFallingDamageMulti": -0.4
+     }
+    }
+   ]
+  },
+  "sheep_pelt_hq": {
+   "recipe": "DCR_Item_SheepPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Boots"
+     ],
+     "wearer_stats": {
+      "Climbing_ClimbingStaminaDrainMulti": -0.6
+     }
+    },
+    {
+     "for": [
+      "Saddle"
+     ],
+     "wearer_stats": {
+      "HorseTrait_RiderFallingDamageMulti": -0.75
+     }
+    }
+   ]
+  },
+  "timber_special_cypress": {
+   "recipe": "DCR_Timber_Special_Cypress",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Pistol",
+      "Rifle",
+      "Shotgun",
+      "Bow"
+     ],
+     "item_stats": {
+      "Weapon_RateOfFireMulti": 0.15,
+      "Weapon_ReloadSpeedMulti": 0.15,
+      "Weapon_ADSTimeMulti": -0.15,
+      "Weapon_ADSMovementSpeedMulti": 0.15
+     }
+    }
+   ]
+  },
+  "timber_special_eucalyptus": {
+   "recipe": "DCR_Timber_Special_Eucalyptus",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Tomahawk"
+     ],
+     "item_stats": {
+      "DamageIncrease_Throwing": 0.4
+     }
+    },
+    {
+     "for": [
+      "Tool_Axe",
+      "Tool_Pickaxe"
+     ],
+     "item_stats": {
+      "MeleeDamageMulti": 0.4
+     }
+    }
+   ]
+  },
+  "timber_special_hemlock": {
+   "recipe": "DCR_Timber_Special_Hemlock",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Tool_Axe",
+      "Tool_Pickaxe"
+     ],
+     "item_stats": {
+      "Weapon_MeleeSwingSpeedMulti": 0.2
+     }
+    }
+   ]
+  },
+  "timber_special_juniper": {
+   "recipe": "DCR_Timber_Special_Juniper",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Tool"
+     ],
+     "item_stats": {
+      "Durability_Increase": 1.0,
+      "Repairability_Increase": 1.0
+     }
+    }
+   ]
+  },
+  "timber_special_redwood": {
+   "recipe": "DCR_Timber_Special_Redwood",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Pistol",
+      "Rifle",
+      "Shotgun",
+      "Bow"
+     ],
+     "item_stats": {
+      "Durability_Increase": 1.0,
+      "Repairability_Increase": 1.0
+     }
+    }
+   ]
+  },
+  "timber_special_yellow_pine": {
+   "recipe": "DCR_Timber_Special_YellowPine",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Tool_Axe",
+      "Tool_Pickaxe"
+     ],
+     "item_stats": {
+      "Weapon_MeleeSwingSpeedMulti": 0.2
+     }
+    }
+   ]
+  },
+  "wolf_pelt": {
+   "recipe": "DCR_Item_WolfPelt",
+   "high_quality": false,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "MeleeDamageReduction",
+       "script": "DR_Apparel_MeleeDamageReductionMulti",
+       "kind": "reduction",
+       "when": "always",
+       "amount": 15.0,
+       "only_against": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "wolf_pelt_hq": {
+   "recipe": "DCR_Item_WolfPelt_HQ",
+   "high_quality": true,
+   "bonuses": [
+    {
+     "for": [
+      "Coat"
+     ],
+     "buffs": [
+      {
+       "buff": "MeleeDamageReduction_HQ",
+       "script": "DR_Apparel_MeleeDamageReductionMulti",
+       "kind": "reduction",
+       "when": "always",
+       "amount": 30.0,
+       "only_against": [
+        "melee"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

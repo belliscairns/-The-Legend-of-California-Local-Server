@@ -1,0 +1,62 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217139792 (0xcf14a50), serialized length 1450 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum LinkProofProto {
+  LINK_PROOF_PROTO_UNSPECIFIED = 0;
+  LINK_PROOF_PROTO_GAME_TICKET = 1;
+  LINK_PROOF_PROTO_STEAM_WEB = 2;
+  LINK_PROOF_PROTO_EPIC_WEB = 3;
+  LINK_PROOF_PROTO_EOS_ACT_LOGIN = 4;
+  LINK_PROOF_PROTO_DISCORD_SDK = 5;
+}
+
+enum DiscordAuthenticateOutcomeProto {
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_UNSPECIFIED = 0;
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_LINKED = 1;
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_ALREADY_LINKED = 2;
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_MOVED = 3;
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_INVALID_CREDENTIAL = 4;
+  DISCORD_AUTHENTICATE_OUTCOME_PROTO_TRANSIENT_PROVIDER = 5;
+}
+
+message IdentityLinkProto {
+  string target_platform = 1;
+  string target_account_id = 2;
+  string target_display_name = 3;
+  string linked_at = 4;
+  LinkProofProto proof = 5;
+}
+
+message IdentityLinkDiscordAuthenticateRequest {
+  string access_token = 1;
+}
+
+message IdentityLinkDiscordAuthenticateResponse {
+  DiscordAuthenticateOutcomeProto outcome = 1;
+  IdentityLinkProto link = 2;
+}
+
+message IdentityLinkDiscordQueryRequest {
+}
+
+message IdentityLinkDiscordQueryResponse {
+  bool linked = 1;
+  IdentityLinkProto link = 2;
+}
+
+message IdentityLinkDiscordUnlinkRequest {
+}
+
+message IdentityLinkDiscordUnlinkResponse {
+  bool removed = 1;
+}
+
+message IdentityLinkDiscordChangedEvent {
+}

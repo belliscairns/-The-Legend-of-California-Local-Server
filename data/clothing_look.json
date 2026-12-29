@@ -1,0 +1,134 @@
+{
+ "about": "Garments whose mesh object, colour tag or tile picture has no number in the game's dictionary (data/Alta.adic), and the number the server announces for each (22000 to 22049, worker 13 of swarm 12; a number never changes its file). meshes: {the name data/equipment.json uses: number, asset path}. pictures: {item key: number, asset path}; a row without a number has one in the dictionary and was only missing in data/clothing_icons.json. READ 25 December 2026 by tools/make_clothing_look.py, which makes and checks this file: the folder of each file from the game's file list; the picture from the names inside the mesh object, the man's one. MEASURED there: the same rule gives the dictionary's own number for all 48 mesh objects and tags that have one, and the same picture for all 23 garments of data/clothing_icons.json.",
+ "meshes": {
+  "MMO_Coat_01_Albino_01": {
+   "number": 22000,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_01_Albino_01.MMO_Coat_01_Albino_01"
+  },
+  "MMO_Coat_01_Albino_01_1p": {
+   "number": 22001,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_01_Albino_01_1p.MMO_Coat_01_Albino_01_1p"
+  },
+  "MMO_Boots_01_Riding_01": {
+   "number": 22002,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Boots/MMO_Boots_01_Riding_01.MMO_Boots_01_Riding_01"
+  },
+  "STUI_Character_Finish_Leather_Black": {
+   "number": 22003,
+   "path": "/Game/Alta/Characters/MaterialLibrary/_FinishSettings/Finishes/STUI_Character_Finish_Leather_Black.STUI_Character_Finish_Leather_Black"
+  },
+  "MMO_Coat_LegionPlayer": {
+   "number": 22004,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_LegionPlayer.MMO_Coat_LegionPlayer"
+  },
+  "MMO_Coat_LegionPlayer_1p": {
+   "number": 22005,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_LegionPlayer_1p.MMO_Coat_LegionPlayer_1p"
+  },
+  "MMO_Coat_01_Direwolf_01": {
+   "number": 22006,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_01_Direwolf_01.MMO_Coat_01_Direwolf_01"
+  },
+  "MMO_Coat_01_Direwolf_01_1p": {
+   "number": 22007,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Coats/MMO_Coat_01_Direwolf_01_1p.MMO_Coat_01_Direwolf_01_1p"
+  },
+  "MMO_Gloves_01_Legion_01_1p": {
+   "number": 22008,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Gloves/MMO_Gloves_01_Legion_01_1p.MMO_Gloves_01_Legion_01_1p"
+  },
+  "MMO_Hat_02_Prospector_01": {
+   "number": 22009,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hats/MMO_Hat_02_Prospector_01.MMO_Hat_02_Prospector_01"
+  },
+  "MMO_Hat_01_LegionSangre_01": {
+   "number": 22010,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hats/MMO_Hat_01_LegionSangre_01.MMO_Hat_01_LegionSangre_01"
+  },
+  "MMO_Hat_01_Mining_01": {
+   "number": 22011,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Hats/MMO_Hat_01_Mining_01.MMO_Hat_01_Mining_01"
+  },
+  "MMO_Shirt_05_Frontier_01_1p": {
+   "number": 22012,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Shirts/MMO_Shirt_05_Frontier_01_1p.MMO_Shirt_05_Frontier_01_1p"
+  },
+  "MMO_Shirt_01_LegionSangre_01": {
+   "number": 22013,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Shirts/MMO_Shirt_01_LegionSangre_01.MMO_Shirt_01_LegionSangre_01"
+  },
+  "MMO_Shirt_01_LegionSangre_01_1p": {
+   "number": 22014,
+   "path": "/Game/Alta/Characters/MeshMixer/Human/Objects/Shirts/MMO_Shirt_01_LegionSangre_01_1p.MMO_Shirt_01_LegionSangre_01_1p"
+  }
+ },
+ "pictures": {
+  "shirt_t4": {
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Shirt_01_Gunslinger_14_Shirt_01_Gunslinger_14.ICO_Shirt_01_Gunslinger_14_Shirt_01_Gunslinger_14"
+  },
+  "albino_bear_hide_coat_unique": {
+   "number": 22020,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Coat_01_Albino_01_Coat_01_Sheepskin_01.ICO_Coat_01_Albino_01_Coat_01_Sheepskin_01"
+  },
+  "boots_legion_sangre": {
+   "number": 22021,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Caballero_Boots_boots_riding.ICO_Player_Caballero_Boots_boots_riding"
+  },
+  "boots_t0": {
+   "number": 22022,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Survivor_Boots_Boots_01_Survivor_01.ICO_Player_Survivor_Boots_Boots_01_Survivor_01"
+  },
+  "coat_legion_sangre": {
+   "number": 22023,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Coat_LegionPlayer_Coat_01_Legion_02.ICO_Coat_LegionPlayer_Coat_01_Legion_02"
+  },
+  "coat_t3": {
+   "number": 22024,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Sack_Coat_Coat_01_Sack_Casual.ICO_Player_Sack_Coat_Coat_01_Sack_Casual"
+  },
+  "dire_wolf_hide_coat_unique": {
+   "number": 22025,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Coat_01_Direwolf_01_Coat_01_Sheepskin_01.ICO_Coat_01_Direwolf_01_Coat_01_Sheepskin_01"
+  },
+  "gloves_legion_sangre": {
+   "number": 22026,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Gloves_01_Legion_01_Gloves_01_Legion_01.ICO_Gloves_01_Legion_01_Gloves_01_Legion_01"
+  },
+  "hat_bear_hat": {
+   "number": 22027,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Hat_01_Bearhead_01_Hat_01_BearHead_01.ICO_Hat_01_Bearhead_01_Hat_01_BearHead_01"
+  },
+  "hat_fishing_01": {
+   "number": 22028,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Hat_02_Prospector_01_Hat_02_Prospector_01.ICO_Hat_02_Prospector_01_Hat_02_Prospector_01"
+  },
+  "hat_legion_sangre": {
+   "number": 22029,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Hat_01_LegionSangre_01_Hat_01_LegionHelmet_01.ICO_Hat_01_LegionSangre_01_Hat_01_LegionHelmet_01"
+  },
+  "hat_mining_hat_01": {
+   "number": 22030,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Hat_Mining_Hat_01_Mining_01.ICO_Player_Hat_Mining_Hat_01_Mining_01"
+  },
+  "hat_raccoon_hat": {
+   "number": 22031,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Hat_Raccoon_Hat_01_Raccoon_01.ICO_Player_Hat_Raccoon_Hat_01_Raccoon_01"
+  },
+  "hat_t4": {
+   "number": 22032,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Hat_01_FlatBrim_02_Hat_01_FlatBrim_02.ICO_Hat_01_FlatBrim_02_Hat_01_FlatBrim_02"
+  },
+  "pants_legion_sangre": {
+   "number": 22033,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Pants_01_LegionSangre_01_Pants_01_Legion_01.ICO_Pants_01_LegionSangre_01_Pants_01_Legion_01"
+  },
+  "shirt_black_panther_unique": {
+   "number": 22034,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Frontier_Shirt_Shirt_05_Frontier_01.ICO_Player_Frontier_Shirt_Shirt_05_Frontier_01"
+  },
+  "shirt_legion_sangre": {
+   "number": 22035,
+   "path": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Shirt_01_LegionSangre_01_Shirt_01_Legion_01.ICO_Shirt_01_LegionSangre_01_Shirt_01_Legion_01"
+  }
+ }
+}

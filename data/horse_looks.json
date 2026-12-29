@@ -1,0 +1,167 @@
+{
+ "about": "READ from the game's STUI_HorseLook_* and STUI_HorseTrait_* (emulator_out/swarm5/mule/make_looks.py). number = NetId.",
+ "looks": {
+  "Bay": 5281,
+  "Black": 5864,
+  "DarkBay": 6671,
+  "Grulla": 6002,
+  "LeopardBlanket": 5865,
+  "LightGray": 5585,
+  "Palomino": 5843,
+  "Piebald": 5626,
+  "Sorrel": 5966
+ },
+ "traits": {
+  "LoseMoreBondOnDeath": {
+   "number": 5506,
+   "effects": {
+    "HorseTrait_BondExpLostMulti": 0.5
+   },
+   "bad": true,
+   "one_of": "STUI_HorseTraitExclusiveCategory_BondExperienceLoss"
+  },
+  "MakesNoise": {
+   "number": 8094,
+   "effects": {
+    "HorseTrait_MakesNoise": 1.0
+   },
+   "bad": true
+  },
+  "MoreFallingDamage": {
+   "number": 7543,
+   "effects": {
+    "HorseTrait_FallingDamageMulti": 0.5
+   },
+   "bad": true,
+   "one_of": "STUI_HorseTraitExclusiveCategory_FallingDamage"
+  },
+  "ReactiveToShooting": {
+   "number": 7368,
+   "effects": {
+    "HorseTrait_WhizbyDetectionRadiusMulti": 3.0,
+    "HorseTrait_ReactToPlayerProjectiles": 1.0
+   },
+   "bad": true
+  },
+  "SlowRecovery": {
+   "number": 7975,
+   "effects": {
+    "HorseTrait_RecoveryMulti": 0.5
+   },
+   "bad": true,
+   "one_of": "STUI_HorseTraitExclusiveCategory_RecoveryTime"
+  },
+  "SlowerHealthRegen": {
+   "number": 5827,
+   "effects": {
+    "HorseTrait_HealthRegenMulti": -0.5
+   },
+   "bad": true,
+   "one_of": "STUI_HorseTrait_FasterHealthRegen"
+  },
+  "SoftHooves": {
+   "number": 7852,
+   "effects": {
+    "HorseTrait_UnshodGallopSpeedMulti": -0.05
+   },
+   "bad": true
+  },
+  "Wanders": {
+   "number": 7281,
+   "effects": {
+    "HorseTrait_IsWanderer": 1.0
+   },
+   "bad": true
+  },
+  "Wild": {
+   "number": 7355,
+   "effects": {
+    "HorseTrait_MountRefusalChance": 0.05
+   },
+   "bad": true
+  },
+  "CanterSpeed": {
+   "number": 5841,
+   "effects": {
+    "HorseTrait_CanterSpeedMulti": 0.2
+   }
+  },
+  "ClimbHills": {
+   "number": 5620,
+   "effects": {
+    "HorseTrait_ClimbHills": 0.5
+   }
+  },
+  "FasterHealthRegen": {
+   "number": 4258,
+   "effects": {
+    "HorseTrait_HealthRegenMulti": 1.0
+   },
+   "one_of": "STUI_HorseTrait_FasterHealthRegen"
+  },
+  "Gatherer": {
+   "number": 5426,
+   "effects": {}
+  },
+  "LessBondExpLost": {
+   "number": 5933,
+   "effects": {
+    "HorseTrait_BondExpLostMulti": -0.5
+   },
+   "one_of": "STUI_HorseTraitExclusiveCategory_BondExperienceLoss"
+  },
+  "LessFallingDamage": {
+   "number": 6059,
+   "effects": {
+    "HorseTrait_FallingDamageMulti": -0.5
+   },
+   "one_of": "STUI_HorseTraitExclusiveCategory_FallingDamage"
+  },
+  "Medic": {
+   "number": 5183,
+   "effects": {}
+  },
+  "MoreBondExpGain": {
+   "number": 6898,
+   "effects": {
+    "HorseTrait_BondExpMulti": 0.5
+   }
+  },
+  "MoreTrampleDamage": {
+   "number": 4881,
+   "effects": {
+    "HorseTrait_TrampleDamageMulti": 1.0
+   }
+  },
+  "NightSpeed": {
+   "number": 7127,
+   "effects": {
+    "HorseTrait_NightSpeedMulti": 0.15
+   }
+  },
+  "QuickRecovery": {
+   "number": 4463,
+   "effects": {
+    "HorseTrait_FastTravelCooldownMulti": -0.25
+   }
+  },
+  "RoadSpeed": {
+   "number": 5947,
+   "effects": {
+    "HorseTrait_RoadSpeedMulti": 0.15
+   }
+  },
+  "Warhorse": {
+   "number": 5816,
+   "effects": {
+    "HorseTrait_WarhorseBuff": 0.15
+   }
+  }
+ },
+ "without_a_number": [
+  "Trait ComfortReductionWhileRiding",
+  "Trait ComfortWhileRiding",
+  "Trait HighJump",
+  "Trait Tamed"
+ ]
+}

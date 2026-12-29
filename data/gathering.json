@@ -1,0 +1,3568 @@
+{
+ "about": "What gathering gives, READ from the game's own recipes and scripts as printed in emulator_out/swarm4/game-side/reader/out (all_DCR.txt, all_STUI.txt, DR_HarvestableTree*.txt). Made by `python -m ds.world.gathering --make`. Game data: never into Git. Times in seconds (a Time of the game is 62.5 ticks a second). The part \"ours\" is not the game's.",
+ "ours": {
+  "about": "OURS, not read: which thing stands in which kind of land, and how thick a tree is",
+  "trees": {
+   "forest": [
+    30,
+    80
+   ],
+   "wetlands": [
+    25,
+    50
+   ],
+   "open": [
+    8,
+    20
+   ]
+  },
+  "rocks": {
+   "any": [
+    "Stone"
+   ],
+   "mountain": [
+    "Stone",
+    "Coal",
+    "Iron_Generic_Ore"
+   ]
+  },
+  "picks": {
+   "any": [
+    "Branch",
+    "Rock",
+    "Branch",
+    "Rock",
+    "Herb",
+    "Feather"
+   ],
+   "forest": [
+    "Mushroom",
+    "MushroomCluster",
+    "Currants",
+    "Strawberry",
+    "Yarrow",
+    "Branch",
+    "DebrisWood"
+   ],
+   "arid": [
+    "Yucca",
+    "PricklyPear",
+    "Bone",
+    "Rock"
+   ],
+   "wetlands": [
+    "Herb",
+    "Yarrow"
+   ],
+   "mountain": [
+    "Rock",
+    "Bone",
+    "CliffPepper"
+   ],
+   "snow": [
+    "Rock",
+    "Branch"
+   ]
+  },
+  "fast_back": [
+   1,
+   10
+  ]
+ },
+ "tools": {
+  "axe": {
+   "dcr": "DCR_Tool_Axe_T1",
+   "tier": 1,
+   "netid": 1586,
+   "stats": {
+    "Lumberjacking_HarvestingDamageMult": 30.0
+   },
+   "damage": 30.0
+  },
+  "axe_t2": {
+   "dcr": "DCR_Tool_Axe_T2",
+   "tier": 2,
+   "netid": 1813,
+   "stats": {
+    "Lumberjacking_HarvestingDamageMult": 50.0,
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_WoodYield": 0.2
+   },
+   "damage": 50.0
+  },
+  "axe_t3": {
+   "dcr": "DCR_Tool_Axe_T3",
+   "tier": 3,
+   "netid": 7129,
+   "stats": {
+    "Lumberjacking_HarvestingDamageMult": 75.0,
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_WoodYield": 0.4,
+    "Lumberjacking_ProducesNamedLogs": 1.0
+   },
+   "damage": 75.0
+  },
+  "axe_t4": {
+   "dcr": "DCR_Tool_Axe_T4",
+   "tier": 4,
+   "netid": 7021,
+   "stats": {
+    "Lumberjacking_HarvestingDamageMult": 100.0,
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_WoodYield": 0.6,
+    "Lumberjacking_ProducesNamedLogs": 1.0,
+    "Lumberjacking_LogYield": 0.2
+   },
+   "damage": 100.0
+  },
+  "pickaxe": {
+   "dcr": "DCR_Tool_Pickaxe_T1",
+   "tier": 1,
+   "netid": 1502,
+   "stats": {
+    "MiningStrength": 1.0
+   },
+   "damage": 1.0
+  },
+  "pickaxe_t2": {
+   "dcr": "DCR_Tool_Pickaxe_T2",
+   "tier": 2,
+   "netid": 1512,
+   "stats": {
+    "MiningStrength": 3.0,
+    "MiningSize": 0.5,
+    "MiningYield": 0.15
+   },
+   "damage": 1.5
+  },
+  "pickaxe_t3": {
+   "dcr": "DCR_Tool_Pickaxe_T3",
+   "tier": 3,
+   "netid": 3161,
+   "stats": {
+    "MiningStrength": 9.0,
+    "MiningSize": 0.75,
+    "MiningYield": 0.3
+   },
+   "damage": 3.0
+  },
+  "pickaxe_t4": {
+   "dcr": "DCR_Tool_Pickaxe_T4",
+   "tier": 4,
+   "netid": 1302,
+   "stats": {
+    "MiningStrength": 27.0,
+    "MiningSize": 1.0,
+    "MiningYield": 0.5
+   },
+   "damage": 4.0
+  },
+  "knife": {
+   "dcr": "DCR_Tool_SkinningKnife_T1",
+   "tier": 1,
+   "netid": 1592,
+   "stats": {}
+  },
+  "knife_t2": {
+   "dcr": "DCR_Tool_SkinningKnife_T2",
+   "tier": 2,
+   "netid": 1814,
+   "stats": {
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0
+   }
+  },
+  "knife_t3": {
+   "dcr": "DCR_Tool_SkinningKnife_T3",
+   "tier": 3,
+   "netid": 6001,
+   "stats": {
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_DropsHQPelt": 1.0,
+    "Skinning_IncreasedSpecialtyPart": 0.4,
+    "Skinning_IncreasedSpecialtyMeat": 1.0
+   }
+  },
+  "knife_t4": {
+   "dcr": "DCR_Tool_SkinningKnife_T4",
+   "tier": 4,
+   "netid": 7437,
+   "stats": {
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_DropsHQPelt": 1.0,
+    "Skinning_IncreasedSpecialtyPart": 1.0,
+    "Skinning_IncreasedHQPelt": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_IncreasedSpecialtyMeat": 4.0
+   }
+  }
+ },
+ "tree": {
+  "source": "DR_HarvestableTree, DR_HarvestableTree_Felled, DR_Component_LogLogic, DCR_Log, DCR_ResourceNode_Wood_Base",
+  "health_scalar": 1.2,
+  "health_exponent": 1.2,
+  "health_least": 20.0,
+  "health_most": 5000.0,
+  "thin": 20.0,
+  "size_divisor": 25.0,
+  "stump_health": 0.75,
+  "stump_loot": 1.5,
+  "segment_scalar": 0.44,
+  "segment_exponent": 1.2,
+  "two_logs_from": 32.4,
+  "logs_scalar": 0.04,
+  "logs_least": 2.0,
+  "logs_most": 10.0,
+  "log_health": 60.0,
+  "log_table": "LootTable_ResourceNode_Wood_LogChunk",
+  "stump_table": "LootTable_ResourceNode_Wood_ScalableStump",
+  "back": [
+   43200.0,
+   172800.0
+  ],
+  "players_away": 10000.0
+ },
+ "log_types": {
+  "Cypress": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Cypress",
+   "SpecialLog": "DCR_Log_Special_Cypress"
+  },
+  "Dead": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log",
+   "SpecialLog": "DCR_Log"
+  },
+  "Eucalyptus": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Eucalyptus",
+   "SpecialLog": "DCR_Log_Special_Eucalyptus"
+  },
+  "Generic": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Finewood",
+   "SpecialLog": "DCR_Log_Special_Finewood"
+  },
+  "Hemlock": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Hemlock",
+   "SpecialLog": "DCR_Log_Special_Hemlock"
+  },
+  "Joshua": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Joshua",
+   "SpecialLog": "DCR_Log_Special_Joshua"
+  },
+  "Juniper": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Juniper",
+   "SpecialLog": "DCR_Log_Special_Juniper"
+  },
+  "Oak": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Oak",
+   "SpecialLog": "DCR_Log_Special_Oak"
+  },
+  "Redwood": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_Redwood",
+   "SpecialLog": "DCR_Log_Special_Redwood"
+  },
+  "YellowPine": {
+   "DefaultLog": "DCR_Log",
+   "NamedLog": "DCR_Log_Named_YellowPine",
+   "SpecialLog": "DCR_Log_Special_YellowPine"
+  }
+ },
+ "logs": {
+  "DCR_Log": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Cypress": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Eucalyptus": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Finewood": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Hemlock": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Joshua": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Juniper": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Oak": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_Redwood": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Named_YellowPine": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Special": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Cypress": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Cypress",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Eucalyptus": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Eucalyptus",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Finewood": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Finewood",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Hemlock": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Hemlock",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Joshua": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Joshua",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Juniper": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Juniper",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Oak": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Oak",
+   "health": 60.0
+  },
+  "DCR_Log_Special_Redwood": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Redwood",
+   "health": 60.0
+  },
+  "DCR_Log_Special_YellowPine": {
+   "table": "LootTable_ResourceNode_Wood_LogChunk_Special_Sugerpine",
+   "health": 60.0
+  }
+ },
+ "trees": {
+  "ErinLargeOak": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "coastal_redwood_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "ErinSapling": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "yellow_pine_sap_01",
+   "fallen": false,
+   "special": false
+  },
+  "ErinTree": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "monterey_pine_med_02",
+   "fallen": false,
+   "special": false
+  },
+  "Palm": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": null,
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Base": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": null,
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Black_Oak": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "black_oak_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_BlueOak": {
+   "netid": null,
+   "logs": "Oak",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "blue_oak_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_BlueOak_Special": {
+   "netid": 7630,
+   "logs": "Oak",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "blue_oak_med_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_CaliFanPalm": {
+   "netid": 7516,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "cali_fan_palm_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_CoastalRedwood": {
+   "netid": null,
+   "logs": "Redwood",
+   "log_scalar": 0.75,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "coastal_redwood_sml_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_CoastalRedwood_Special": {
+   "netid": null,
+   "logs": "Redwood",
+   "log_scalar": 0.75,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "coastal_redwood_sml_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_Cottonwood": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "cottonwood_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_DestructibleWoodObject": {
+   "netid": null,
+   "logs": null,
+   "log_scalar": 1.0,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "mesh": "blue_oak_sapling_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_DouglasFir": {
+   "netid": 7835,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "douglas_fir_sml_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Erin_PreFelled_01": {
+   "netid": null,
+   "logs": "Dead",
+   "log_scalar": 1.0,
+   "back": null,
+   "mesh": "sculpted_trunk_log_lrg_01",
+   "fallen": true,
+   "special": false
+  },
+  "Wood_Erin_PreFelled_02": {
+   "netid": null,
+   "logs": "Dead",
+   "log_scalar": 1.0,
+   "back": null,
+   "mesh": "sculpted_trunk_log_lrg_02",
+   "fallen": true,
+   "special": false
+  },
+  "Wood_Erin_PreFelled_03": {
+   "netid": null,
+   "logs": "Dead",
+   "log_scalar": 1.0,
+   "back": null,
+   "mesh": "sculpted_trunk_log_lrg_02",
+   "fallen": true,
+   "special": false
+  },
+  "Wood_Erin_PreFelled_04": {
+   "netid": null,
+   "logs": "Dead",
+   "log_scalar": 1.0,
+   "back": null,
+   "mesh": "sculpted_trunk_log_lrg_02",
+   "fallen": true,
+   "special": false
+  },
+  "Wood_Eucalyptus": {
+   "netid": 8193,
+   "logs": "Eucalyptus",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "eucalyptus_tree_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Eucalyptus_Special": {
+   "netid": 7719,
+   "logs": "Eucalyptus",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "eucalyptus_tree_med_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_FoothillPine": {
+   "netid": 7505,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "foothill_pine_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Generic_Dead": {
+   "netid": 5873,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "western_juniper_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_IncenseCedar": {
+   "netid": 7294,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "incense_cedar_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_JoshuaTree": {
+   "netid": 8411,
+   "logs": "Joshua",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "joshua_tree_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_JoshuaTree_Special": {
+   "netid": 5848,
+   "logs": "Joshua",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "joshua_tree_lrg_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_Juniper": {
+   "netid": 7631,
+   "logs": "Juniper",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "western_juniper_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Juniper_Dead": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "western_juniper_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Juniper_Special": {
+   "netid": 8116,
+   "logs": "Juniper",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "western_juniper_med_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_LeylandCypress": {
+   "netid": 5048,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "leyland_cypress_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_LiveOak": {
+   "netid": null,
+   "logs": "Oak",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "live_oak_sml_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_LiveOak_Special": {
+   "netid": null,
+   "logs": "Oak",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "live_oak_sml_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_Manzanita": {
+   "netid": 5023,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "manzanita_tree_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_MontereyCypress": {
+   "netid": 8486,
+   "logs": "Cypress",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "monterey_cypress_lrg_02",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_MontereyCypress_Special": {
+   "netid": null,
+   "logs": "Cypress",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "monterey_cypress_lrg_02",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_MontereyPine": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "monterey_pine_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_MountainHemlock": {
+   "netid": 8664,
+   "logs": "Hemlock",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "mountain_hemlock_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_MountainHemlock_Special": {
+   "netid": 5589,
+   "logs": "Hemlock",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "mountain_hemlock_lrg_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_Palo_Verde": {
+   "netid": 10205,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "palo_verde_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_PreFelled": {
+   "netid": null,
+   "logs": "Dead",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "sculpted_trunk_log_lrg_02",
+   "fallen": true,
+   "special": false
+  },
+  "Wood_QuakingAspen": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "quaking_aspen_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Redshank": {
+   "netid": 9202,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "redshank_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Rhododendron": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "rhododendron_lrg_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Sapling": {
+   "netid": 5488,
+   "logs": null,
+   "log_scalar": 1.0,
+   "back": [
+    7200.0,
+    14400.0
+   ],
+   "mesh": "blue_oak_sapling_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_SaplingErin": {
+   "netid": null,
+   "logs": null,
+   "log_scalar": 1.0,
+   "back": null,
+   "mesh": "blue_oak_sapling_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Scrub_Oak": {
+   "netid": 7860,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "cali_scrub_oak_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Sequoia": {
+   "netid": null,
+   "logs": "Redwood",
+   "log_scalar": 0.75,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "sequoia_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_Sequoia_Special": {
+   "netid": 8879,
+   "logs": "Redwood",
+   "log_scalar": 0.75,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "sequoia_med_01",
+   "fallen": false,
+   "special": true
+  },
+  "Wood_SugarPine": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": null,
+   "fallen": false,
+   "special": false
+  },
+  "Wood_WeepingWillow": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "weeping_willow_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_YellowPine": {
+   "netid": 5235,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "yellow_pine_med_01",
+   "fallen": false,
+   "special": false
+  },
+  "Wood_YellowPine_Dead": {
+   "netid": null,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": null,
+   "fallen": false,
+   "special": false
+  },
+  "Wood_YellowPine_Special": {
+   "netid": 6760,
+   "logs": "Generic",
+   "log_scalar": 1.0,
+   "back": [
+    43200.0,
+    172800.0
+   ],
+   "mesh": "yellow_pine_med_01",
+   "fallen": false,
+   "special": false
+  }
+ },
+ "nodes": {
+  "BreakableStoneTest_granite01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite02": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite03": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite04": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite05": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite06": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite07": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_granite08": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "BreakableStoneTest_ore01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "Coal": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 2,
+   "table": "LootTable_ResourceNode_Coal",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "coal seam"
+  },
+  "Coal_Large": {
+   "netid": null,
+   "health": 8.0,
+   "tier": 2,
+   "table": "LootTable_ResourceNode_Coal_Large",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "coal seam"
+  },
+  "Dirt": {
+   "netid": null,
+   "health": 1.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "Iron_Generic_Ore": {
+   "netid": null,
+   "health": 6.0,
+   "tier": 2,
+   "table": "LootTable_ResourceNode_Metal_Iron_Ore",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "iron ore rock"
+  },
+  "Stone": {
+   "netid": 6076,
+   "health": 3.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1500.0,
+    2100.0
+   ],
+   "fast": true,
+   "name": "rock"
+  },
+  "Stone_ErinTest": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "Stone_Mine_Lrg_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "Stone_Mine_Med_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "Stone_Mine_Sml_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": "LootTable_ResourceNode_Stone",
+   "back": [
+    1800.0,
+    1800.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_columns_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_columns_02": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_drapery_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_drapery_02": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagmites_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagmites_02": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagmites_03": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagtites_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagtites_02": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_stalagtites_03": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  },
+  "cavern_formations_straws_01": {
+   "netid": null,
+   "health": 4.0,
+   "tier": 1,
+   "table": null,
+   "back": [
+    300.0,
+    300.0
+   ],
+   "fast": false,
+   "name": "rock"
+  }
+ },
+ "picks": {
+  "Beans": {
+   "netid": 8007,
+   "table": "LootTable_ResourceNode_Beans",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PickUp",
+   "name": "beans"
+  },
+  "BirdNest": {
+   "netid": null,
+   "table": "LootTable_LootContainer_BirdsNest",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "bird nest"
+  },
+  "Bone": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_Bone",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "bone"
+  },
+  "Bone_Large": {
+   "netid": 9850,
+   "table": "LootTable_ResourceNode_Bone_Large",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "bone large"
+  },
+  "Bone_Med": {
+   "netid": 7680,
+   "table": "LootTable_ResourceNode_Bone_Med",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "bone med"
+  },
+  "Branch": {
+   "netid": 2969,
+   "table": "LootTable_ResourceNode_Branch",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "branch"
+  },
+  "CaveTruffle": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_CaveTruffle",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "cave truffle"
+  },
+  "CliffPepper": {
+   "netid": 8097,
+   "table": "LootTable_ResourceNode_CliffPepper",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "cliff pepper"
+  },
+  "ConsolationFeather": {
+   "netid": 9902,
+   "table": "LootTable_ResourceNode_ConsolationFeather",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "consolation feather"
+  },
+  "ConsolationFeather_Crow": {
+   "netid": 10644,
+   "table": "LootTable_ResourceNode_ConsolationFeather",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "consolation feather crow"
+  },
+  "ConsolationFeather_Raptor": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_ConsolationFeather_SometimesRaptor",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "consolation feather raptor"
+  },
+  "Corn": {
+   "netid": 9320,
+   "table": "LootTable_ResourceNode_Corn",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "corn"
+  },
+  "Currants": {
+   "netid": 7677,
+   "table": "LootTable_ResourceNode_Currants",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "currants"
+  },
+  "DebrisPile": {
+   "netid": 2619,
+   "table": "LootTable_ResourceNode_DebrisPile",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "debris pile"
+  },
+  "DebrisPile_B": {
+   "netid": 9118,
+   "table": "LootTable_ResourceNode_DebrisPile",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "debris pile b"
+  },
+  "DebrisPile_C": {
+   "netid": 9172,
+   "table": "LootTable_ResourceNode_DebrisPile",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "debris pile c"
+  },
+  "DebrisWood": {
+   "netid": 5563,
+   "table": "LootTable_ResourceNode_Branch",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "debris wood"
+  },
+  "Feather": {
+   "netid": 3173,
+   "table": "LootTable_ResourceNode_ConsolationFeather",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "feather"
+  },
+  "Grapes": {
+   "netid": 10040,
+   "table": "LootTable_ResourceNode_Grapes",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "grapes"
+  },
+  "Herb": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_Herb",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "herb"
+  },
+  "Mushroom": {
+   "netid": 7286,
+   "table": "LootTable_ResourceNode_Mushroom",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "mushroom"
+  },
+  "MushroomCluster": {
+   "netid": 8607,
+   "table": "LootTable_ResourceNode_MushroomCluster",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "mushroom cluster"
+  },
+  "Onion": {
+   "netid": 7754,
+   "table": "LootTable_ResourceNode_Onion",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "onion"
+  },
+  "Potato": {
+   "netid": 6995,
+   "table": "LootTable_ResourceNode_Potato",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "potato"
+  },
+  "PricklyPear": {
+   "netid": 7081,
+   "table": "LootTable_ResourceNode_PricklyPear",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "prickly pear"
+  },
+  "Rock": {
+   "netid": 2906,
+   "table": "LootTable_ResourceNode_Rock",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": true,
+   "plant": false,
+   "how": "PickUp",
+   "name": "rock"
+  },
+  "Seedling": {
+   "netid": 4574,
+   "table": "LootTable_ResourceNode_Branch",
+   "seconds": 0.3,
+   "back": [
+    240.0,
+    360.0
+   ],
+   "fast": false,
+   "plant": false,
+   "how": "PickUp",
+   "name": "seedling"
+  },
+  "Strawberry": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_Strawberry",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PickUp",
+   "name": "strawberry"
+  },
+  "Wheat": {
+   "netid": 7591,
+   "table": "LootTable_ResourceNode_Wheat",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "wheat"
+  },
+  "Yarrow": {
+   "netid": 10246,
+   "table": "LootTable_ResourceNode_Yarrow",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "yarrow"
+  },
+  "Yucca": {
+   "netid": null,
+   "table": "LootTable_ResourceNode_Yucca",
+   "seconds": 0.3,
+   "back": [
+    900.0,
+    1200.0
+   ],
+   "fast": false,
+   "plant": true,
+   "how": "PlantPicking",
+   "name": "yucca"
+  }
+ },
+ "digging": {
+  "about": "READ DR_Component_PlayerMining: pieces of ground dug times AmountPerVoxel is what the miner gets. Not made here: the server does not know what the ground is made of where the pickaxe lands",
+  "per_piece": {
+   "clay": 0.06,
+   "coal": 0.06,
+   "copper_ore": 0.07,
+   "gold_nugget": 0.07,
+   "iron_pure_ore": 0.06,
+   "iron_ore": 0.07,
+   "lead_ore": 0.07,
+   "quartz": 0.06,
+   "salt": 0.07,
+   "silver_ore": 0.07,
+   "stone": 0.02,
+   "stone_t2": 0.02,
+   "stone_t3": 0.02,
+   "stone_t4": 0.02,
+   "sulfur_ore": 0.06,
+   "tin_ore": 0.07
+  }
+ },
+ "skinning": {
+  "source": "DR_AIDeath state 9, DR_Component_Harvestable, STUI_EHarvestingType_Skinning",
+  "seconds": 5.0,
+  "knife": true,
+  "creatures": {
+   "DCR_AIAgent_Antelope_Base": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Antelope_Tier1": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Antelope_Tier2": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Antelope_Tier3": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Antelope_Tier4": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Antelope_Tier5": "LootTable_Skinning_Antelope",
+   "DCR_AIAgent_Bat": "LootTable_Skinning_Bat",
+   "DCR_AIAgent_Bat_POIPerch": "LootTable_Skinning_Bat",
+   "DCR_AIAgent_Bear_Albino_RareSpawn": "LootTable_Skinning_Bear_Albino",
+   "DCR_AIAgent_Bear_Base": "LootTable_Skinning_Bear",
+   "DCR_AIAgent_Bear_ForMatt": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Bear_Tier3": "LootTable_Skinning_Bear",
+   "DCR_AIAgent_Bear_Tier4": "LootTable_Skinning_Bear",
+   "DCR_AIAgent_Bear_Tier5": "LootTable_Skinning_Bear",
+   "DCR_AIAgent_BigHorn_Base": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_BigHorn_Tier1": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_BigHorn_Tier2": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_BigHorn_Tier3": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_BigHorn_Tier4": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_BigHorn_Tier5": "LootTable_Skinning_Sheep",
+   "DCR_AIAgent_Bison_Base": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_Bison_Temp_PreyOnly": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_Bison_Tier2": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_Bison_Tier3": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_Bison_Tier4": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_Bison_Tier5": "LootTable_Skinning_Bison",
+   "DCR_AIAgent_BlackPanther_RareSpawn": "LootTable_Skinning_BlackPanther",
+   "DCR_AIAgent_Boar_Base": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Boar_GiantBoar_RareSpawn": "LootTable_Skinning_Boar_GiantBoar",
+   "DCR_AIAgent_Boar_Tier1": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Boar_Tier2": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Boar_Tier3": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Boar_Tier4": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Boar_Tier5": "LootTable_Skinning_Boar",
+   "DCR_AIAgent_Bobcat_Base": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Bobcat_Tier1": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Bobcat_Tier2": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Bobcat_Tier3": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Bobcat_Tier4": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Bobcat_Tier5": "LootTable_Skinning_Bobcat",
+   "DCR_AIAgent_Condor": "LootTable_Skinning_Bird_Condor",
+   "DCR_AIAgent_Condor_Kettle": "LootTable_Skinning_Bird_Condor",
+   "DCR_AIAgent_Condor_POIPerch": "LootTable_Skinning_Bird_Condor",
+   "DCR_AIAgent_Condor_Stationary": "LootTable_Skinning_Bird_Condor",
+   "DCR_AIAgent_Cougar_Base": "LootTable_Skinning_Cougar",
+   "DCR_AIAgent_Cougar_Tier3": "LootTable_Skinning_Cougar",
+   "DCR_AIAgent_Cougar_Tier4": "LootTable_Skinning_Cougar",
+   "DCR_AIAgent_Cougar_Tier5": "LootTable_Skinning_Cougar",
+   "DCR_AIAgent_Coyote_Base": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Erin_HighHP": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Tier1": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Tier2": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Tier3": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Tier4": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Coyote_Tier5": "LootTable_Skinning_Coyote",
+   "DCR_AIAgent_Crow": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Crow_FlockMember": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Crow_POIPerch": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Crow_Stationary": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Crow_Stationary_NoNest": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Deer_Base": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_Doe_Base": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Doe_Tier1": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Doe_Tier2": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Doe_Tier3": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Doe_Tier4": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Doe_Tier5": "LootTable_Skinning_Deer_Doe",
+   "DCR_AIAgent_Deer_Stag_Tier1": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_Stag_Tier2": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_Stag_Tier3": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_Stag_Tier4": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_Stag_Tier5": "LootTable_Skinning_Deer_Buck",
+   "DCR_AIAgent_Deer_WhiteStag_RareSpawn": "LootTable_Skinning_Deer_WhiteStag",
+   "DCR_AIAgent_DireWolf_Feral_RareSpawn": "LootTable_Skinning_DireWolf_FeralRare",
+   "DCR_AIAgent_DireWolf_StaticSpawn": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_DireWolf_Tier3": "LootTable_Skinning_DireWolf",
+   "DCR_AIAgent_DireWolf_Tier4": "LootTable_Skinning_DireWolf",
+   "DCR_AIAgent_DireWolf_Tier5": "LootTable_Skinning_DireWolf",
+   "DCR_AIAgent_Eagle_Kettle": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Eagle_New": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Eagle_POIPerch_New": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Eagle_Stationary_New": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Elk_Bull_Base": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Bull_Tier1": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Bull_Tier2": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Bull_Tier3": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Bull_Tier4": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Bull_Tier5": "LootTable_Skinning_Elk_Bull",
+   "DCR_AIAgent_Elk_Cow_Base": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Elk_Cow_Tier1": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Elk_Cow_Tier2": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Elk_Cow_Tier3": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Elk_Cow_Tier4": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Elk_Cow_Tier5": "LootTable_Skinning_Elk_Cow",
+   "DCR_AIAgent_Fox_Base": "LootTable_Skinning_Fox",
+   "DCR_AIAgent_Fox_Grey_RegionalColorVariant": "LootTable_Skinning_Fox_Grey",
+   "DCR_AIAgent_Fox_Kit_RegionalColorVariant": "LootTable_Skinning_Fox_Kit",
+   "DCR_AIAgent_Fox_Red_RegionalColorVariant": "LootTable_Skinning_Fox_Red",
+   "DCR_AIAgent_GreatBison_RareSpawn": "LootTable_Skinning_GreatBison",
+   "DCR_AIAgent_Gull": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Gull_FlockMember": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Gull_Kettle": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Gull_POIPerch": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Gull_Stationary": "LootTable_Skinning_Generic_Bird",
+   "DCR_AIAgent_Hawk": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Hawk_Kettle": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Hawk_POIPerch": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Hawk_Stationary": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Jaguar_Base": "LootTable_Skinning_Jaguar",
+   "DCR_AIAgent_Jaguar_Tier3": "LootTable_Skinning_Jaguar",
+   "DCR_AIAgent_Jaguar_Tier4": "LootTable_Skinning_Jaguar",
+   "DCR_AIAgent_Jaguar_Tier5": "LootTable_Skinning_Jaguar",
+   "DCR_AIAgent_Rabbit_Base": "LootTable_Skinning_Rabbit",
+   "DCR_AIAgent_Raccoon": "LootTable_Skinning_Raccoon",
+   "DCR_AIAgent_Snake": "LootTable_Skinning_Tortoise",
+   "DCR_AIAgent_Tortoise": "LootTable_Skinning_Tortoise",
+   "DCR_AIAgent_Vulture": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Vulture_Kettle": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Vulture_POIPerch": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Vulture_Stationary": "LootTable_Skinning_Generic_Bird_Raptor",
+   "DCR_AIAgent_Wolf_Base": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_StaticSpawn": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_Tier1": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_Tier2": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_Tier3": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_Tier4": "LootTable_Skinning_GrayWolf",
+   "DCR_AIAgent_Wolf_Tier5": "LootTable_Skinning_GrayWolf"
+  }
+ },
+ "materials": {
+  "albino_bear_hide": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "animal_fat": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "animal_hide": {
+   "recipes": 6,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "by skinning"
+  },
+  "animal_hide_pristine": {
+   "recipes": 2,
+   "from": [
+    "animal",
+    "loot"
+   ],
+   "here": "by skinning"
+  },
+  "antelope_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "antelope_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "beans": {
+   "recipes": 5,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bear_pelt": {
+   "recipes": 2,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bear_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bison_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bison_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "by skinning"
+  },
+  "black_panther_hide": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "boar_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "boar_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "bobcat_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bobcat_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "bone": {
+   "recipes": 3,
+   "from": [
+    "picked up",
+    "animal"
+   ],
+   "here": "yes"
+  },
+  "cactus_pad": {
+   "recipes": 5,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "cave_truffle": {
+   "recipes": 2,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "cloth": {
+   "recipes": 13,
+   "from": [
+    "picked up",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "coal": {
+   "recipes": 1,
+   "from": [
+    "rock (pickaxe tier 2)",
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_armor_common_t2": {
+   "recipes": 4,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_armor_common_t3_t4": {
+   "recipes": 22,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_armor_rare_t2_t3": {
+   "recipes": 13,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_armor_rare_t4": {
+   "recipes": 15,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_armor_rare_t5": {
+   "recipes": 14,
+   "from": [
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_building_common": {
+   "recipes": 16,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_building_rare_t2_t3": {
+   "recipes": 3,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_tool_common_t2_t3": {
+   "recipes": 19,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_tool_common_t4": {
+   "recipes": 9,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_tool_rare_t2": {
+   "recipes": 3,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_tool_rare_t3_t4": {
+   "recipes": 10,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_tool_rare_t5": {
+   "recipes": 8,
+   "from": [
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_weapon_common_t1_t2": {
+   "recipes": 13,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_weapon_common_t3_t4": {
+   "recipes": 15,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_weapon_rare_t1_t2_t3": {
+   "recipes": 9,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_weapon_rare_t4": {
+   "recipes": 9,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "component_weapon_rare_t5": {
+   "recipes": 16,
+   "from": [
+    "loot"
+   ],
+   "here": "no"
+  },
+  "copper_ore": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "corn": {
+   "recipes": 6,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "cougar_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "cougar_pelt_hq": {
+   "recipes": 2,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "coyote_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "coyote_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "currants": {
+   "recipes": 3,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "deer_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "deer_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "dire_wolf_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "direwolf_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "ea_crafting_ingredient_b": {
+   "recipes": 3,
+   "from": [],
+   "here": "no"
+  },
+  "elk_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "elk_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "feather": {
+   "recipes": 3,
+   "from": [
+    "picked up",
+    "animal",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "fish_albacore_tuna": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_black_bull_head": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_black_crappie_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_black_rockfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_bluefin_tuna": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_bluegill_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_bocaccio": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_brook_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_brown_bullhead": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_brown_smoothhound": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_bull_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_california_golden_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_california_halibut_flatfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_caviar": {
+   "recipes": 5,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_channel_catfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_chilipepper": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_chinook_salmon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_coastal_cutthroat_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_coho_salmon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_copper_rockfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_desert_pupfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_diamond_turbot_flatfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_giant_sea_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_gray_smoothhound": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_green_sturgeon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_green_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_guts": {
+   "recipes": 5,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_hardhead": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_head": {
+   "recipes": 1,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_kern_brook_lamprey": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_klamath_river_lamprey": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_kokanee_salmon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_lake_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_largemouth_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_leopard_shark": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_lingcod": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_mojave_tui_chub": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_mountain_whitefish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_oil": {
+   "recipes": 19,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_pacific_halibut_flatfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_pauite_cutthroat_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_pit_klamath_brook_lamprey": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_pumpkinseed_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_rainbow_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_red_herring": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_redear_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_roe": {
+   "recipes": 5,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_sacramento_perch": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_santa_ana_sucker": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_scales": {
+   "recipes": 4,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_silver_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_skipjack": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_slime": {
+   "recipes": 4,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_smallmouth_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_sockeye_salmon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_speckled_sanddab_flatfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_starry_flounder_flatfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_steelhead_trout": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_striped_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_warmouth_sunfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_western_brook_lamprey": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_white_sea_bass": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_white_sturgeon": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_widow_rockfish": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_yellow_bullhead": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_yellow_perch": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "fish_yellowfin_tuna": {
+   "recipes": 3,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "flux": {
+   "recipes": 1,
+   "from": [
+    "shop"
+   ],
+   "here": "no"
+  },
+  "fox_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "fox_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "gold_nugget": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "grapes": {
+   "recipes": 3,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "herb": {
+   "recipes": 2,
+   "from": [
+    "plant"
+   ],
+   "here": "yes"
+  },
+  "horn_great_bison": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "iron_ore": {
+   "recipes": 1,
+   "from": [
+    "rock (pickaxe tier 2)",
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "iron_pure_ore": {
+   "recipes": 2,
+   "from": [
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "jaguar_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "jaguar_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "juniper_berry": {
+   "recipes": 2,
+   "from": [],
+   "here": "no"
+  },
+  "lead_ore": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "log": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_cypress": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_eucalyptus": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_finewood": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_hemlock": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_joshua": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_juniper": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_oak": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_redwood": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_named_yellow_pine": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_cypress": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_eucalyptus": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_finewood": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_hemlock": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_joshua": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_juniper": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_oak": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_redwood": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "log_special_yellow_pine": {
+   "recipes": 2,
+   "from": [
+    "sawmill or a felled tree, carried"
+   ],
+   "here": "no"
+  },
+  "lumber_base": {
+   "recipes": 5,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_bear": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_bird": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_bison": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_canid": {
+   "recipes": 14,
+   "from": [],
+   "here": "no"
+  },
+  "meat_felid": {
+   "recipes": 14,
+   "from": [],
+   "here": "no"
+  },
+  "meat_fish_excellent": {
+   "recipes": 15,
+   "from": [
+    "shop"
+   ],
+   "here": "no"
+  },
+  "meat_fish_good": {
+   "recipes": 15,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_fish_poor": {
+   "recipes": 4,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "meat_good": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_pork": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_prime": {
+   "recipes": 14,
+   "from": [
+    "animal"
+   ],
+   "here": "no"
+  },
+  "meat_rabbit": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_sheep": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "meat_unusual": {
+   "recipes": 14,
+   "from": [],
+   "here": "no"
+  },
+  "meat_venison": {
+   "recipes": 14,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "moonshine": {
+   "recipes": 2,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "mushroom": {
+   "recipes": 5,
+   "from": [
+    "plant",
+    "shop",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "nightfang_hide": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "onion": {
+   "recipes": 5,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "orange": {
+   "recipes": 3,
+   "from": [],
+   "here": "no"
+  },
+  "pepper": {
+   "recipes": 7,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "potato": {
+   "recipes": 5,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "prickly_pear": {
+   "recipes": 3,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "quartz": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rabbit_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "rabbit_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "raccoon_pelt": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "raccoon_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "a skinning table that no animal's recipe names"
+   ],
+   "here": "no"
+  },
+  "rare_antler": {
+   "recipes": 9,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rare_egg": {
+   "recipes": 2,
+   "from": [
+    "picked up",
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rare_feather_raptor": {
+   "recipes": 4,
+   "from": [
+    "picked up",
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rare_fur": {
+   "recipes": 19,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rare_horn": {
+   "recipes": 22,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "rare_meat_filet_mignon": {
+   "recipes": 14,
+   "from": [],
+   "here": "no"
+  },
+  "rare_meat_pork_belly": {
+   "recipes": 14,
+   "from": [],
+   "here": "no"
+  },
+  "rare_meat_tenderloin": {
+   "recipes": 14,
+   "from": [
+    "animal"
+   ],
+   "here": "no"
+  },
+  "salt": {
+   "recipes": 4,
+   "from": [
+    "digging",
+    "shop"
+   ],
+   "here": "no"
+  },
+  "sap": {
+   "recipes": 6,
+   "from": [
+    "tree"
+   ],
+   "here": "no"
+  },
+  "seaweed": {
+   "recipes": 7,
+   "from": [
+    "loot"
+   ],
+   "here": "no"
+  },
+  "shark_oil": {
+   "recipes": 13,
+   "from": [
+    "fishing"
+   ],
+   "here": "no"
+  },
+  "sheep_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "sheep_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "silver_ore": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "sinew": {
+   "recipes": 11,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "by skinning"
+  },
+  "stone": {
+   "recipes": 15,
+   "from": [
+    "rock (pickaxe tier 1)",
+    "digging",
+    "picked up"
+   ],
+   "here": "yes"
+  },
+  "stone_t2": {
+   "recipes": 1,
+   "from": [
+    "digging"
+   ],
+   "here": "no"
+  },
+  "stone_t3": {
+   "recipes": 1,
+   "from": [
+    "digging"
+   ],
+   "here": "no"
+  },
+  "stone_t4": {
+   "recipes": 1,
+   "from": [
+    "digging"
+   ],
+   "here": "no"
+  },
+  "strawberry": {
+   "recipes": 4,
+   "from": [
+    "plant",
+    "shop",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "sugar": {
+   "recipes": 3,
+   "from": [
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "sulfur_ore": {
+   "recipes": 1,
+   "from": [
+    "rock (pickaxe tier 2)",
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_base": {
+   "recipes": 30,
+   "from": [
+    "tree",
+    "picked up",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "timber_rare": {
+   "recipes": 62,
+   "from": [
+    "tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_special_cypress": {
+   "recipes": 32,
+   "from": [
+    "special tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_special_eucalyptus": {
+   "recipes": 13,
+   "from": [
+    "special tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_special_finewood": {
+   "recipes": 2,
+   "from": [
+    "special tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_special_hemlock": {
+   "recipes": 12,
+   "from": [
+    "special tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "timber_special_juniper": {
+   "recipes": 24,
+   "from": [
+    "special tree"
+   ],
+   "here": "no"
+  },
+  "timber_special_redwood": {
+   "recipes": 32,
+   "from": [
+    "special tree",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "tin_ore": {
+   "recipes": 1,
+   "from": [
+    "digging",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "tough_meat": {
+   "recipes": 6,
+   "from": [
+    "animal",
+    "shop"
+   ],
+   "here": "by skinning"
+  },
+  "trophy_head_brown_bear": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "no"
+  },
+  "wheat": {
+   "recipes": 1,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "white_stag_hide": {
+   "recipes": 1,
+   "from": [
+    "animal"
+   ],
+   "here": "by skinning"
+  },
+  "wolf_pelt": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "wolf_pelt_hq": {
+   "recipes": 1,
+   "from": [
+    "animal",
+    "shop",
+    "loot"
+   ],
+   "here": "no"
+  },
+  "yarrow": {
+   "recipes": 3,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  },
+  "yucca": {
+   "recipes": 3,
+   "from": [
+    "plant",
+    "loot"
+   ],
+   "here": "yes"
+  }
+ }
+}

@@ -1,0 +1,5 @@
+* text=auto
+# Windows reads start files wrongly without their own line ends, also from a downloaded zip
+*.bat -text
+*.bin binary
+*.adic binary

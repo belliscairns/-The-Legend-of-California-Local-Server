@@ -1,0 +1,117 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217171840 (0xcf1c780), serialized length 7827 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+import "account_stats.proto";
+import "admin.proto";
+import "auth.proto";
+import "cloud_save.proto";
+import "common.proto";
+import "discord_lobby.proto";
+import "entitlement.proto";
+import "feedback.proto";
+import "fleet_config.proto";
+import "identity_link.proto";
+import "policy.proto";
+import "pubsub.proto";
+import "report.proto";
+import "server_browser.proto";
+import "social.proto";
+import "text_filter.proto";
+import "voice.proto";
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message ClientEnvelope {
+  uint32 protocol_version = 1;
+  optional uint64 request_id = 2;
+  oneof payload {
+    AuthRequest auth = 10;
+    TokenRefreshRequest token_refresh = 11;
+    ServerRegisterRequest server_register = 20;
+    ServerHeartbeatRequest server_heartbeat = 21;
+    ServerDeregisterRequest server_deregister = 22;
+    ServerQueryRequest server_query = 23;
+    PubSubSubscribeRequest pubsub_subscribe = 30;
+    PubSubUnsubscribeRequest pubsub_unsubscribe = 31;
+    PubSubPublishRequest pubsub_publish = 32;
+    CloudSaveSaveRequest cloudsave_save = 40;
+    CloudSaveLoadRequest cloudsave_load = 41;
+    CloudSaveDeleteRequest cloudsave_delete = 42;
+    VoiceJoinRequest voice_join = 50;
+    PolicyLookupRequest policy_lookup = 64;
+    EntitlementGrantRequest entitlement_grant = 82;
+    EntitlementQueryRequest entitlement_query = 84;
+    ReportSubmitRequest report_submit = 92;
+    SocialOptOutSetRequest social_optout_set = 102;
+    SocialOptOutGetRequest social_optout_get = 103;
+    SocialFriendsSetRequest social_friends_set = 105;
+    ServerMembershipReportRequest server_membership_report = 107;
+    AccountStatsAcquireRequest accountstats_acquire = 115;
+    AccountStatsWriteRequest accountstats_write = 116;
+    AccountStatsReleaseRequest accountstats_release = 117;
+    AccountStatsReadRequest accountstats_read = 122;
+    IdentityLinkDiscordAuthenticateRequest identity_link_discord_authenticate = 124;
+    IdentityLinkDiscordQueryRequest identity_link_discord_query = 125;
+    IdentityLinkDiscordUnlinkRequest identity_link_discord_unlink = 126;
+    SocialFriendDiscoveryGetRequest social_friend_discovery_get = 127;
+    NameChangeReportRequest name_change_report = 133;
+    DiscordLobbyEnsureRequest discord_lobby_ensure = 137;
+    FleetConfigAppliedRequest fleet_config_applied = 149;
+    ConnectionHeartbeatRequest connection_heartbeat = 150;
+    ReauthRequest reauth = 151;
+    TextFilterAppliedRequest text_filter_applied = 152;
+    FeedbackSubmitRequest feedback_submit = 153;
+  }
+}
+
+message ServerEnvelope {
+  uint32 protocol_version = 1;
+  optional uint64 request_id = 2;
+  oneof payload {
+    AuthAck auth_ack = 10;
+    AuthReject auth_reject = 11;
+    TokenRefreshResponse token_refresh = 12;
+    ServerRegisterResponse server_register = 20;
+    ServerHeartbeatResponse server_heartbeat = 21;
+    ServerQueryResponse server_query = 22;
+    CloudSaveLoadResponse cloudsave_load = 30;
+    VoiceJoinResponse voice_join = 40;
+    SuccessResponse success = 90;
+    ErrorResponse error = 91;
+    PubSubEvent pubsub_event = 100;
+    ServerCapabilitiesUpdatedEvent server_capabilities_updated = 101;
+    PolicyLookupResponse policy_lookup = 114;
+    PolicyUpdateEvent policy_update = 115;
+    EntitlementGrantResponse entitlement_grant = 132;
+    EntitlementQueryResponse entitlement_query = 134;
+    EntitlementUpdateEvent entitlement_update = 136;
+    ReportSubmitResponse report_submit = 141;
+    SocialOptOutResponse social_optout = 150;
+    SocialFriendsSetResponse social_friends_set = 152;
+    ServerMembershipReportResponse server_membership_report = 154;
+    AccountStatsAcquireResponse accountstats_acquire = 162;
+    AccountStatsWriteResponse accountstats_write = 163;
+    AccountStatsReleaseResponse accountstats_release = 164;
+    AccountStatsReadResponse accountstats_read = 169;
+    IdentityLinkDiscordAuthenticateResponse identity_link_discord_authenticate = 171;
+    IdentityLinkDiscordQueryResponse identity_link_discord_query = 172;
+    IdentityLinkDiscordUnlinkResponse identity_link_discord_unlink = 173;
+    IdentityLinkDiscordChangedEvent identity_link_discord_changed = 174;
+    SocialFriendDiscoveryGetResponse social_friend_discovery_get = 175;
+    SocialFriendDiscoveryChangedEvent social_friend_discovery_changed = 176;
+    NameChangeReportResponse name_change_report = 180;
+    DiscordLobbyEnsureResponse discord_lobby_ensure = 184;
+    FleetConfigUpdatedEvent fleet_config_updated = 194;
+    FleetConfigAppliedResponse fleet_config_applied = 196;
+    ConnectionHeartbeatResponse connection_heartbeat = 197;
+    ReauthResponse reauth = 198;
+    TextFilterUpdatedEvent text_filter_updated = 199;
+    TextFilterAppliedResponse text_filter_applied = 200;
+    FeedbackSubmitResponse feedback_submit = 201;
+  }
+}

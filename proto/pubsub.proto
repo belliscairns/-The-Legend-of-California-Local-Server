@@ -1,0 +1,88 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217148336 (0xcf16bb0), serialized length 2476 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+import "common.proto";
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message PubSubSubscribeRequest {
+  string channel = 1;
+}
+
+message PubSubUnsubscribeRequest {
+  string channel = 1;
+}
+
+message ReserveNameRequest {
+  string desired_name = 1;
+  uint64 request_serial = 2;
+  string user_id = 3;
+  string response_channel = 4;
+}
+
+message ReserveNameResponse {
+  ReserveNameResult result = 1;
+  uint64 request_serial = 2;
+  string existing_name = 3;
+}
+
+message LoginRequestMessage {
+  string user_id = 1;
+  uint64 request_serial = 2;
+  string response_channel = 3;
+}
+
+message LoginCancelMessage {
+  string user_id = 1;
+  uint64 request_serial = 2;
+}
+
+message LoginQueueStatus {
+  uint64 request_serial = 1;
+  int32 player_position = 2;
+  int32 queue_position = 3;
+}
+
+message LoginReady {
+  uint64 request_serial = 1;
+  bytes encryption_token = 2;
+  string server_id = 3;
+}
+
+message LoginError {
+  uint64 request_serial = 1;
+  LoginRequestResult result = 2;
+}
+
+message PubSubPublishRequest {
+  string channel = 1;
+  oneof payload {
+    ReserveNameRequest reserve_name_request = 2;
+    LoginRequestMessage login_request = 3;
+    LoginCancelMessage login_cancel = 4;
+    ReserveNameResponse reserve_name_response = 5;
+    LoginQueueStatus login_queue_status = 6;
+    LoginReady login_ready = 7;
+    LoginError login_error = 8;
+    string legacy_message = 9;
+  }
+}
+
+message PubSubEvent {
+  string channel = 1;
+  oneof payload {
+    ReserveNameRequest reserve_name_request = 2;
+    LoginRequestMessage login_request = 3;
+    LoginCancelMessage login_cancel = 4;
+    ReserveNameResponse reserve_name_response = 5;
+    LoginQueueStatus login_queue_status = 6;
+    LoginReady login_ready = 7;
+    LoginError login_error = 8;
+    string legacy_message = 9;
+  }
+}

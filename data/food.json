@@ -1,0 +1,1362 @@
+{
+ "about": "Food of the game (build 0.1.25612) for ds/world/survival.py. Made by emulator_out/swarm4/gameplay-c/8/make_food.py from data/item_catalog.json, data/trade.json and reader/out/all_DCR.txt. Game data: never into Git. Every number here is READ from those files.",
+ "sources": {
+  "hunger": "ITF_IFood_New.HungerRestored / ITF_IFood.HungerRestored (item_catalog 'hunger')",
+  "heals": "HealAmount (item_catalog 'heals')",
+  "meal": "DCR_Item_Cooked_Meal_Base: IsMeal true, HungerRestored 0, BuffOnConsumption DR_MealBuff, Comfort 10; old DR_Food items: MealFullDuration > 0",
+  "buff_stats": "ITF_IFood_New.StatsIn_ModifiableByIntensity of the item's own DCR",
+  "raw": "meat and fish are DR_Item: no ITF_IConsumable, no Eat verb, cannot be eaten"
+ },
+ "foods": {
+  "beans": {
+   "name": "Beans",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     6.0
+    ],
+    [
+     "Meal_Intensity",
+     1.0
+    ]
+   ]
+  },
+  "cactus_pad": {
+   "name": "Nopal",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     3.0
+    ],
+    [
+     "Meal_Intensity",
+     2.0
+    ]
+   ]
+  },
+  "cooked_food_base": {
+   "name": null,
+   "hunger": 1,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": true
+  },
+  "cooked_food_basic_meat_plus_plus": {
+   "name": "Meat and Mushroom Mash",
+   "hunger": 30,
+   "heals": 5,
+   "script": "DR_Food",
+   "meal": false,
+   "cooked": true,
+   "abstract": false
+  },
+  "cooked_food_bone_broth": {
+   "name": "Bone Broth",
+   "hunger": 30,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "made_by": [
+    "food_bone_broth"
+   ]
+  },
+  "cooked_food_charred_meat": {
+   "name": "Charred Meat",
+   "hunger": 20,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "made_by": [
+    "food_charred_meat"
+   ]
+  },
+  "cooked_food_cooked_fish": {
+   "name": "Fish on a Stick",
+   "hunger": 30,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "made_by": [
+    "food_cooked_fish"
+   ]
+  },
+  "cooked_food_cooked_vegetable": {
+   "name": "Seared Vegetable Mash",
+   "hunger": 30,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "made_by": [
+    "food_cooked_vegetable"
+   ]
+  },
+  "cooked_food_hearty_broth": {
+   "name": "Hearty Stock",
+   "hunger": 45,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     3.0
+    ],
+    [
+     "Meal_Duration",
+     4.0
+    ]
+   ],
+   "made_by": [
+    "food_hearty_broth"
+   ]
+  },
+  "cooked_food_jerky": {
+   "name": "Jerky",
+   "hunger": 45,
+   "heals": 30,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": true,
+   "abstract": false,
+   "made_by": [
+    "food_jerky"
+   ]
+  },
+  "cooked_meal_base": {
+   "name": null,
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": true
+  },
+  "cooked_meal_biscuits": {
+   "name": "Biscuits",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "ChanceToNotLoseDurability",
+     0.12
+    ]
+   ],
+   "made_by": [
+    "food_biscuits"
+   ]
+  },
+  "cooked_meal_biscuits_for_looting": {
+   "name": "Biscuits",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_biscuits"
+  },
+  "cooked_meal_chili": {
+   "name": "Chili",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Weapon_ReloadSpeedMulti",
+     0.1
+    ]
+   ],
+   "made_by": [
+    "food_chili"
+   ]
+  },
+  "cooked_meal_chili_for_looting": {
+   "name": "Chili",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_chili"
+  },
+  "cooked_meal_empanadas": {
+   "name": "Empanadas",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "WoundedThresholdMulti",
+     -0.3
+    ]
+   ],
+   "made_by": [
+    "food_empanadas"
+   ]
+  },
+  "cooked_meal_empanadas_for_looting": {
+   "name": "Empanadas",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_empanadas"
+  },
+  "cooked_meal_enchiladas": {
+   "name": "Enchiladas",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "FootstepVolumeMulti",
+     -0.12
+    ],
+    [
+     "DamageIncrease_UnawareTarget",
+     0.4
+    ]
+   ],
+   "made_by": [
+    "food_enchiladas"
+   ]
+  },
+  "cooked_meal_enchiladas_for_looting": {
+   "name": "Enchiladas",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_enchiladas"
+  },
+  "cooked_meal_fish_fry": {
+   "name": "Fish Fry",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Fishing_ReelInSpeedMulti",
+     0.07
+    ],
+    [
+     "Fishing_TensionGainMulti",
+     -0.05
+    ]
+   ],
+   "made_by": [
+    "food_fish_fry"
+   ]
+  },
+  "cooked_meal_fish_fry_for_looting": {
+   "name": "Fish Fry",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_fish_fry"
+  },
+  "cooked_meal_flapjacks": {
+   "name": "Flapjacks",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Weapon_MeleeSwingSpeedMulti",
+     0.15
+    ]
+   ],
+   "made_by": [
+    "food_flapjacks"
+   ]
+  },
+  "cooked_meal_flapjacks_for_looting": {
+   "name": "Flapjacks",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_flapjacks"
+  },
+  "cooked_meal_pemmican": {
+   "name": "Pemmican",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "LuckyGathering_Skinning",
+     0.08
+    ],
+    [
+     "DamageIncrease_Animals",
+     0.15
+    ]
+   ],
+   "made_by": [
+    "food_pemmican"
+   ]
+  },
+  "cooked_meal_pemmican_for_looting": {
+   "name": "Pemmican",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_pemmican"
+  },
+  "cooked_meal_pie": {
+   "name": "Pie",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "MeleeDamageMulti",
+     0.24
+    ],
+    [
+     "DamageIncrease_Throwing",
+     0.18
+    ],
+    [
+     "ProjectileSpeed_Throwing",
+     0.18
+    ]
+   ],
+   "made_by": [
+    "food_pie"
+   ]
+  },
+  "cooked_meal_pie_for_looting": {
+   "name": "Pie",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_pie"
+  },
+  "cooked_meal_pozole": {
+   "name": "Pozole",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Weapon_ADSZoomMulti",
+     0.1
+    ],
+    [
+     "Weapon_HeadshotMulti",
+     0.15
+    ]
+   ],
+   "made_by": [
+    "food_pozole"
+   ]
+  },
+  "cooked_meal_pozole_for_looting": {
+   "name": "Pozole",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_pozole"
+  },
+  "cooked_meal_regen_when_low_health": {
+   "name": "Harvest Stew",
+   "hunger": 30,
+   "heals": 20,
+   "script": "DR_Food",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "meal_full_duration": 60.0,
+   "bonus": "regen_at_low_health"
+  },
+  "cooked_meal_roast": {
+   "name": "Roast",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "SprintSpeed",
+     0.2
+    ],
+    [
+     "ClimbingSpeed",
+     0.2
+    ]
+   ],
+   "made_by": [
+    "food_roast"
+   ]
+  },
+  "cooked_meal_roast_for_looting": {
+   "name": "Roast",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_roast"
+  },
+  "cooked_meal_scramble": {
+   "name": "Omelette",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "DamageIncrease_FireFromHip",
+     0.25
+    ]
+   ],
+   "made_by": [
+    "food_scramble"
+   ]
+  },
+  "cooked_meal_scramble_for_looting": {
+   "name": "Omelette",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_scramble"
+  },
+  "cooked_meal_stew": {
+   "name": "Stew",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "HealthRegenRateMulti",
+     0.333333
+    ],
+    [
+     "HealthRegenDelayAfterHurtMulti",
+     -0.12
+    ]
+   ],
+   "made_by": [
+    "food_stew"
+   ]
+  },
+  "cooked_meal_stew_for_looting": {
+   "name": "Stew",
+   "hunger": null,
+   "heals": 50,
+   "script": "DR_Food_New",
+   "meal": true,
+   "cooked": true,
+   "abstract": false,
+   "buff_like": "cooked_meal_stew"
+  },
+  "corn": {
+   "name": "Corn",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     3.0
+    ],
+    [
+     "Meal_Intensity",
+     4.0
+    ]
+   ]
+  },
+  "currants": {
+   "name": "Currants",
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     1.0
+    ],
+    [
+     "Meal_Intensity",
+     6.0
+    ]
+   ]
+  },
+  "edible_base": {
+   "name": null,
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": true
+  },
+  "fruit_base": {
+   "name": null,
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": true
+  },
+  "grapes": {
+   "name": "Grapes",
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     5.0
+    ],
+    [
+     "Meal_Intensity",
+     2.0
+    ]
+   ]
+  },
+  "mushroom": {
+   "name": "Mushroom",
+   "hunger": 3,
+   "heals": 1,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     3.0
+    ],
+    [
+     "Meal_Intensity",
+     3.0
+    ]
+   ]
+  },
+  "onion": {
+   "name": "Onion",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     2.0
+    ],
+    [
+     "Meal_Intensity",
+     5.0
+    ]
+   ]
+  },
+  "orange": {
+   "name": "Orange",
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     1.0
+    ],
+    [
+     "Meal_Intensity",
+     6.0
+    ]
+   ]
+  },
+  "pepper": {
+   "name": "Cliff Pepper",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Intensity",
+     8.0
+    ]
+   ]
+  },
+  "potato": {
+   "name": "Potato",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     5.0
+    ],
+    [
+     "Meal_Intensity",
+     2.0
+    ]
+   ]
+  },
+  "prickly_pear": {
+   "name": "Prickly Pear Tuna",
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     5.0
+    ],
+    [
+     "Meal_Intensity",
+     5.0
+    ]
+   ]
+  },
+  "seaweed": {
+   "name": "Seaweed",
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     4.0
+    ],
+    [
+     "Meal_Intensity",
+     4.0
+    ],
+    [
+     "Fishing_CatchTimeMulti",
+     -0.5
+    ]
+   ]
+  },
+  "strawberry": {
+   "name": "Strawberry",
+   "hunger": 4,
+   "heals": 3,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     3.0
+    ],
+    [
+     "Meal_Intensity",
+     4.0
+    ]
+   ]
+  },
+  "test_fancy_feast": {
+   "name": "Fancy Feast",
+   "hunger": 20,
+   "heals": 5,
+   "script": "DR_Food",
+   "meal": false,
+   "cooked": false,
+   "abstract": false
+  },
+  "vegetable_base": {
+   "name": null,
+   "hunger": 3,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": true
+  },
+  "yucca": {
+   "name": "Yucca",
+   "hunger": 10,
+   "heals": 5,
+   "script": "DR_Food_New",
+   "meal": false,
+   "cooked": false,
+   "abstract": false,
+   "buff_stats": [
+    [
+     "Meal_Comfort",
+     6.0
+    ],
+    [
+     "Meal_Intensity",
+     1.0
+    ]
+   ]
+  }
+ },
+ "raw": {
+  "fish_albacore_tuna": {
+   "name": "Albacore",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_black_bull_head": {
+   "name": "Black Bullhead",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_black_crappie_sunfish": {
+   "name": "Black Crappie",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_black_rockfish": {
+   "name": "Black Rockfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_bluefin_tuna": {
+   "name": "Bluefin Tuna",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_bluegill_sunfish": {
+   "name": "Bluegill",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_bocaccio": {
+   "name": "Bocaccio",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_brook_trout": {
+   "name": "Brook Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_brown_bullhead": {
+   "name": "Brown Bullhead",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_brown_smoothhound": {
+   "name": "Brown Smoothhound",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_bull_trout": {
+   "name": "Bull Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_california_golden_trout": {
+   "name": "California Golden Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_california_halibut_flatfish": {
+   "name": "California Halibut",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_caviar": {
+   "name": "Caviar",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_channel_catfish": {
+   "name": "Channel Catfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_chilipepper": {
+   "name": "Chilipepper",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_chinook_salmon": {
+   "name": "Chinook Salmon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_coastal_cutthroat_trout": {
+   "name": "Coastal Cutthroat Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_coho_salmon": {
+   "name": "Coho Salmon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_copper_rockfish": {
+   "name": "Copper Rockfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_desert_pupfish": {
+   "name": "Desert Pupfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_diamond_turbot_flatfish": {
+   "name": "Diamond Turbot",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_giant_sea_bass": {
+   "name": "Giant Sea Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_gray_smoothhound": {
+   "name": "Gray Smoothhound",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_green_sturgeon": {
+   "name": "Green Sturgeon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_green_sunfish": {
+   "name": "Green Sunfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_guts": {
+   "name": "Fish Guts",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_hardhead": {
+   "name": "Hardhead",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_head": {
+   "name": "Fish Head",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_kern_brook_lamprey": {
+   "name": "Kern Brook Lamprey",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_klamath_river_lamprey": {
+   "name": "Klamath River Lamprey",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_kokanee_salmon": {
+   "name": "Kokanee Salmon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_lake_trout": {
+   "name": "Lake Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_largemouth_bass": {
+   "name": "Largemouth Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_leopard_shark": {
+   "name": "Leopard Shark",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_lingcod": {
+   "name": "Lingcod",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_mojave_tui_chub": {
+   "name": "Mojave Tui Chub",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_mountain_whitefish": {
+   "name": "Mountain Whitefish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_oil": {
+   "name": "Fish Oil",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_pacific_halibut_flatfish": {
+   "name": "Pacific Halibut",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_pauite_cutthroat_trout": {
+   "name": "Pauite Cutthroat Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_pit_klamath_brook_lamprey": {
+   "name": "Pit Klamath Lamprey",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_pumpkinseed_sunfish": {
+   "name": "Pumpkinseed",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_rainbow_trout": {
+   "name": "Rainbow Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_red_herring": {
+   "name": "Red Herring",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_redear_sunfish": {
+   "name": "Redear Sunfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_roe": {
+   "name": "Fish Roe",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_sacramento_perch": {
+   "name": "Sacramento Perch",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_santa_ana_sucker": {
+   "name": "Santa Ana Sucker",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_scales": {
+   "name": "Shiny Scales",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_silver_bass": {
+   "name": "Silver Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_skipjack": {
+   "name": "Skipjack",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_slime": {
+   "name": "Lamprey Slime",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_smallmouth_bass": {
+   "name": "Smallmouth Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_sockeye_salmon": {
+   "name": "Sockeye Salmon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_speckled_sanddab_flatfish": {
+   "name": "Speckled Sanddab",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_starry_flounder_flatfish": {
+   "name": "Starry Flounder",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_steelhead_trout": {
+   "name": "Steelhead Trout",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_striped_bass": {
+   "name": "Striped Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_warmouth_sunfish": {
+   "name": "Warmouth",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_western_brook_lamprey": {
+   "name": "Western Brook Lamprey",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_white_sea_bass": {
+   "name": "White Sea Bass",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_white_sturgeon": {
+   "name": "White Sturgeon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_widow_rockfish": {
+   "name": "Widow Rockfish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_yellow_bullhead": {
+   "name": "Yellow Bullhead",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_yellow_perch": {
+   "name": "Yellow Perch",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "fish_yellowfin_tuna": {
+   "name": "Yellowfin Tuna",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_bear": {
+   "name": "Bear Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_bird": {
+   "name": "Bird Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_bison": {
+   "name": "Bison Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_canid": {
+   "name": "Canid Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_felid": {
+   "name": "Felid Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_fish_excellent": {
+   "name": "Premium Fish Filet",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_fish_good": {
+   "name": "Fish Filet",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_fish_poor": {
+   "name": "Stringy Fish",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_good": {
+   "name": "Wild Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_pork": {
+   "name": "Pork",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_prime": {
+   "name": "Prime Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_rabbit": {
+   "name": "Rabbit Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_sheep": {
+   "name": "Mutton",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_unusual": {
+   "name": "Unusual Meat",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "meat_venison": {
+   "name": "Venison",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "rare_meat_filet_mignon": {
+   "name": "Filet Mignon",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "rare_meat_pork_belly": {
+   "name": "Pork Belly",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "rare_meat_tenderloin": {
+   "name": "Tenderloin",
+   "script": "DR_Item",
+   "edible": false
+  },
+  "tough_meat": {
+   "name": "Tough Meat",
+   "script": "DR_Item",
+   "edible": false
+  }
+ },
+ "campfire": {
+  "food_charred_meat": {
+   "item": "cooked_food_charred_meat",
+   "seconds": 10.0,
+   "costs": [
+    [
+     "tough_meat",
+     1.0
+    ]
+   ],
+   "starter": true
+  },
+  "food_cooked_fish": {
+   "item": "cooked_food_cooked_fish",
+   "seconds": 15.0,
+   "costs": [
+    [
+     [
+      "fish_albacore_tuna",
+      "fish_black_bull_head",
+      "fish_black_crappie_sunfish",
+      "fish_black_rockfish",
+      "fish_bluefin_tuna",
+      "fish_bluegill_sunfish",
+      "fish_bocaccio",
+      "fish_brook_trout",
+      "fish_brown_bullhead",
+      "fish_brown_smoothhound",
+      "fish_bull_trout",
+      "fish_california_golden_trout",
+      "fish_california_halibut_flatfish",
+      "fish_channel_catfish",
+      "fish_chilipepper",
+      "fish_chinook_salmon",
+      "fish_coastal_cutthroat_trout",
+      "fish_coho_salmon",
+      "fish_copper_rockfish",
+      "fish_desert_pupfish",
+      "fish_diamond_turbot_flatfish",
+      "fish_giant_sea_bass",
+      "fish_gray_smoothhound",
+      "fish_green_sturgeon",
+      "fish_green_sunfish",
+      "fish_hardhead",
+      "fish_kern_brook_lamprey",
+      "fish_klamath_river_lamprey",
+      "fish_kokanee_salmon",
+      "fish_lake_trout",
+      "fish_largemouth_bass",
+      "fish_leopard_shark",
+      "fish_lingcod",
+      "fish_mojave_tui_chub",
+      "fish_mountain_whitefish",
+      "fish_pacific_halibut_flatfish",
+      "fish_pauite_cutthroat_trout",
+      "fish_pit_klamath_brook_lamprey",
+      "fish_pumpkinseed_sunfish",
+      "fish_rainbow_trout",
+      "fish_red_herring",
+      "fish_redear_sunfish",
+      "fish_sacramento_perch",
+      "fish_santa_ana_sucker",
+      "fish_silver_bass",
+      "fish_skipjack",
+      "fish_smallmouth_bass",
+      "fish_sockeye_salmon",
+      "fish_speckled_sanddab_flatfish",
+      "fish_starry_flounder_flatfish",
+      "fish_steelhead_trout",
+      "fish_striped_bass",
+      "fish_warmouth_sunfish",
+      "fish_western_brook_lamprey",
+      "fish_white_sea_bass",
+      "fish_white_sturgeon",
+      "fish_widow_rockfish",
+      "fish_yellow_bullhead",
+      "fish_yellow_perch",
+      "fish_yellowfin_tuna",
+      "meat_bear",
+      "meat_bird",
+      "meat_bison",
+      "meat_canid",
+      "meat_felid",
+      "meat_fish_excellent",
+      "meat_fish_good",
+      "meat_fish_poor",
+      "meat_good",
+      "meat_pork",
+      "meat_prime",
+      "meat_rabbit",
+      "meat_sheep",
+      "meat_unusual",
+      "meat_venison",
+      "rare_meat_filet_mignon",
+      "rare_meat_pork_belly",
+      "rare_meat_tenderloin",
+      "tough_meat"
+     ],
+     1.0
+    ],
+    [
+     "timber_base",
+     1.0
+    ]
+   ],
+   "starter": true
+  },
+  "food_cooked_vegetable": {
+   "item": "cooked_food_cooked_vegetable",
+   "seconds": 15.0,
+   "costs": [
+    [
+     [
+      "beans",
+      "cactus_pad",
+      "corn",
+      "mushroom",
+      "onion",
+      "pepper",
+      "potato",
+      "seaweed"
+     ],
+     1.0
+    ]
+   ],
+   "starter": true
+  }
+ }
+}

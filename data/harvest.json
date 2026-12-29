@@ -1,0 +1,1841 @@
+{
+ "about": "which skinning table each creature recipe names; made by emulator_out/swarm4/gameplay-c/9/make_harvest.py",
+ "creatures": {
+  "antelope_base": {
+   "dcr": "DCR_AIAgent_Antelope_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "antelope_tier1": {
+   "dcr": "DCR_AIAgent_Antelope_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "antelope_tier2": {
+   "dcr": "DCR_AIAgent_Antelope_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "antelope_tier3": {
+   "dcr": "DCR_AIAgent_Antelope_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "antelope_tier4": {
+   "dcr": "DCR_AIAgent_Antelope_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "antelope_tier5": {
+   "dcr": "DCR_AIAgent_Antelope_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Antelope",
+   "table_from": "DCR_AIAgent_Antelope_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Antelope"
+   ]
+  },
+  "bat": {
+   "dcr": "DCR_AIAgent_Bat",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bat",
+   "table_from": "DCR_AIAgent_Bat",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bat",
+    "Prey"
+   ]
+  },
+  "bat_poiperch": {
+   "dcr": "DCR_AIAgent_Bat_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bat",
+   "table_from": "DCR_AIAgent_Bat",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bat",
+    "Prey"
+   ]
+  },
+  "bear_albino_rare_spawn": {
+   "dcr": "DCR_AIAgent_Bear_Albino_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear_Albino",
+   "table_from": "DCR_AIAgent_Bear_Albino_RareSpawn",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "bear_base": {
+   "dcr": "DCR_AIAgent_Bear_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear",
+   "table_from": "DCR_AIAgent_Bear_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "bear_for_matt": {
+   "dcr": "DCR_AIAgent_Bear_ForMatt",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Bear_ForMatt",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter"
+   ]
+  },
+  "bear_tier2": {
+   "dcr": "DCR_AIAgent_Bear_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear",
+   "table_from": "DCR_AIAgent_Bear_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "bear_tier3": {
+   "dcr": "DCR_AIAgent_Bear_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear",
+   "table_from": "DCR_AIAgent_Bear_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "bear_tier4": {
+   "dcr": "DCR_AIAgent_Bear_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear",
+   "table_from": "DCR_AIAgent_Bear_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "bear_tier5": {
+   "dcr": "DCR_AIAgent_Bear_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bear",
+   "table_from": "DCR_AIAgent_Bear_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bear",
+    "Predator",
+    "ApexPredator"
+   ]
+  },
+  "big_horn_base": {
+   "dcr": "DCR_AIAgent_BigHorn_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "big_horn_tier1": {
+   "dcr": "DCR_AIAgent_BigHorn_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "big_horn_tier2": {
+   "dcr": "DCR_AIAgent_BigHorn_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "big_horn_tier3": {
+   "dcr": "DCR_AIAgent_BigHorn_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "big_horn_tier4": {
+   "dcr": "DCR_AIAgent_BigHorn_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "big_horn_tier5": {
+   "dcr": "DCR_AIAgent_BigHorn_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Sheep",
+   "table_from": "DCR_AIAgent_BigHorn_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Sheep"
+   ]
+  },
+  "bison_base": {
+   "dcr": "DCR_AIAgent_Bison_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "bison_temp_prey_only": {
+   "dcr": "DCR_AIAgent_Bison_Temp_PreyOnly",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "bison_tier2": {
+   "dcr": "DCR_AIAgent_Bison_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "bison_tier3": {
+   "dcr": "DCR_AIAgent_Bison_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "bison_tier4": {
+   "dcr": "DCR_AIAgent_Bison_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "bison_tier5": {
+   "dcr": "DCR_AIAgent_Bison_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bison",
+   "table_from": "DCR_AIAgent_Bison_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "black_panther_rare_spawn": {
+   "dcr": "DCR_AIAgent_BlackPanther_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_BlackPanther",
+   "table_from": "DCR_AIAgent_BlackPanther_RareSpawn",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Jaguar",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "boar_base": {
+   "dcr": "DCR_AIAgent_Boar_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_giant_boar_rare_spawn": {
+   "dcr": "DCR_AIAgent_Boar_GiantBoar_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar_GiantBoar",
+   "table_from": "DCR_AIAgent_Boar_GiantBoar_RareSpawn",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_poses": {
+   "dcr": "DCR_Boar_Poses",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_Boar_Poses",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter"
+   ]
+  },
+  "boar_tier1": {
+   "dcr": "DCR_AIAgent_Boar_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_tier2": {
+   "dcr": "DCR_AIAgent_Boar_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_tier3": {
+   "dcr": "DCR_AIAgent_Boar_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_tier4": {
+   "dcr": "DCR_AIAgent_Boar_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "boar_tier5": {
+   "dcr": "DCR_AIAgent_Boar_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Boar",
+   "table_from": "DCR_AIAgent_Boar_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Boar",
+    "Prey"
+   ]
+  },
+  "bobcat_base": {
+   "dcr": "DCR_AIAgent_Bobcat_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "bobcat_tier1": {
+   "dcr": "DCR_AIAgent_Bobcat_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "bobcat_tier2": {
+   "dcr": "DCR_AIAgent_Bobcat_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "bobcat_tier3": {
+   "dcr": "DCR_AIAgent_Bobcat_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "bobcat_tier4": {
+   "dcr": "DCR_AIAgent_Bobcat_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "bobcat_tier5": {
+   "dcr": "DCR_AIAgent_Bobcat_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Bobcat",
+   "table_from": "DCR_AIAgent_Bobcat_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bobcat",
+    "Predator",
+    "BigCat"
+   ]
+  },
+  "condor": {
+   "dcr": "DCR_AIAgent_Condor",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bird_Condor",
+   "table_from": "DCR_AIAgent_Condor",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Condor"
+   ]
+  },
+  "condor_kettle": {
+   "dcr": "DCR_AIAgent_Condor_Kettle",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bird_Condor",
+   "table_from": "DCR_AIAgent_Condor",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Condor"
+   ]
+  },
+  "condor_poiperch": {
+   "dcr": "DCR_AIAgent_Condor_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bird_Condor",
+   "table_from": "DCR_AIAgent_Condor",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Condor"
+   ]
+  },
+  "condor_stationary": {
+   "dcr": "DCR_AIAgent_Condor_Stationary",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Bird_Condor",
+   "table_from": "DCR_AIAgent_Condor",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Condor"
+   ]
+  },
+  "cougar_base": {
+   "dcr": "DCR_AIAgent_Cougar_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Cougar",
+   "table_from": "DCR_AIAgent_Cougar_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "MountainLion",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "cougar_tier3": {
+   "dcr": "DCR_AIAgent_Cougar_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Cougar",
+   "table_from": "DCR_AIAgent_Cougar_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "MountainLion",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "cougar_tier4": {
+   "dcr": "DCR_AIAgent_Cougar_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Cougar",
+   "table_from": "DCR_AIAgent_Cougar_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "MountainLion",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "cougar_tier5": {
+   "dcr": "DCR_AIAgent_Cougar_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Cougar",
+   "table_from": "DCR_AIAgent_Cougar_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "MountainLion",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "coyote_base": {
+   "dcr": "DCR_AIAgent_Coyote_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_erin_high_hp": {
+   "dcr": "DCR_AIAgent_Coyote_Erin_HighHP",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_tier1": {
+   "dcr": "DCR_AIAgent_Coyote_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_tier2": {
+   "dcr": "DCR_AIAgent_Coyote_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_tier3": {
+   "dcr": "DCR_AIAgent_Coyote_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_tier4": {
+   "dcr": "DCR_AIAgent_Coyote_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "coyote_tier5": {
+   "dcr": "DCR_AIAgent_Coyote_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Coyote",
+   "table_from": "DCR_AIAgent_Coyote_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Coyote",
+    "Predator"
+   ]
+  },
+  "crow": {
+   "dcr": "DCR_AIAgent_Crow",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Crow",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Crow"
+   ]
+  },
+  "crow_flock_member": {
+   "dcr": "DCR_AIAgent_Crow_FlockMember",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Crow",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Crow"
+   ]
+  },
+  "crow_poiperch": {
+   "dcr": "DCR_AIAgent_Crow_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Crow",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Crow"
+   ]
+  },
+  "crow_stationary": {
+   "dcr": "DCR_AIAgent_Crow_Stationary",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Crow",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Crow"
+   ]
+  },
+  "crow_stationary_no_nest": {
+   "dcr": "DCR_AIAgent_Crow_Stationary_NoNest",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Crow",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Crow"
+   ]
+  },
+  "deer_base": {
+   "dcr": "DCR_AIAgent_Deer_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_base": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_tier1": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_tier2": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_tier3": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_tier4": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_doe_tier5": {
+   "dcr": "DCR_AIAgent_Deer_Doe_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Doe",
+   "table_from": "DCR_AIAgent_Deer_Doe_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_poses": {
+   "dcr": "DCR_Deer_Poses",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_Deer_Poses",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey"
+   ]
+  },
+  "deer_stag_tier1": {
+   "dcr": "DCR_AIAgent_Deer_Stag_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_stag_tier2": {
+   "dcr": "DCR_AIAgent_Deer_Stag_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_stag_tier3": {
+   "dcr": "DCR_AIAgent_Deer_Stag_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_stag_tier4": {
+   "dcr": "DCR_AIAgent_Deer_Stag_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_stag_tier5": {
+   "dcr": "DCR_AIAgent_Deer_Stag_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_Buck",
+   "table_from": "DCR_AIAgent_Deer_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "deer_white_stag_rare_spawn": {
+   "dcr": "DCR_AIAgent_Deer_WhiteStag_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_Deer_WhiteStag",
+   "table_from": "DCR_AIAgent_Deer_WhiteStag_RareSpawn",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Deer"
+   ]
+  },
+  "dire_wolf_feral_rare_spawn": {
+   "dcr": "DCR_AIAgent_DireWolf_Feral_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_DireWolf_FeralRare",
+   "table_from": "DCR_AIAgent_DireWolf_Feral_RareSpawn",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "DireWolf",
+    "ApexPredator"
+   ]
+  },
+  "dire_wolf_static_spawn": {
+   "dcr": "DCR_AIAgent_DireWolf_StaticSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf"
+   ]
+  },
+  "dire_wolf_tier3": {
+   "dcr": "DCR_AIAgent_DireWolf_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_DireWolf",
+   "table_from": "DCR_AIAgent_DireWolf_Tier3",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "DireWolf",
+    "ApexPredator"
+   ]
+  },
+  "dire_wolf_tier4": {
+   "dcr": "DCR_AIAgent_DireWolf_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_DireWolf",
+   "table_from": "DCR_AIAgent_DireWolf_Tier4",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "DireWolf",
+    "ApexPredator"
+   ]
+  },
+  "dire_wolf_tier5": {
+   "dcr": "DCR_AIAgent_DireWolf_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_DireWolf",
+   "table_from": "DCR_AIAgent_DireWolf_Tier5",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "DireWolf",
+    "ApexPredator"
+   ]
+  },
+  "eagle_kettle": {
+   "dcr": "DCR_AIAgent_Eagle_Kettle",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Eagle_New",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Eagle"
+   ]
+  },
+  "eagle_new": {
+   "dcr": "DCR_AIAgent_Eagle_New",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Eagle_New",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Eagle"
+   ]
+  },
+  "eagle_poiperch_new": {
+   "dcr": "DCR_AIAgent_Eagle_POIPerch_New",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Eagle_New",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Eagle"
+   ]
+  },
+  "eagle_stationary_new": {
+   "dcr": "DCR_AIAgent_Eagle_Stationary_New",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Eagle_New",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Eagle"
+   ]
+  },
+  "elk_bull_base": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_bull_tier1": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_bull_tier2": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_bull_tier3": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_bull_tier4": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_bull_tier5": {
+   "dcr": "DCR_AIAgent_Elk_Bull_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Bull",
+   "table_from": "DCR_AIAgent_Elk_Bull_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_base": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_tier1": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_tier2": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_tier3": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_tier4": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "elk_cow_tier5": {
+   "dcr": "DCR_AIAgent_Elk_Cow_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Elk_Cow",
+   "table_from": "DCR_AIAgent_Elk_Cow_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Elk"
+   ]
+  },
+  "fox_base": {
+   "dcr": "DCR_AIAgent_Fox_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Fox",
+   "table_from": "DCR_AIAgent_Fox_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Fox"
+   ]
+  },
+  "fox_grey_regional_color_variant": {
+   "dcr": "DCR_AIAgent_Fox_Grey_RegionalColorVariant",
+   "known_table": true,
+   "table": "LootTable_Skinning_Fox_Grey",
+   "table_from": "DCR_AIAgent_Fox_Grey_RegionalColorVariant",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Fox"
+   ]
+  },
+  "fox_kit_regional_color_variant": {
+   "dcr": "DCR_AIAgent_Fox_Kit_RegionalColorVariant",
+   "known_table": true,
+   "table": "LootTable_Skinning_Fox_Kit",
+   "table_from": "DCR_AIAgent_Fox_Kit_RegionalColorVariant",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Fox"
+   ]
+  },
+  "fox_red_regional_color_variant": {
+   "dcr": "DCR_AIAgent_Fox_Red_RegionalColorVariant",
+   "known_table": true,
+   "table": "LootTable_Skinning_Fox_Red",
+   "table_from": "DCR_AIAgent_Fox_Red_RegionalColorVariant",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Fox"
+   ]
+  },
+  "great_bison_rare_spawn": {
+   "dcr": "DCR_AIAgent_GreatBison_RareSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_GreatBison",
+   "table_from": "DCR_AIAgent_GreatBison_RareSpawn",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Bison"
+   ]
+  },
+  "gull": {
+   "dcr": "DCR_AIAgent_Gull",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Gull",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Seagull"
+   ]
+  },
+  "gull_flock_member": {
+   "dcr": "DCR_AIAgent_Gull_FlockMember",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Gull",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Seagull"
+   ]
+  },
+  "gull_kettle": {
+   "dcr": "DCR_AIAgent_Gull_Kettle",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Gull",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Seagull"
+   ]
+  },
+  "gull_poiperch": {
+   "dcr": "DCR_AIAgent_Gull_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Gull",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Seagull"
+   ]
+  },
+  "gull_stationary": {
+   "dcr": "DCR_AIAgent_Gull_Stationary",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird",
+   "table_from": "DCR_AIAgent_Gull",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Seagull"
+   ]
+  },
+  "hawk": {
+   "dcr": "DCR_AIAgent_Hawk",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Hawk",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Hawk"
+   ]
+  },
+  "hawk_kettle": {
+   "dcr": "DCR_AIAgent_Hawk_Kettle",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Hawk",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Hawk"
+   ]
+  },
+  "hawk_poiperch": {
+   "dcr": "DCR_AIAgent_Hawk_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Hawk",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Hawk"
+   ]
+  },
+  "hawk_stationary": {
+   "dcr": "DCR_AIAgent_Hawk_Stationary",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Hawk",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Hawk"
+   ]
+  },
+  "jaguar_base": {
+   "dcr": "DCR_AIAgent_Jaguar_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Jaguar",
+   "table_from": "DCR_AIAgent_Jaguar_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Jaguar",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "jaguar_tier3": {
+   "dcr": "DCR_AIAgent_Jaguar_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_Jaguar",
+   "table_from": "DCR_AIAgent_Jaguar_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Jaguar",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "jaguar_tier4": {
+   "dcr": "DCR_AIAgent_Jaguar_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_Jaguar",
+   "table_from": "DCR_AIAgent_Jaguar_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Jaguar",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "jaguar_tier5": {
+   "dcr": "DCR_AIAgent_Jaguar_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_Jaguar",
+   "table_from": "DCR_AIAgent_Jaguar_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Jaguar",
+    "Predator",
+    "BigCat",
+    "ApexPredator"
+   ]
+  },
+  "rabbit_base": {
+   "dcr": "DCR_AIAgent_Rabbit_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_Rabbit",
+   "table_from": "DCR_AIAgent_Rabbit_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Rabbit"
+   ]
+  },
+  "raccoon": {
+   "dcr": "DCR_AIAgent_Raccoon",
+   "known_table": true,
+   "table": "LootTable_Skinning_Raccoon",
+   "table_from": "DCR_AIAgent_Raccoon",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Raccoon"
+   ]
+  },
+  "snake": {
+   "dcr": "DCR_AIAgent_Snake",
+   "known_table": true,
+   "table": "LootTable_Skinning_Tortoise",
+   "table_from": "DCR_AIAgent_Snake",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Snake"
+   ]
+  },
+  "tortoise": {
+   "dcr": "DCR_AIAgent_Tortoise",
+   "known_table": true,
+   "table": "LootTable_Skinning_Tortoise",
+   "table_from": "DCR_AIAgent_Tortoise",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Prey",
+    "Tortoise"
+   ]
+  },
+  "vulture": {
+   "dcr": "DCR_AIAgent_Vulture",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Vulture",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Vulture"
+   ]
+  },
+  "vulture_kettle": {
+   "dcr": "DCR_AIAgent_Vulture_Kettle",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Vulture",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Vulture"
+   ]
+  },
+  "vulture_poiperch": {
+   "dcr": "DCR_AIAgent_Vulture_POIPerch",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Vulture",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Vulture"
+   ]
+  },
+  "vulture_stationary": {
+   "dcr": "DCR_AIAgent_Vulture_Stationary",
+   "delay": 1.0,
+   "known_table": true,
+   "table": "LootTable_Skinning_Generic_Bird_Raptor",
+   "table_from": "DCR_AIAgent_Vulture",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Bird",
+    "Prey",
+    "Raptor",
+    "Vulture"
+   ]
+  },
+  "wolf_base": {
+   "dcr": "DCR_AIAgent_Wolf_Base",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  },
+  "wolf_poses": {
+   "dcr": "DCR_Wolf_Poses",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": null,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "\"__DREFL-DEFAULT__\""
+   ]
+  },
+  "wolf_static_spawn": {
+   "dcr": "DCR_AIAgent_Wolf_StaticSpawn",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf"
+   ]
+  },
+  "wolf_tier1": {
+   "dcr": "DCR_AIAgent_Wolf_Tier1",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 1,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  },
+  "wolf_tier2": {
+   "dcr": "DCR_AIAgent_Wolf_Tier2",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 2,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  },
+  "wolf_tier3": {
+   "dcr": "DCR_AIAgent_Wolf_Tier3",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 3,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  },
+  "wolf_tier4": {
+   "dcr": "DCR_AIAgent_Wolf_Tier4",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 4,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  },
+  "wolf_tier5": {
+   "dcr": "DCR_AIAgent_Wolf_Tier5",
+   "known_table": true,
+   "table": "LootTable_Skinning_GrayWolf",
+   "table_from": "DCR_AIAgent_Wolf_Base",
+   "tier": 5,
+   "type": "EHarvestingType_Skinning",
+   "types": [
+    "Critter",
+    "Wolf",
+    "Predator"
+   ]
+  }
+ },
+ "despawn": 300.0,
+ "knives": {
+  "skinning_knife_base": {
+   "name": "Skinning Knife - Base (DNT)",
+   "tier": 1
+  },
+  "skinning_knife_butcher_unique": {
+   "name": "Butcher\u2019s Skinner",
+   "tier": 4
+  },
+  "skinning_knife_t1": {
+   "name": "Crude Skinning Knife",
+   "tier": 1
+  },
+  "skinning_knife_t2": {
+   "name": "Rugged Skinning Knife",
+   "tier": 2
+  },
+  "skinning_knife_t3": {
+   "name": "Balanced Skinning Knife",
+   "tier": 3
+  },
+  "skinning_knife_t4": {
+   "name": "Artisan Skinning Knife",
+   "tier": 4
+  }
+ },
+ "open_to_all_after": 180.0,
+ "seconds": 5.0,
+ "source": {
+  "despawn": "DR_Component_DespawnManager state 2: DespawnDelay ?? Minutes(5); state 9: Hours(1)",
+  "open_to_all_after": "DR_AIDeath state 10: Minutes(3)",
+  "seconds": "DR_AIDeath state 9: Duration 5",
+  "table": "all_DCR.txt, ITF_IHarvestable.LootTable of the recipe or the nearest recipe it is built on",
+  "tool": "STUI_EHarvestingType_Skinning: EquipType STUI_EquipType_Tool_Skin, RequiresEquippedItem true"
+ },
+ "tool_equip_type": "STUI_EquipType_Tool_Skin",
+ "tool_slot": "slot_tool_skinning"
+}

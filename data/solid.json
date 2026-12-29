@@ -1,0 +1,1841 @@
+{
+ "about": "Writes alta-local-server/data/solid.json: how big and how firm each animal's body is for whoever walks into it.\nSource: the printed recipes of the game (emulator_out/swarm4/game-side/reader/out/all_DCR.txt): QuadrupedMoverSettingsTEMP,\nUseQuadrupedMover, DoNotCreateMover and ChestHeight, each from the nearest recipe of the creature's chain that names it.\nRun from the repo root.",
+ "animals": {
+  "/Game/Alta/Characters/Wildlife/Wolf/Poses/DCR_Wolf_Poses": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Base": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier1": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier2": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier3": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier4": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Antelope/DCR_AIAgent_Antelope_Tier5": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Albino_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Base": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_ForMatt": {
+   "angle": 60.0,
+   "front": [
+    40.0,
+    0.0,
+    60.0
+   ],
+   "back": [
+    -40.0,
+    0.0,
+    60.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 60.0,
+   "chest": 0.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier2": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier3": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier4": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bear/DCR_AIAgent_Bear_Tier5": {
+   "angle": 60.0,
+   "front": [
+    150.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -110.0,
+    0.0,
+    140.0
+   ],
+   "radius": 50.0,
+   "push": 50.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 150.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Base": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier1": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier2": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier3": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier4": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/BigHornSheep/DCR_AIAgent_BigHorn_Tier5": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Base": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Temp_PreyOnly": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier2": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier3": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier4": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_Bison_Tier5": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bison/DCR_AIAgent_GreatBison_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    160.0,
+    0.0,
+    140.0
+   ],
+   "back": [
+    -100.0,
+    0.0,
+    140.0
+   ],
+   "radius": 60.0,
+   "push": 40.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Base": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_GiantBoar_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier1": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier2": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier3": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier4": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Boar/DCR_AIAgent_Boar_Tier5": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    95.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    95.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 140.0,
+   "chest": 70.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Base": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier1": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier2": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier3": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier4": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Bobcat/DCR_AIAgent_Bobcat_Tier5": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Base": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier3": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier4": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Cougar/DCR_AIAgent_Cougar_Tier5": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Base": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier1": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier2": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier3": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier4": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Coyote/DCR_AIAgent_Coyote_Tier5": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Base": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Base": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier1": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier2": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier3": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier4": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Doe_Tier5": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier1": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier2": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier3": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier4": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_Stag_Tier5": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Deer/DCR_AIAgent_Deer_WhiteStag_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    65.0,
+    0.0,
+    100.0
+   ],
+   "back": [
+    -25.0,
+    0.0,
+    100.0
+   ],
+   "radius": 35.0,
+   "push": 35.0,
+   "pogo": 0.1,
+   "eye": 150.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Base": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Base": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier1": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier2": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier3": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier4": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Bull_Tier5": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Base": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier1": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier2": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier3": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier4": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Elk/DCR_AIAgent_Elk_Cow_Tier5": {
+   "angle": 60.0,
+   "front": [
+    90.0,
+    0.0,
+    110.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    110.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 120.0,
+   "chest": 110.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Base": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Grey_RegionalColorVariant": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Kit_RegionalColorVariant": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Fox/DCR_AIAgent_Fox_Red_RegionalColorVariant": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_BlackPanther_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Base": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier3": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier4": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Jaguar/DCR_AIAgent_Jaguar_Tier5": {
+   "angle": 60.0,
+   "front": [
+    60.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -20.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Rabbit/DCR_AIAgent_Rabbit_Base": {
+   "angle": 60.0,
+   "front": [
+    40.0,
+    0.0,
+    60.0
+   ],
+   "back": [
+    -40.0,
+    0.0,
+    60.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 60.0,
+   "chest": 50.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Raccoon/DCR_AIAgent_Raccoon": {
+   "angle": 60.0,
+   "front": [
+    40.0,
+    0.0,
+    60.0
+   ],
+   "back": [
+    -40.0,
+    0.0,
+    60.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 60.0,
+   "chest": 50.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Snake/DCR_AIAgent_Snake": {
+   "angle": 60.0,
+   "front": [
+    40.0,
+    0.0,
+    60.0
+   ],
+   "back": [
+    -40.0,
+    0.0,
+    60.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 60.0,
+   "chest": 50.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Tortoise/DCR_AIAgent_Tortoise": {
+   "angle": 60.0,
+   "front": [
+    40.0,
+    0.0,
+    60.0
+   ],
+   "back": [
+    -40.0,
+    0.0,
+    60.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 60.0,
+   "chest": 50.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Feral_RareSpawn": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    80.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    80.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_StaticSpawn": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier3": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    80.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    80.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier4": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    80.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    80.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_DireWolf_Tier5": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    80.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    80.0
+   ],
+   "radius": 45.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Base": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_StaticSpawn": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier1": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier2": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier3": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier4": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Alta/Gameplay/AI/Fauna/Wolf/DCR_AIAgent_Wolf_Tier5": {
+   "angle": 60.0,
+   "front": [
+    80.0,
+    0.0,
+    70.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    70.0
+   ],
+   "radius": 30.0,
+   "push": 30.0,
+   "pogo": 0.1,
+   "eye": 80.0,
+   "chest": 80.0
+  },
+  "/Game/Developers/erinc/DCR_AIAgent_Coyote_Erin_HighHP": {
+   "angle": 60.0,
+   "front": [
+    50.0,
+    0.0,
+    55.0
+   ],
+   "back": [
+    -50.0,
+    0.0,
+    55.0
+   ],
+   "radius": 40.0,
+   "push": 1.0,
+   "pogo": 0.1,
+   "eye": 70.0,
+   "chest": 60.0
+  }
+ }
+}

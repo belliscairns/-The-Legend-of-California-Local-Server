@@ -1,0 +1,21 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217181376 (0xcf1ecc0), serialized length 329 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message VoiceJoinRequest {
+  string server_id = 1;
+  uint32 channel_entity_id = 2;
+}
+
+message VoiceJoinResponse {
+  string server_id = 1;
+  string room_name = 2;
+  string client_base_url = 3;
+  string participant_token = 4;
+}

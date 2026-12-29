@@ -1,0 +1,1201 @@
+{
+ "about": "Job boards of the game, for ds/world/jobs.py. Game data: never into Git. Made offline on 23 December 2026 from the reader's printed scripts and recipes (emulator_out/swarm4/game-side/reader/out: all_DCR.txt, all_STUI.txt, DR_JobManager.txt, DR_WorldTime.txt, DR_MailManager.txt) and, read only, from the game's own packed files for what the reader does not print: the recipe DCR_JobBoard_Bounty_Poi and the six curves C_JobReward_*. Every value here is READ unless a key says 'ours' or 'inferred'.",
+ "rules": {
+  "jobs_per_tier": 3,
+  "first_tier": 1,
+  "last_tier": 4,
+  "at_once": 1,
+  "tiers_offered": "1 to the company's tier on a board's first list of the day; only the company's tier when it rises later (READ DR_JobManager states 26, 54)",
+  "camp_weight": "the camp kind (DCR_JobBoard_Bounty_Poi) weighs 1, each other kind 1/(kinds-1) (READ DR_JobManager Proxy1 action 13)",
+  "new_lists": "all lists are deleted when the morning ends, that is at sunrise; a board makes its list when somebody opens it (READ states 15, 16, 43-45)",
+  "after_a_job": "no new job until the next sunrise (READ JobResetDay, state 3 and action 32)",
+  "time_limit": "none in the data: a job that was taken stays until it is done or given up (READ: CurrentJob is kept out of the morning's deleting, action 43)",
+  "day_seconds": 3600,
+  "daylight_seconds": 3000,
+  "sunrise_hour": 6.6,
+  "sunset_hour": 19.5,
+  "reward_mail_seconds": 600,
+  "needs_a_tent": "the board refuses a player whose job manager is not enabled, with the text key DR_Component_JobGiver.NeedTent (READ DR_Component_JobGiver action 10)",
+  "taking_another": "asks first (DR_Lib_Jobs.CancelCurrentJobDialog), then the new job takes the old one's place (READ DR_Lib_Jobs Proxy0 states 14, 16)",
+  "count_rule": "RandInt(min * size_min, max * size_max); the size numbers are 1 except for a camp (READ DR_Component_Task_Kill action 8)",
+  "targets_rule": "a target row with a tier counts only for that tier; a row without one for every tier (READ action 7)",
+  "objective_text": "{KillCount}|plural(one={AgentType_one}, other={AgentType_other}) Eliminated"
+ },
+ "board_picker": {
+  "name": "STUI_DataPicker_JobBoard",
+  "rows": [
+   {
+    "recipe": "DCR_JobBoard_Bounty_Poi",
+    "weight": 4.0
+   },
+   {
+    "recipe": "DCR_JobBoard_Bounty_Subzone",
+    "weight": 1.0
+   },
+   {
+    "recipe": "DCR_JobBoard_Hunting_All",
+    "weight": 1.0
+   },
+   {
+    "recipe": "DCR_JobBoard_Hunting_Wolves",
+    "weight": 1.0
+   }
+  ],
+  "note": "READ as data; no script that was read uses it: DR_JobManager takes every recipe with ITF_ITask (Enumerate(ITask))"
+ },
+ "kinds": {
+  "bounty_area": {
+   "where": "area",
+   "recipe": "DCR_JobBoard_Bounty_Subzone",
+   "guid": "e5c85d8019ba9f44b0278aa348c4171b",
+   "script": "DR_JobBoard_Eliminate_Subzone",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 1,
+   "night": false,
+   "icon": [
+    "T_Job_Bandit"
+   ],
+   "texts": [
+    {
+     "title": "{AgentType_other} Infiltration",
+     "text": "We have reports that small groups of {AgentType_other} are taking over local buildings in {SubzoneName}. They've also been spotted camping in the wilderness. Take care of them."
+    },
+    {
+     "title": "The Heart of {ZoneName}",
+     "text": "Wasn't too long ago they used to call {SubzoneName} the \"Heart of {ZoneName}\". Nowadays, no one wants to even ride through the place. Constant camps of thieves, bandits and worse yet, {SubzoneName} all over the place. If ever there was a time for a hero, it's now."
+    },
+    {
+     "title": "Tears for {SubzoneName}",
+     "text": "My heart is heavy with sadness when I think of {SubzoneName}. Why {AgentType_other} and their dirty cohorts need to cause chaos in such a beautiful land is beyond me. Get retribution! And all of {ZoneName} will hail you as their hero."
+    },
+    {
+     "title": "{AgentType_other}: The Ire of {SubzoneName}",
+     "text": "Over in {ZoneName} is a beautiful patch of country known as {SubzoneName}. Now, small camps of {AgentType_other} have been established in fields and along those roads. They are doing unspeakable things. Only you can make it right."
+    },
+    {
+     "title": "Unwelcome in {SubzoneName}",
+     "text": "Locals in {SubzoneName} are having issues with small camps of {AgentType_other}. Investigate the region and drive them out."
+    },
+    {
+     "title": "{SubzoneName} in Danger",
+     "text": "The folks in {SubzoneName} are being driven out by hostile groups of {AgentType_other}. They are taking over settlements and establishing camps in the region. They need your help. Hurry before the problem spreads to more areas of {ZoneName}."
+    },
+    {
+     "title": "Peril in {SubzoneName}",
+     "text": "{SubzoneName} used to be the pride of {ZoneName}. But {AgentType_other} militants have been seen scouting the area. Track them down and send them away!"
+    },
+    {
+     "title": "{AgentType_other} in {SubzoneName}",
+     "text": "We're in trouble now. {AgentType_other} is making a claim to the territories over in {ZoneName} starting with {SubzoneName}. Drive them back before they get too cozy."
+    },
+    {
+     "title": "Downfall of {SubzoneName}",
+     "text": "{SubzoneName} used to be a nice place. As {AgentType_other} members make their presence known, that's a tough claim to make anymore. Eliminate those villains and restore peace for the locals."
+    },
+    {
+     "title": "{SubzoneName} Woes",
+     "text": "The prolonged peace of {SubzoneName} in {ZoneName} may be over. {AgentType_other} is starting to scout the area. Encampments have been spotted and they are starting to muscle their way into local buildings."
+    },
+    {
+     "title": "Meanwhile in {SubzoneName}",
+     "text": "With all that's going on these days, who'd-a-thunk {AgentType_other} would start tearin' up the place in {ZoneName}? And I'm specifically talking about those good-for-nothin's over in {SubzoneName}. Help them folk out, why don't ya?"
+    },
+    {
+     "title": "Ode to {SubzoneName}",
+     "text": "It's been a long time since I called {SubzoneName} my home. But I have fond memories of the beautiful {ZoneName} sunrises. It saddens me deeply to hear that troublemakers like {AgentType_other} are starting to show up. If only someone could do something about it?"
+    }
+   ],
+   "targets": [
+    {
+     "type": "Outlander",
+     "tier": 1
+    },
+    {
+     "type": "Desperado",
+     "tier": 2
+    },
+    {
+     "type": "Syndicate",
+     "tier": 3
+    },
+    {
+     "type": "LegionSangre",
+     "tier": 4
+    }
+   ],
+   "counts": [
+    {
+     "min": 3.0,
+     "max": 6.0
+    }
+   ]
+  },
+  "hunt": {
+   "where": "area",
+   "recipe": "DCR_JobBoard_Hunting_All",
+   "guid": "8d5d6cede7b6f840bb33602f74b1c34a",
+   "script": "DR_JobBoard_Eliminate_Subzone",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 1,
+   "night": false,
+   "icon": [
+    "T_Job_Animal"
+   ],
+   "texts": [
+    {
+     "title": "{SubzoneName} Hunt",
+     "text": "Local farmers overrun by {AgentType_other} in {SubzoneName}. Please assist in reducing local wildlife population. "
+    },
+    {
+     "title": "Culling {AgentType_other}",
+     "text": "The local population of {AgentType_other}  has reached dangerous levels in {SubzoneName}. Seeking skilled hunters!"
+    },
+    {
+     "title": "The Great Hunt",
+     "text": "The great hunt is on in {SubzoneName}! Show your skill and claim the reward!"
+    },
+    {
+     "title": "{ZoneName} Expedition",
+     "text": "Premium bounties are being paid in the {SubzoneName} area of {ZoneName} for animal hides. Only the most skilled hunters need apply."
+    },
+    {
+     "title": "{SubzoneName} Challenge",
+     "text": "The Outpost over in {SubzoneName} holds a contest each year to find the fiercest hunter in {ZoneName}. If you're up to the task, go make your claim."
+    },
+    {
+     "title": "The Hills of {ZoneName}",
+     "text": "Some of the best hunting on the island awaits in {SubzoneName}, a hidden gem of {ZoneName}. The Outpost out there is always looking for fresh meat and hides for their winter stores."
+    }
+   ],
+   "targets": [
+    {
+     "type": "Critter"
+    }
+   ],
+   "counts": [
+    {
+     "min": 5.0,
+     "max": 10.0
+    }
+   ]
+  },
+  "hunt_night": {
+   "where": "area",
+   "recipe": "DCR_JobBoard_Hunting_All_Night",
+   "guid": "f5ce3d28e34a624fb29952e96a9b544c",
+   "script": "DR_JobBoard_Eliminate_Subzone",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 1,
+   "night": true,
+   "icon": [
+    "T_Job_Animal"
+   ],
+   "texts": [
+    {
+     "title": "Shadows of {SubzoneName}",
+     "text": "{AgentType_other} in {SubzoneName} are stalking local livestock. Travel by night, and eliminate the problem."
+    },
+    {
+     "title": "{AgentType_other} of the Night",
+     "text": "The local population of {AgentType_other} are raiding local storehouses in {SubzoneName} by night. Seeking skilled hunters!"
+    },
+    {
+     "title": "Moon Over {ZoneName}",
+     "text": "Premium bounties are being paid in the {SubzoneName} area of {ZoneName} for the hides of nighttime predators and prey. Only the most skilled hunters need apply."
+    },
+    {
+     "title": "{SubzoneName} Night Challenge",
+     "text": "The Outpost over in {SubzoneName} holds a contest each year to find the fiercest night hunter in {ZoneName}. If you're up to the task, go make your claim."
+    },
+    {
+     "title": "Starry Skies of {ZoneName}",
+     "text": "Some of the best hunting on the awaits at night in {SubzoneName}. And the Outpost out there is always looking for fresh meat and hides for their winter stores."
+    }
+   ],
+   "targets": [
+    {
+     "type": "Critter"
+    }
+   ],
+   "counts": [
+    {
+     "min": 3.0,
+     "max": 5.0
+    }
+   ]
+  },
+  "hunt_predators": {
+   "where": "area",
+   "recipe": "DCR_JobBoard_Hunting_Predators",
+   "guid": "140a54430db5ca4f8929f484a97c6e7f",
+   "script": "DR_JobBoard_Eliminate_Subzone",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 2,
+   "night": false,
+   "icon": [
+    "T_Job_Animal"
+   ],
+   "texts": [
+    {
+     "title": "Predators in {SubzoneName}",
+     "text": "{SubzoneName} has some beautiful wildlife. But predators are stalking local livestock. Someone needs to thin out the aggressive animal population."
+    },
+    {
+     "title": "Predator Problems",
+     "text": "Two ranch hands in {SubzoneName} died to predators last week. The locals need hunting expertise. Get out there and get the predator problem under control."
+    },
+    {
+     "title": "Deadly Predators",
+     "text": "Locals report dangerous predators terrorizing the ranches and farms in {SubzoneName}. Head to {ZoneName} and help those people out!"
+    },
+    {
+     "title": "Predators of {ZoneName}",
+     "text": "Word out of {ZoneName} is that the predator population has been making life unsafe for settlers. In particular, they need some skilled hunters out in {SubzoneName} to put some down."
+    }
+   ],
+   "targets": [
+    {
+     "type": "Predator"
+    }
+   ],
+   "counts": [
+    {
+     "tier": 2,
+     "min": 2.0,
+     "max": 4.0
+    },
+    {
+     "tier": 3,
+     "min": 3.0,
+     "max": 5.0
+    },
+    {
+     "tier": 4,
+     "min": 5.0,
+     "max": 7.0
+    }
+   ]
+  },
+  "hunt_wolves": {
+   "where": "area",
+   "recipe": "DCR_JobBoard_Hunting_Wolves",
+   "guid": "e1b72e5bf7a2814bafb7e94de88a2342",
+   "script": "DR_JobBoard_Eliminate_Subzone",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 2,
+   "night": true,
+   "icon": [
+    "T_Job_Animal"
+   ],
+   "texts": [
+    {
+     "title": "Night Menace",
+     "text": "{KillCount}|plural(one=A {AgentType_one} is, other={AgentType_other} are) raviging the livestock in {SubzoneName}. Able bodied hunters requested to protect the area."
+    },
+    {
+     "title": "Attack of the {KillCount}|plural(one={AgentType_one}, other={AgentType_other})",
+     "text": "Each night we are beseiged by {AgentType_other} in {SubzoneName}. We need help!"
+    },
+    {
+     "title": "Stalked at Night: {SubzoneName}",
+     "text": "When darkness falls, {SubzoneName} is overrun by {KillCount}|plural(one=a vicious {AgentType_one}, other=vicious {AgentType_other}). A reward is being offered for the brave soul who will rid us of this menace!"
+    }
+   ],
+   "targets": [
+    {
+     "type": "Wolf"
+    }
+   ],
+   "counts": [
+    {
+     "min": 1.0,
+     "max": 2.0
+    },
+    {
+     "tier": 4,
+     "min": 2.0,
+     "max": 3.0
+    }
+   ]
+  },
+  "bounty_camp": {
+   "where": "poi",
+   "recipe": "DCR_JobBoard_Bounty_Poi",
+   "guid": "ade6fc03e7511647812ab597556972f0",
+   "script": "DR_JobBoard_Eliminate_Poi",
+   "party": "JobReward_All",
+   "personal": "JobReward_Personal_All",
+   "least_tier": 2,
+   "night": false,
+   "icon": [
+    "T_Job_Bandit"
+   ],
+   "texts": [
+    {
+     "title": "Wanted: {AgentType_other}",
+     "text": "Heavy enemy activity detected in the {SubzoneName} region of {ZoneName}. {AgentType_other} suspected to be involved. Enemy encampment scouted: {PoiName}."
+    },
+    {
+     "title": "Help: {SubzoneName}",
+     "text": "{AgentType_other} reported at the {PoiName}. Send help immediately."
+    },
+    {
+     "title": "{PoiName} Threat",
+     "text": "Reports of hostile members of {AgentType_other}  at the {PoiName}. Help requested!"
+    },
+    {
+     "title": "{AgentType_other}",
+     "text": "{AgentType_other} have taken over the {PoiName}. A reward will be offered to whatever brave souls are willing to deal with the issue."
+    },
+    {
+     "title": "{PoiName} Overrun!",
+     "text": "We can't handle {AgentType_other}… {PoiName} is overrun... Situation degrading rapidly...  The rest of {ZoneName} will fall soon..."
+    },
+    {
+     "title": "Trouble in {SubzoneName}",
+     "text": "Urgent telegram from {SubzoneName}: {AgentType_other} have occupied the nearby {PoiName}. Bounty established for their removal. Send help to the greater {ZoneName} territory at once."
+    },
+    {
+     "title": "Clear Them Out!",
+     "text": "Previously abandoned {PoiName} being used as a base of operations by {AgentType_other}. The {SubzoneName} Outpost in {ZoneName} requests urgent help."
+    },
+    {
+     "title": "{AgentType_other} in {ZoneName}",
+     "text": "{AgentType_other} amassing at the {PoiName}. Bounty posted for their immediate removal."
+    },
+    {
+     "title": "{AgentType_other}!",
+     "text": "If there's one thing we don't like here , it's good-for-nothin' heathens that call themselves {AgentType_other}. I spotted some over at the nearby {PoiName}. Drive 'em out and I'll pay you kindly."
+    },
+    {
+     "title": "Reward offered in {SubzoneName}",
+     "text": "Reward offered in {ZoneName} by the {SubzoneName} Outpost. Drive out {AgentType_other} from the {PoiName}. Help needed!"
+    },
+    {
+     "title": "{AgentType_other} Again?",
+     "text": "We got more members of {AgentType_other} than we know what to do with here. They've got the {PoiName} overrun. Send help!"
+    },
+    {
+     "title": "Problems in {SubzoneName}",
+     "text": "Everything was fine here until {AgentType_other} showed up down by the {PoiName}. Help your neighbor out by chasing them out, will ya?"
+    }
+   ],
+   "targets": [
+    {
+     "type": "Outlander",
+     "tier": 1
+    },
+    {
+     "type": "Desperado",
+     "tier": 2
+    },
+    {
+     "type": "Syndicate",
+     "tier": 3
+    },
+    {
+     "type": "LegionSangre",
+     "tier": 4
+    }
+   ],
+   "counts": [
+    {
+     "tier": 1,
+     "min": 12.0,
+     "max": 18.0
+    },
+    {
+     "tier": 2,
+     "min": 12.0,
+     "max": 18.0
+    },
+    {
+     "tier": 3,
+     "min": 12.0,
+     "max": 22.0
+    },
+    {
+     "tier": 4,
+     "min": 12.0,
+     "max": 22.0
+    }
+   ],
+   "poi_sizes": [
+    "Micro",
+    "Large"
+   ],
+   "count_times_by_size": {
+    "Micro": [
+     0.16,
+     0.11
+    ],
+    "Small": [
+     0.25,
+     0.27
+    ],
+    "Large": [
+     1.25,
+     1.25
+    ]
+   }
+  }
+ },
+ "target_names": {
+  "Critter": {
+   "one": "Animal",
+   "other": "Animals"
+  },
+  "Desperado": {
+   "one": "Los Desperado",
+   "other": "Los Desperados"
+  },
+  "LegionSangre": null,
+  "Outlander": {
+   "one": "Outlander",
+   "other": "Outlanders"
+  },
+  "Predator": {
+   "one": "Predator",
+   "other": "Predators"
+  },
+  "Syndicate": {
+   "one": "Syndicate",
+   "other": "Syndicate"
+  },
+  "Wolf": {
+   "one": "Wolf",
+   "other": "Wolves"
+  }
+ },
+ "who_is_what": {
+  "DCR_AIAgent_Antelope_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Antelope_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Antelope_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Antelope_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Antelope_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Antelope_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bat": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bat_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bear_Albino_RareSpawn": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bear_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bear_ForMatt": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bear_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bear_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bear_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_BigHorn_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BigHorn_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BigHorn_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BigHorn_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BigHorn_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BigHorn_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Temp_PreyOnly": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bison_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_GreatBison_RareSpawn": [
+   "Critter"
+  ],
+  "DCR_AIPack_GreatBison_RareSpawn": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_GiantBoar_RareSpawn": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Boar_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Bobcat_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bobcat_Tier1": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bobcat_Tier2": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bobcat_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bobcat_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Bobcat_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Condor": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Condor_Kettle": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Condor_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Condor_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Cougar_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Cougar_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Cougar_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Cougar_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Tier1": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Tier2": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Coyote_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIPack_Coyotes_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIPack_Coyotes_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIPack_Coyotes_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIPack_Coyotes_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Crow": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Crow_FlockMember": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Crow_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Crow_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Crow_Stationary_NoNest": [
+   "Critter"
+  ],
+  "DCR_AIPack_Crow_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BirdNew": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Canine": [
+   "Critter"
+  ],
+  "DCR_AIAgent_NoSpawn_BirdPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Quadruped": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Quadruped_Predator": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Quadruped_Prey": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Doe_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Stag_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Stag_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Stag_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Stag_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_Stag_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Deer_WhiteStag_RareSpawn": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Dog": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Eagle_Kettle": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Eagle_New": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Eagle_POIPerch_New": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Eagle_Stationary_New": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Bull_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Tier1": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Tier2": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Tier3": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Tier4": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Elk_Cow_Tier5": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Fox_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Fox_Grey_RegionalColorVariant": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Fox_Kit_RegionalColorVariant": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Fox_Red_RegionalColorVariant": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Gull": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Gull_FlockMember": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Gull_Kettle": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Gull_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Gull_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIPack_Gull_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Hawk": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Hawk_Kettle": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Hawk_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Hawk_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_BlackPanther_RareSpawn": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Jaguar_Base": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Jaguar_Tier3": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Jaguar_Tier4": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Jaguar_Tier5": [
+   "Critter",
+   "Predator"
+  ],
+  "DCR_AIAgent_Rabbit_Base": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Raccoon": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Snake": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Tortoise": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Vulture": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Vulture_Kettle": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Vulture_POIPerch": [
+   "Critter"
+  ],
+  "DCR_AIAgent_Vulture_Stationary": [
+   "Critter"
+  ],
+  "DCR_AIAgent_DireWolf_Feral_RareSpawn": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_DireWolf_StaticSpawn": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_DireWolf_Tier3": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_DireWolf_Tier4": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_DireWolf_Tier5": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Base": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_StaticSpawn": [
+   "Critter",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Tier1": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Tier2": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Tier3": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Tier4": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Wolf_Tier5": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_DireWolves_Feral_RareSpawn": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_DireWolves_Tier3": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_DireWolves_Tier4": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_DireWolves_Tier5": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Base": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Tier1": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Tier2": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Tier3": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Tier4": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIPack_Wolves_Tier5": [
+   "Critter",
+   "Predator",
+   "Wolf"
+  ],
+  "DCR_AIAgent_Bow": [
+   "Outlander"
+  ],
+  "DCR_AIAgent_Breech_Tier2": [
+   "Desperado"
+  ],
+  "DCR_AIAgent_Carbine_Tier2": [
+   "Desperado"
+  ],
+  "DCR_AIAgent_Carbine_Tier3": [
+   "Syndicate"
+  ],
+  "DCR_AIAgent_Carbine_Tier4": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Carbine_Tier5": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Pistol_Tier2": [
+   "Desperado"
+  ],
+  "DCR_AIAgent_Pistol_Tier3": [
+   "Syndicate"
+  ],
+  "DCR_AIAgent_Pistol_Tier4": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Pistol_Tier5": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_SAPistol_Tier2": [
+   "Desperado"
+  ],
+  "DCR_AIAgent_Shotgunner_Tier2": [
+   "Desperado"
+  ],
+  "DCR_AIAgent_Shotgunner_Tier3": [
+   "Syndicate"
+  ],
+  "DCR_AIAgent_Shotgunner_Tier4": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Shotgunner_Tier5": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Sniper_Tier4": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Sniper_Tier5": [
+   "LegionSangre"
+  ],
+  "DCR_AIAgent_Coyote_Erin_HighHP": [
+   "Critter",
+   "Predator"
+  ]
+ },
+ "curves": {
+  "C_JobReward_TierScaling_Gold": [
+   [
+    1.0,
+    1.0,
+    "step"
+   ],
+   [
+    2.0,
+    1.4,
+    "step"
+   ],
+   [
+    3.0,
+    2.0,
+    "step"
+   ],
+   [
+    4.0,
+    2.4,
+    "step"
+   ]
+  ],
+  "C_JobReward_KillScaling_Gold": [
+   [
+    0.0,
+    1.0,
+    "linear"
+   ],
+   [
+    5.0,
+    1.4,
+    "linear"
+   ],
+   [
+    30.0,
+    2.0,
+    "step"
+   ]
+  ],
+  "C_JobReward_TierScaling_Items": [
+   [
+    1.0,
+    1.0,
+    "linear"
+   ],
+   [
+    4.0,
+    1.5,
+    "linear"
+   ]
+  ],
+  "C_JobReward_TierScaling_PvPTokens": [
+   [
+    1.0,
+    1.0,
+    "step"
+   ],
+   [
+    2.0,
+    1.0,
+    "step"
+   ],
+   [
+    3.0,
+    1.5,
+    "step"
+   ],
+   [
+    4.0,
+    2.0,
+    "step"
+   ]
+  ],
+  "C_JobReward_KillScaling_PvPTokens": [
+   [
+    0.0,
+    1.0,
+    "step"
+   ],
+   [
+    5.0,
+    1.4,
+    "linear"
+   ],
+   [
+    30.0,
+    2.0,
+    "step"
+   ]
+  ],
+  "C_JobReward_TierScaling_RecipeDropRate": [
+   [
+    1.0,
+    1.0,
+    "linear"
+   ],
+   [
+    2.0,
+    4.0,
+    "step"
+   ]
+  ]
+ },
+ "curves_note": "rows [x, value, how the curve goes on to the next row]; x is the tier, or the number of kills the job asks for. INFERRED: a count is multiplied by each of its curves; READ are only the names on the entries and these numbers",
+ "rewards": {
+  "tables_in": "data/loot_tables.json (JobReward_All for the company, JobReward_Personal_All for each player)",
+  "stats": {
+   "JobNumKills": "the kills the job asks for (READ DR_Component_Task_Kill state 1)",
+   "PvP_Active": "1 in a PvP area (READ DR_Component_Task state 12)"
+  }
+ },
+ "mail": {
+  "sender": "the outpost's name, else the text WorldJobGiver.Name",
+  "subject_key": "DR_JobManager.JobRewards",
+  "body_key": "DR_JobManager.JobRewardsBody",
+  "body_argument": "the job's title",
+  "signature": "the name of the outpost's vendor",
+  "seconds_until_it_comes": 600,
+  "company_mail": "ITF_IMailManager_Procedure_CreateMail with the company rewards as ExtraAttachementEntities (READ DR_JobManager action 41)",
+  "player_mail": "ITF_IParty_Procedure_SendIndividualMail with the personal rewards as Attachments (READ action 39)",
+  "ours": {
+   "subject": "Job rewards",
+   "sender": "Job board"
+  }
+ },
+ "said_keys": {
+  "taken": "DR_JobManager.JobAccepted",
+  "done": "DR_JobManager.JobComplete",
+  "given_up": "DR_JobManager.JobCanceled",
+  "note": "the English sentences of these keys were not found in what was extracted: the chat lines are OURS"
+ },
+ "board": {
+  "recipe": "DCR_WorldJobGiver",
+  "guid": "dbb22e46adc78444b22a11b48bd3d53c",
+  "script": "DR_WorldJobGiver",
+  "script_number": 2771,
+  "mesh": "SM_Gameplay_JobBoard_A",
+  "mesh_number": 3435,
+  "mesh_member": 0,
+  "scene_member": 1,
+  "draws_state": 3,
+  "component": "DR_Component_JobGiver",
+  "component_number": 2607,
+  "window": "STUI_EJobs",
+  "window_number": 1869,
+  "prompt_key": "DR_Component_JobGiver.InteractPrompt"
+ }
+}

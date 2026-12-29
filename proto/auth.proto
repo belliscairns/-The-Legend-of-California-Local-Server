@@ -1,0 +1,109 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217111984 (0xcf0ddb0), serialized length 2932 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+import "common.proto";
+import "fleet_config.proto";
+import "text_filter.proto";
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message ClientAuthRequest {
+  string id = 1;
+  string token = 2;
+  string namespace = 3;
+  string launch_id = 4;
+}
+
+message ServerAuthRequest {
+  string id = 1;
+  string token = 2;
+  string namespace = 3;
+  string launch_id = 4;
+  string eos_deployment_id = 5;
+}
+
+message RegisteredServerAuthRequest {
+  string registration_id = 1;
+  string secret = 2;
+  string launch_id = 3;
+  string eos_deployment_id = 4;
+}
+
+message JwtReconnectRequest {
+  string token = 1;
+  string launch_id = 2;
+}
+
+message AuthRequest {
+  oneof credential {
+    ClientAuthRequest client = 1;
+    ServerAuthRequest server = 2;
+    JwtReconnectRequest jwt = 3;
+    RegisteredServerAuthRequest registered_server = 4;
+  }
+  uint32 fleet_config_protocol = 5;
+  int32 version_hash = 6;
+  uint32 text_filter_protocol = 7;
+}
+
+message AuthAck {
+  string token = 1;
+  uint32 expires_in_seconds = 2;
+  ConnectionTypeProto connection_type = 3;
+  string namespace = 4;
+  TelemetryCredential telemetry_credential = 5;
+  string session_id = 6;
+  string eos_deployment_id = 7;
+  string server_id = 8;
+  string server_tier = 9;
+  string state_scope = 10;
+  FleetConfigProto fleet_config = 11;
+  uint32 session_expires_in_seconds = 12;
+  TextFilterProto text_filter = 13;
+  string owner_xrn = 14;
+}
+
+message AuthReject {
+  ErrorCode code = 1;
+  string message = 2;
+  RestrictionDetail restriction = 3;
+}
+
+message TokenRefreshRequest {
+  string token = 1;
+}
+
+message TokenRefreshResponse {
+  string token = 1;
+  uint32 expires_in_seconds = 2;
+  TelemetryCredential telemetry_credential = 3;
+  string session_id = 4;
+  uint32 session_expires_in_seconds = 5;
+}
+
+message ReauthRequest {
+  oneof credential {
+    ClientAuthRequest client = 1;
+    ServerAuthRequest server = 2;
+    RegisteredServerAuthRequest registered_server = 4;
+  }
+  reserved 3;  // SEEN: DescriptorProto.reserved_range {start: 3, end: 4} (end exclusive)
+}
+
+message ReauthResponse {
+  string token = 1;
+  uint32 expires_in_seconds = 2;
+  TelemetryCredential telemetry_credential = 3;
+  string session_id = 4;
+  uint32 session_expires_in_seconds = 5;
+}
+
+message TelemetryCredential {
+  string token = 1;
+  uint32 expires_in_seconds = 2;
+}

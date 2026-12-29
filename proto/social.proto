@@ -1,0 +1,76 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217164640 (0xcf1ab60), serialized length 1486 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum MembershipReportMode {
+  MEMBERSHIP_REPORT_MODE_UNSPECIFIED = 0;
+  MEMBERSHIP_REPORT_MODE_FULL = 1;
+  MEMBERSHIP_REPORT_MODE_DELTA = 2;
+}
+
+message SocialOptOutSetRequest {
+  optional bool opted_out = 1;
+}
+
+message SocialOptOutGetRequest {
+}
+
+message SocialOptOutResponse {
+  bool opted_out = 1;
+  string opted_out_at = 2;
+}
+
+message FriendClaimProto {
+  string platform = 1;
+  string account_id = 2;
+}
+
+message SocialFriendsSetRequest {
+  repeated FriendClaimProto claims = 1;
+}
+
+message SocialFriendsSetResponse {
+  uint32 accepted_count = 1;
+}
+
+message ServerMembershipReportRequest {
+  string epoch_id_hex = 1;
+  MembershipReportMode mode = 2;
+  repeated string player_ids = 3;
+}
+
+message ServerMembershipReportResponse {
+  bool resend_full = 1;
+}
+
+message SocialFriendDiscoveryGetRequest {
+}
+
+message SocialExternalAccountLinkProto {
+  string platform = 1;
+  string account_id = 2;
+}
+
+message SocialFriendRelationshipProto {
+  string puid = 1;
+  repeated SocialExternalAccountLinkProto external_account_links = 2;
+}
+
+message EpochFriendMembershipProto {
+  string epoch_id_hex = 1;
+  repeated string friend_puids = 2;
+}
+
+message SocialFriendDiscoveryGetResponse {
+  repeated SocialFriendRelationshipProto relationships = 1;
+  repeated EpochFriendMembershipProto epochs = 2;
+}
+
+message SocialFriendDiscoveryChangedEvent {
+}

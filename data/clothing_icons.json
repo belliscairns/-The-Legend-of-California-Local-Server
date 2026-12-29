@@ -1,0 +1,28 @@
+{
+ "about": "READ 24 December 2026: the picture named in each garment's mesh object (MMO_*), only those with a number in the game's dictionary; the man's one first",
+ "icons": {
+  "boots_t1": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Frontier_Boots_Boots_01_Frontier_01.ICO_Player_Frontier_Boots_Boots_01_Frontier_01",
+  "boots_t2": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Boots_01_Laced_01_Boots_01_Laced_01.ICO_Boots_01_Laced_01_Boots_01_Laced_01",
+  "boots_t3": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Boots_03_Cowboy_01_Boots_03_Cowboy_01.ICO_Boots_03_Cowboy_01_Boots_03_Cowboy_01",
+  "boots_t4": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Boots_01_Gunslinger_03_Boots_03_Gunslinger_01.ICO_Boots_01_Gunslinger_03_Boots_03_Gunslinger_01",
+  "coat_t4": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Coat_Overcoat_Coat_01_Overcoat_01.ICO_Coat_Overcoat_Coat_01_Overcoat_01",
+  "gloves_fast_bow_unique": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02.ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02",
+  "gloves_fishing_01": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02.ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02",
+  "gloves_t1": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Frontier_Gloves_Gloves_01_Frontier_01.ICO_Player_Frontier_Gloves_Gloves_01_Frontier_01",
+  "gloves_t2": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Wrangler_Gloves_gloves_deerskin.ICO_Player_Wrangler_Gloves_gloves_deerskin",
+  "gloves_t3": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Gloves_01_FingerlessCuff_01_Gloves_01_FingerlessCuff_01.ICO_Gloves_01_FingerlessCuff_01_Gloves_01_FingerlessCuff_01",
+  "gloves_t4": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02.ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02",
+  "gloves_throw_cd_unique": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02.ICO_Player_Gunslinger_Gloves_gloves_gunslinger_02",
+  "hat_t2": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Hat_Ranchera_Hat_01_Ranchero_01.ICO_Hat_Ranchera_Hat_01_Ranchero_01",
+  "hat_t3": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Hat_Gambler_Hat_01_Gambler_01.ICO_Player_Hat_Gambler_Hat_01_Gambler_01",
+  "pants_t0": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Pants_02_Survivor_01_Pants_02_Survivor_01.ICO_Pants_02_Survivor_01_Pants_02_Survivor_01",
+  "pants_t1": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Frontier_Pants_Pants_01_Frontier_01.ICO_Player_Frontier_Pants_Pants_01_Frontier_01",
+  "pants_t2": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Pants_01_Prospector_02_Pants_01_Prospector_02.ICO_Pants_01_Prospector_02_Pants_01_Prospector_02",
+  "pants_t3": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Pants_01_Gunslinger_Player_04_Pants_02_Gunslinger_04.ICO_Pants_01_Gunslinger_Player_04_Pants_02_Gunslinger_04",
+  "pants_t4": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Pants_02_FormalLong_01_Pants_02_FormalLong_01.ICO_Pants_02_FormalLong_01_Pants_02_FormalLong_01",
+  "shirt_t0": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Player_Survivor_Shirt_Shirt_01_Survivor_01.ICO_Player_Survivor_Shirt_Shirt_01_Survivor_01",
+  "shirt_t1": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Shirt_01_Frontier_02_Shirt_05_Frontier_02.ICO_Shirt_01_Frontier_02_Shirt_05_Frontier_02",
+  "shirt_t2": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Shirt_01_Prospector_02_Shirt_01_Prospector_02.ICO_Shirt_01_Prospector_02_Shirt_01_Prospector_02",
+  "shirt_t3": "/Game/Alta/UI/Icons/Generated/MMO/IconAssets/ICO_Shirt_01_Gunslinger_02_Shirt_01_Gunslinger_01.ICO_Shirt_01_Gunslinger_02_Shirt_01_Gunslinger_01"
+ }
+}

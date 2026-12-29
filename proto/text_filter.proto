@@ -1,0 +1,53 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217169264 (0xcf1bd70), serialized length 1017 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum NameRuleKindProto {
+  NAME_RULE_KIND_UNSPECIFIED = 0;
+  NAME_RULE_KIND_EXACT = 1;
+  NAME_RULE_KIND_PREFIX = 2;
+  NAME_RULE_KIND_SUBSTRING = 3;
+  NAME_RULE_KIND_REGEX = 4;
+}
+
+enum TextFilterScopeProto {
+  TEXT_FILTER_SCOPE_UNSPECIFIED = 0;
+  TEXT_FILTER_SCOPE_NAMES = 1;
+  TEXT_FILTER_SCOPE_UGC = 2;
+  TEXT_FILTER_SCOPE_BOTH = 3;
+}
+
+message TextFilterRuleProto {
+  string id = 1;
+  NameRuleKindProto kind = 2;
+  string pattern = 3;
+  TextFilterScopeProto scope = 4;
+}
+
+message TextFilterProto {
+  uint64 revision = 1;
+  repeated TextFilterRuleProto rules = 2;
+}
+
+message TextFilterUpdatedEvent {
+  TextFilterProto text_filter = 1;
+}
+
+message TextFilterRejectProto {
+  string rule_id = 1;
+  string reason = 2;
+}
+
+message TextFilterAppliedRequest {
+  uint64 revision = 1;
+  repeated TextFilterRejectProto rejects = 2;
+}
+
+message TextFilterAppliedResponse {
+}

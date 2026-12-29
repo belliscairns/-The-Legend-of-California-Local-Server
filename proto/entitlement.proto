@@ -1,0 +1,113 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217125488 (0xcf11270), serialized length 3377 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum EntitlementGrantOutcomeProto {
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_UNSPECIFIED = 0;
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_GRANTED = 1;
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_ALREADY_OWNED = 2;
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_REPLAYED = 3;
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_DENIED_BY_AUTHORITY = 4;
+  ENTITLEMENT_GRANT_OUTCOME_PROTO_UNKNOWN_CATALOG_ENTRY = 5;
+}
+
+enum EntitlementChangeTypeProto {
+  ENTITLEMENT_CHANGE_TYPE_PROTO_UNSPECIFIED = 0;
+  ENTITLEMENT_CHANGE_TYPE_PROTO_GRANTED = 1;
+  ENTITLEMENT_CHANGE_TYPE_PROTO_REVOKED = 2;
+  ENTITLEMENT_CHANGE_TYPE_PROTO_EXPIRED = 3;
+}
+
+enum EntitlementHistoryEventProto {
+  ENTITLEMENT_HISTORY_EVENT_PROTO_UNSPECIFIED = 0;
+  ENTITLEMENT_HISTORY_EVENT_PROTO_GRANTED = 1;
+  ENTITLEMENT_HISTORY_EVENT_PROTO_REVOKED = 2;
+  ENTITLEMENT_HISTORY_EVENT_PROTO_EXPIRED = 3;
+}
+
+enum EntitlementDurabilityProto {
+  ENTITLEMENT_DURABILITY_PROTO_UNSPECIFIED = 0;
+  ENTITLEMENT_DURABILITY_PROTO_PERMANENT = 1;
+  ENTITLEMENT_DURABILITY_PROTO_TIME_BOUNDED = 2;
+}
+
+enum EntitlementPortabilityProto {
+  ENTITLEMENT_PORTABILITY_PROTO_UNSPECIFIED = 0;
+  ENTITLEMENT_PORTABILITY_PROTO_PORTABLE = 1;
+  ENTITLEMENT_PORTABILITY_PROTO_SILOED = 2;
+}
+
+message EntitlementGrantProto {
+  string grant_id = 1;
+  string puid = 2;
+  string principal = 3;
+  string catalog_entry_id = 4;
+  int32 catalog_version_observed = 5;
+  string source = 6;
+  string source_ref = 7;
+  string actor = 8;
+  string namespace_scope = 9;
+  EntitlementDurabilityProto durability = 10;
+  EntitlementPortabilityProto portability = 11;
+  string granted_at = 12;
+  string not_before = 13;
+  string not_after = 14;
+  string reason_code = 15;
+  string reason_note = 16;
+  repeated string content_ids = 17;
+}
+
+message EntitlementHistoryEntryProto {
+  string grant_id = 1;
+  EntitlementHistoryEventProto event = 2;
+  string event_timestamp = 3;
+  EntitlementGrantProto grant_snapshot = 4;
+  string actor = 5;
+  string actor_request_id = 6;
+  string revocation_note = 7;
+  string revocation_reason_code = 8;
+}
+
+message EntitlementGrantRequest {
+  string puid = 1;
+  string catalog_entry_id = 2;
+  string source_ref = 3;
+  string reason_code = 4;
+  string reason_note = 5;
+  string requested_scope = 6;
+  string not_before = 7;
+  string not_after = 8;
+}
+
+message EntitlementGrantResponse {
+  EntitlementGrantOutcomeProto outcome = 1;
+  EntitlementGrantProto grant = 2;
+  string effective_scope = 3;
+  string reason = 4;
+}
+
+message EntitlementQueryRequest {
+  string puid = 1;
+  bool include_history = 2;
+}
+
+message EntitlementQueryResponse {
+  string puid = 1;
+  repeated EntitlementGrantProto owned = 2;
+  repeated EntitlementHistoryEntryProto history = 3;
+}
+
+message EntitlementUpdateEvent {
+  string principal = 1;
+  string catalog_entry_id = 2;
+  string scope = 3;
+  EntitlementChangeTypeProto change_type = 4;
+  string grant_id = 5;
+  EntitlementGrantProto grant = 6;
+}

@@ -1,0 +1,39 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217138000 (0xcf14350), serialized length 807 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message FleetConfigProto {
+  uint64 revision = 1;
+  map<string, string> values = 2;
+}
+
+message FleetConfigUpdatedEvent {
+  FleetConfigProto config = 1;
+}
+
+message FleetConfigRejectProto {
+  string name = 1;
+  string reason = 2;
+}
+
+message FleetConfigAppliedRequest {
+  uint64 revision = 1;
+  repeated FleetConfigRejectProto rejects = 2;
+}
+
+message FleetConfigAppliedResponse {
+}
+
+message ConnectionHeartbeatRequest {
+  optional uint64 fleet_config_revision = 1;
+  optional uint64 text_filter_revision = 2;
+}
+
+message ConnectionHeartbeatResponse {
+}

@@ -1,0 +1,26 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217124416 (0xcf10e40), serialized length 469 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+message DiscordLobbyMemberProto {
+  string puid = 1;
+  string character_name = 2;
+}
+
+message DiscordLobbyEnsureRequest {
+  string company_id = 1;
+  string leader_puid = 2;
+  repeated DiscordLobbyMemberProto members = 3;
+}
+
+message DiscordLobbyEnsureResponse {
+  string company_id = 1;
+  uint64 lobby_id = 2;
+  repeated string linked_member_puids = 3;
+}

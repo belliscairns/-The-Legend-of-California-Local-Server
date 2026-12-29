@@ -1,0 +1,3252 @@
+{
+ "about": "Equipment slots, what fits where, durability and repair cost, bag sizes, stats of items. READ from the game's own recipes (reader/out/all_DCR.txt), with the values of the recipes each is built on. Made by emulator_out/swarm4/gameplay-c/10/extract_equipment.py. Game data: never into Git.",
+ "bag_filters": {
+  "FishingBag": [
+   "fish_albacore_tuna",
+   "fish_base",
+   "fish_black_bull_head",
+   "fish_black_crappie_sunfish",
+   "fish_black_rockfish",
+   "fish_bluefin_tuna",
+   "fish_bluegill_sunfish",
+   "fish_bocaccio",
+   "fish_brook_trout",
+   "fish_brown_bullhead",
+   "fish_brown_smoothhound",
+   "fish_bull_trout",
+   "fish_california_golden_trout",
+   "fish_california_halibut_flatfish",
+   "fish_caviar",
+   "fish_channel_catfish",
+   "fish_chilipepper",
+   "fish_chinook_salmon",
+   "fish_coastal_cutthroat_trout",
+   "fish_coho_salmon",
+   "fish_copper_rockfish",
+   "fish_desert_pupfish",
+   "fish_diamond_turbot_flatfish",
+   "fish_giant_sea_bass",
+   "fish_gray_smoothhound",
+   "fish_green_sturgeon",
+   "fish_green_sunfish",
+   "fish_guts",
+   "fish_hardhead",
+   "fish_head",
+   "fish_kern_brook_lamprey",
+   "fish_klamath_river_lamprey",
+   "fish_kokanee_salmon",
+   "fish_lake_trout",
+   "fish_largemouth_bass",
+   "fish_leopard_shark",
+   "fish_lingcod",
+   "fish_mojave_tui_chub",
+   "fish_mountain_whitefish",
+   "fish_oil",
+   "fish_pacific_halibut_flatfish",
+   "fish_pauite_cutthroat_trout",
+   "fish_pit_klamath_brook_lamprey",
+   "fish_pumpkinseed_sunfish",
+   "fish_rainbow_trout",
+   "fish_red_herring",
+   "fish_redear_sunfish",
+   "fish_roe",
+   "fish_sacramento_perch",
+   "fish_santa_ana_sucker",
+   "fish_scales",
+   "fish_silver_bass",
+   "fish_skipjack",
+   "fish_slime",
+   "fish_smallmouth_bass",
+   "fish_sockeye_salmon",
+   "fish_speckled_sanddab_flatfish",
+   "fish_starry_flounder_flatfish",
+   "fish_steelhead_trout",
+   "fish_striped_bass",
+   "fish_warmouth_sunfish",
+   "fish_western_brook_lamprey",
+   "fish_white_sea_bass",
+   "fish_white_sturgeon",
+   "fish_widow_rockfish",
+   "fish_yellow_bullhead",
+   "fish_yellow_perch",
+   "fish_yellowfin_tuna",
+   "fishing_bait_base",
+   "fishing_bait_basic",
+   "fishing_bait_improved",
+   "fishing_bait_premium",
+   "fishing_bait_signature_custom",
+   "fishing_bait_signature_repelling",
+   "fishing_refuse",
+   "label_test",
+   "meat_fish_excellent",
+   "meat_fish_good",
+   "meat_fish_poor",
+   "meat_specific_fish_base",
+   "seaweed",
+   "shark_oil"
+  ],
+  "HuntingBag": [
+   "animal_fat",
+   "animal_hide",
+   "animal_hide_pristine",
+   "antelope_pelt",
+   "antelope_pelt_hq",
+   "bear_pelt",
+   "bear_pelt_hq",
+   "bison_pelt",
+   "bison_pelt_hq",
+   "boar_pelt",
+   "boar_pelt_hq",
+   "bobcat_pelt",
+   "bobcat_pelt_hq",
+   "bone",
+   "cougar_pelt",
+   "cougar_pelt_hq",
+   "coyote_pelt",
+   "coyote_pelt_hq",
+   "deer_pelt",
+   "deer_pelt_hq",
+   "dire_wolf_pelt",
+   "direwolf_pelt_hq",
+   "elk_pelt",
+   "elk_pelt_hq",
+   "feather",
+   "fox_pelt",
+   "fox_pelt_hq",
+   "jaguar_pelt",
+   "jaguar_pelt_hq",
+   "meat_base",
+   "meat_bear",
+   "meat_bird",
+   "meat_bison",
+   "meat_canid",
+   "meat_felid",
+   "meat_good",
+   "meat_pork",
+   "meat_prime",
+   "meat_rabbit",
+   "meat_sheep",
+   "meat_specific_base",
+   "meat_unusual",
+   "meat_venison",
+   "rabbit_pelt",
+   "rabbit_pelt_hq",
+   "raccoon_pelt",
+   "raccoon_pelt_hq",
+   "rare_antler",
+   "rare_egg",
+   "rare_feather_raptor",
+   "rare_fur",
+   "rare_horn",
+   "rare_meat_filet_mignon",
+   "rare_meat_pork_belly",
+   "rare_meat_tenderloin",
+   "rare_tortoise_shell",
+   "rare_venom_gland",
+   "sheep_pelt",
+   "sheep_pelt_hq",
+   "sinew",
+   "tough_meat",
+   "wolf_pelt",
+   "wolf_pelt_hq"
+  ],
+  "Ore": [
+   "clay",
+   "copper_ore",
+   "gold_nugget",
+   "iron_ore",
+   "iron_pure_ore",
+   "lead_ore",
+   "quartz",
+   "silver_ore",
+   "sulfur_ore",
+   "tin_ore"
+  ]
+ },
+ "horse_traits": {
+  "CanterSpeed": {
+   "HorseTrait_CanterSpeedMulti": 0.2
+  },
+  "ClimbHills": {
+   "HorseTrait_ClimbHills": 0.5
+  },
+  "ComfortWhileRiding": {
+   "HorseTrait_ComfortWhileMounted": 20.0
+  },
+  "FasterHealthRegen": {
+   "HorseTrait_HealthRegenMulti": 1.0
+  },
+  "Gatherer": {},
+  "HighJump": {
+   "HorseTrait_HighJump": 1.0
+  },
+  "LessBondExpLost": {
+   "HorseTrait_BondExpLostMulti": -0.5
+  },
+  "LessFallingDamage": {
+   "HorseTrait_FallingDamageMulti": -0.5
+  },
+  "Medic": {},
+  "MoreBondExpGain": {
+   "HorseTrait_BondExpMulti": 0.5
+  },
+  "MoreTrampleDamage": {
+   "HorseTrait_TrampleDamageMulti": 1.0
+  },
+  "NightSpeed": {
+   "HorseTrait_NightSpeedMulti": 0.15
+  },
+  "QuickRecovery": {
+   "HorseTrait_FastTravelCooldownMulti": -0.25
+  },
+  "RoadSpeed": {
+   "HorseTrait_RoadSpeedMulti": 0.15
+  },
+  "Tamed": {},
+  "Warhorse": {
+   "HorseTrait_WarhorseBuff": 0.15
+  }
+ },
+ "items": {
+  "albino_bear_hide_coat_unique": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Coat_01_Albino_01_1p",
+   "mesh_3p": "MMO_Coat_01_Albino_01",
+   "recipe": "DCR_Apparel_AlbinoBearHideCoat_Unique",
+   "repair": {
+    "cash": 350.0,
+    "materials": {
+     "leather_t4": 35.0
+    }
+   },
+   "stats": {
+    "BleedOutMoveSpeedMulti": 0.5,
+    "BleedoutDurationMulti": 1.0,
+    "DamageReduction": 10.0,
+    "Health_ModHealthMax_Absolute": 25.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Coat"
+   ]
+  },
+  "ammo_pistol_base": {
+   "recipe": "DCR_Ammo_Pistol_Base",
+   "types": [
+    "Weapon_Ammo_Pistol"
+   ]
+  },
+  "ammo_pistol_tier2": {
+   "recipe": "DCR_Ammo_Pistol_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Ammo_Pistol"
+   ]
+  },
+  "ammo_pistol_tier3": {
+   "recipe": "DCR_Ammo_Pistol_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Ammo_Pistol"
+   ]
+  },
+  "ammo_pistol_tier4": {
+   "recipe": "DCR_Ammo_Pistol_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Ammo_Pistol"
+   ]
+  },
+  "ammo_powder_weapons_base": {
+   "recipe": "DCR_Ammo_PowderWeapons_Base",
+   "types": [
+    "Weapon_Ammo_BlackPowder"
+   ]
+  },
+  "ammo_powder_weapons_tier2": {
+   "recipe": "DCR_Ammo_PowderWeapons_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Ammo_BlackPowder"
+   ]
+  },
+  "ammo_powder_weapons_tier3": {
+   "recipe": "DCR_Ammo_PowderWeapons_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Ammo_BlackPowder"
+   ]
+  },
+  "ammo_powder_weapons_tier4": {
+   "recipe": "DCR_Ammo_PowderWeapons_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Ammo_BlackPowder"
+   ]
+  },
+  "ammo_rifle_base": {
+   "recipe": "DCR_Ammo_Rifle_Base",
+   "types": [
+    "Weapon_Ammo_Rifle"
+   ]
+  },
+  "ammo_rifle_tier2": {
+   "recipe": "DCR_Ammo_Rifle_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Ammo_Rifle"
+   ]
+  },
+  "ammo_rifle_tier3": {
+   "recipe": "DCR_Ammo_Rifle_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Ammo_Rifle"
+   ]
+  },
+  "ammo_rifle_tier4": {
+   "recipe": "DCR_Ammo_Rifle_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Ammo_Rifle"
+   ]
+  },
+  "ammo_shotgun_base": {
+   "recipe": "DCR_Ammo_Shotgun_Base",
+   "types": [
+    "Weapon_Ammo_Shotgun"
+   ]
+  },
+  "ammo_shotgun_tier2": {
+   "recipe": "DCR_Ammo_Shotgun_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Ammo_Shotgun"
+   ]
+  },
+  "ammo_shotgun_tier3": {
+   "recipe": "DCR_Ammo_Shotgun_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Ammo_Shotgun"
+   ]
+  },
+  "ammo_shotgun_tier4": {
+   "recipe": "DCR_Ammo_Shotgun_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Ammo_Shotgun"
+   ]
+  },
+  "arrows_base": {
+   "recipe": "DCR_Ammo_Arrows_Base",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ]
+  },
+  "arrows_tier1": {
+   "recipe": "DCR_Ammo_Arrows_Tier1",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ]
+  },
+  "arrows_tier2": {
+   "recipe": "DCR_Ammo_Arrows_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ]
+  },
+  "arrows_tier3": {
+   "recipe": "DCR_Ammo_Arrows_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ]
+  },
+  "arrows_tier4": {
+   "recipe": "DCR_Ammo_Arrows_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ]
+  },
+  "axe_base": {
+   "max": 125.0,
+   "recipe": "DCR_Tool_Axe_Base",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_legendary_one_shot": {
+   "max": 275.0,
+   "recipe": "DCR_Tool_Axe_Legendary_OneShot",
+   "repair": {
+    "cash": 180.0,
+    "materials": {}
+   },
+   "stats": {
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_HarvestingDamageMult": 100.0,
+    "Lumberjacking_LogYield": 0.2,
+    "Lumberjacking_OneShot": 0.25,
+    "Lumberjacking_ProducesNamedLogs": 1.0,
+    "Lumberjacking_WoodYield": 0.6
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t1": {
+   "max": 150.0,
+   "recipe": "DCR_Tool_Axe_T1",
+   "repair": {
+    "cash": 5.0,
+    "materials": {
+     "timber_base": 5.0
+    }
+   },
+   "stats": {
+    "Lumberjacking_HarvestingDamageMult": 30.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t2": {
+   "max": 225.0,
+   "recipe": "DCR_Tool_Axe_T2",
+   "repair": {
+    "cash": 18.0,
+    "materials": {
+     "iron_bar": 6.0
+    }
+   },
+   "stats": {
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_HarvestingDamageMult": 50.0,
+    "Lumberjacking_WoodYield": 0.2
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t3": {
+   "max": 250.0,
+   "recipe": "DCR_Tool_Axe_T3",
+   "repair": {
+    "cash": 55.0,
+    "materials": {
+     "bronze_bar": 8.0
+    }
+   },
+   "stats": {
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_HarvestingDamageMult": 75.0,
+    "Lumberjacking_ProducesNamedLogs": 1.0,
+    "Lumberjacking_WoodYield": 0.4
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t4": {
+   "max": 275.0,
+   "recipe": "DCR_Tool_Axe_T4",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "steel_bar": 15.0
+    }
+   },
+   "stats": {
+    "Lumberjacking_DropsRareWood": 1.0,
+    "Lumberjacking_HarvestingDamageMult": 100.0,
+    "Lumberjacking_LogYield": 0.2,
+    "Lumberjacking_ProducesNamedLogs": 1.0,
+    "Lumberjacking_WoodYield": 0.6
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t999_diamond_debug": {
+   "max": 250.0,
+   "recipe": "DCR_Tool_Axe_T999_DiamondDebug",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 26.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "axe_t999_no_dmg_debug": {
+   "max": 25000.0,
+   "recipe": "DCR_Tool_Axe_T999_NoDmgDebug",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 26.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Wood"
+   ]
+  },
+  "backpack_small": {
+   "recipe": "DCR_Backpack_Small",
+   "slot_count": 30,
+   "types": [
+    "PlayerInventory_Base"
+   ]
+  },
+  "bandage_t2": {
+   "recipe": "DCR_Tool_Bandage_T2",
+   "types": [
+    "Tool_Heals"
+   ]
+  },
+  "boots_legion_sangre": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Boots_01_Riding_01",
+   "mesh_tags": [
+    "STUI_Character_Finish_Leather_Black"
+   ],
+   "recipe": "DCR_Apparel_Boots_LegionSangre",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "leather_t4": 5.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.05,
+    "DamageReduction": 9.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "boots_t0": {
+   "max": 100.0,
+   "mesh_3p": "MMO_Boots_01_Survivor_01",
+   "mesh_3p_number": 1081,
+   "recipe": "DCR_Apparel_Boots_T0",
+   "tier": "STUI_ETier_0",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "boots_t1": {
+   "max": 100.0,
+   "mesh_3p": "MMO_Boots_01_Frontier_01",
+   "mesh_3p_number": 1208,
+   "recipe": "DCR_Apparel_Boots_T1",
+   "repair": {
+    "cash": 6.0,
+    "materials": {
+     "cloth": 3.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 3.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "boots_t2": {
+   "max": 150.0,
+   "mesh_3p": "MMO_Boots_01_Laced_01",
+   "mesh_3p_number": 2468,
+   "recipe": "DCR_Apparel_Boots_T2",
+   "repair": {
+    "cash": 20.0,
+    "materials": {
+     "leather": 10.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 4.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "boots_t3": {
+   "max": 225.0,
+   "mesh_3p": "MMO_Boots_03_Cowboy_01",
+   "mesh_3p_number": 7738,
+   "recipe": "DCR_Apparel_Boots_T3",
+   "repair": {
+    "cash": 27.0,
+    "materials": {
+     "leather_t3": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 6.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "boots_t4": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Boots_01_Gunslinger_03",
+   "mesh_3p_number": 4517,
+   "recipe": "DCR_Apparel_Boots_T4",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "leather_t4": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 9.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Boots"
+   ]
+  },
+  "candle": {
+   "recipe": "DCR_Item_Candle",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "climbing_hook": {
+   "recipe": "DCR_Weapon_ClimbingHook",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "coat_legion_sangre": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Coat_LegionPlayer_1p",
+   "mesh_3p": "MMO_Coat_LegionPlayer",
+   "recipe": "DCR_Apparel_Coat_LegionSangre",
+   "repair": {
+    "cash": 180.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.06,
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Coat"
+   ]
+  },
+  "coat_t3": {
+   "max": 255.0,
+   "mesh_1p": "MMO_Player_Sack_Coat_1P",
+   "mesh_1p_number": 9438,
+   "mesh_3p": "MMO_Player_Sack_Coat",
+   "mesh_3p_number": 5556,
+   "recipe": "DCR_Apparel_Coat_T3",
+   "repair": {
+    "cash": 80.0,
+    "materials": {
+     "leather_t3": 15.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Coat"
+   ]
+  },
+  "coat_t4": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Coat_Overcoat_1p",
+   "mesh_1p_number": 6045,
+   "mesh_3p": "MMO_Coat_Overcoat",
+   "mesh_3p_number": 4492,
+   "recipe": "DCR_Apparel_Coat_T4",
+   "repair": {
+    "cash": 180.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Coat"
+   ]
+  },
+  "dire_wolf_hide_coat_unique": {
+   "buffs": [
+    {
+     "buff": "IgnoredByCanines",
+     "distance": 1250.0,
+     "ignored_by": "Canines"
+    },
+    {
+     "buff": "Apparel_DamageIncreaseMultiNight_DireWolfRareCoat",
+     "damage_dealt_multi": 20.0,
+     "when": "night"
+    },
+    {
+     "buff": "Apparel_DamageReductionMultiDay_DireWolfRareCoat",
+     "damage_reduction_multi": 15.0,
+     "when": "day"
+    }
+   ],
+   "max": 400.0,
+   "mesh_1p": "MMO_Coat_01_Direwolf_01_1p",
+   "mesh_3p": "MMO_Coat_01_Direwolf_01",
+   "recipe": "DCR_Apparel_DireWolfHideCoat_Unique",
+   "repair": {
+    "cash": 300.0,
+    "materials": {
+     "leather_t4": 30.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Animals": 0.4,
+    "DamageReduction": 11.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Coat"
+   ]
+  },
+  "dynamite": {
+   "recipe": "DCR_Weapon_Dynamite",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "fishing_bait_basic": {
+   "recipe": "DCR_FishingBait_Basic",
+   "stats": {
+    "FishingBait_EnableRareFish": 1.0,
+    "Fishing_CatchTimeMulti": -0.33
+   },
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "fishing_bait_improved": {
+   "recipe": "DCR_FishingBait_Improved",
+   "stats": {
+    "FishingBait_EnableRareAndSpecialFish": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.15
+   },
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "fishing_bait_premium": {
+   "recipe": "DCR_FishingBait_Premium",
+   "stats": {
+    "FishingBait_EnableAllFishRarities": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.25
+   },
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "fishing_bait_signature_custom": {
+   "recipe": "DCR_FishingBait_Signature_Custom",
+   "stats": {
+    "FishingBait_EnableAllFishRarities": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.35
+   },
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "fishing_bait_signature_repelling": {
+   "recipe": "DCR_FishingBait_Signature_Repelling",
+   "stats": {
+    "FishingBait_EnableAllFishRarities": 1.0,
+    "Fishing_CatchTimeMulti": -0.33,
+    "Fishing_LengthMult": 0.35
+   },
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "fishing_pole_t1": {
+   "max": 50.0,
+   "recipe": "DCR_Tool_FishingPole_T1",
+   "repair": {
+    "cash": 6.0,
+    "materials": {
+     "timber_base": 4.0
+    }
+   },
+   "stats": {
+    "Fishing_DisplayOnly_CastDistance": 20.0,
+    "Fishing_DisplayOnly_LineStrength": 30.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Fishing"
+   ]
+  },
+  "fishing_pole_t2": {
+   "max": 75.0,
+   "recipe": "DCR_Tool_FishingPole_T2",
+   "repair": {
+    "cash": 15.0,
+    "materials": {
+     "timber_rare": 4.0
+    }
+   },
+   "stats": {
+    "Fishing_DisplayOnly_CastDistance": 30.0,
+    "Fishing_DisplayOnly_LineStrength": 60.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Tool_Fishing"
+   ]
+  },
+  "fishing_pole_t3": {
+   "max": 140.0,
+   "recipe": "DCR_Tool_FishingPole_T3",
+   "repair": {
+    "cash": 33.0,
+    "materials": {
+     "timber_rare": 10.0
+    }
+   },
+   "stats": {
+    "Fishing_DisplayOnly_CastDistance": 45.0,
+    "Fishing_DisplayOnly_LineStrength": 100.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Tool_Fishing"
+   ]
+  },
+  "fishing_pole_t4": {
+   "max": 175.0,
+   "recipe": "DCR_Tool_FishingPole_T4",
+   "repair": {
+    "cash": 90.0,
+    "materials": {
+     "timber_rare": 20.0
+    }
+   },
+   "stats": {
+    "Fishing_DisplayOnly_CastDistance": 55.0,
+    "Fishing_DisplayOnly_LineStrength": 150.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Fishing"
+   ]
+  },
+  "glider_legendary_vertical_boost": {
+   "glider": {
+    "ground_launch": {
+     "cooldown": 3.0,
+     "durability": 3.0
+    },
+    "speed_multi": 2.5,
+    "terminal_velocity": 300.0
+   },
+   "max": 600.0,
+   "recipe": "DCR_Weapon_Glider_Legendary_VerticalBoost",
+   "repair": {
+    "cash": 200.0,
+    "materials": {
+     "leather_t4": 20.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Glider"
+   ]
+  },
+  "glider_t2": {
+   "glider": {
+    "speed_multi": 1.5,
+    "terminal_velocity": 800.0
+   },
+   "max": 200.0,
+   "recipe": "DCR_Weapon_Glider_T2",
+   "repair": {
+    "cash": 30.0,
+    "materials": {
+     "leather": 20.0
+    }
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Glider"
+   ]
+  },
+  "glider_t3": {
+   "glider": {
+    "speed_multi": 2.0,
+    "terminal_velocity": 550.0
+   },
+   "max": 300.0,
+   "recipe": "DCR_Weapon_Glider_T3",
+   "repair": {
+    "cash": 50.0,
+    "materials": {
+     "leather_t3": 15.0
+    }
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Glider"
+   ]
+  },
+  "glider_t4": {
+   "glider": {
+    "speed_multi": 2.5,
+    "terminal_velocity": 300.0
+   },
+   "max": 400.0,
+   "recipe": "DCR_Weapon_Glider_T4",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Glider"
+   ]
+  },
+  "gloves_fast_bow_unique": {
+   "buffs": [
+    {
+     "buff": "FastBow",
+     "stats": {
+      "Weapon_ADSTimeMulti": -0.4,
+      "Weapon_ChargeSpeedMulti": 2.0,
+      "Weapon_ProjectileSpeedIncreaseMulti": 0.4,
+      "Weapon_ReloadSpeedMulti": 1.5
+     }
+    }
+   ],
+   "max": 400.0,
+   "mesh_1p": "MMO_Gloves_01_gunslinger_01_1p",
+   "mesh_1p_number": 5554,
+   "mesh_3p": "MMO_Gloves_01_gunslinger_01",
+   "mesh_3p_number": 1629,
+   "recipe": "DCR_Apparel_Gloves_FastBow_Unique",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_fishing_01": {
+   "max": 175.0,
+   "mesh_1p": "MMO_Gloves_01_gunslinger_01_1p",
+   "mesh_1p_number": 5554,
+   "mesh_3p": "MMO_Gloves_01_gunslinger_01",
+   "mesh_3p_number": 1629,
+   "recipe": "DCR_Apparel_Gloves_Fishing_01",
+   "repair": {
+    "cash": 40.0,
+    "materials": {
+     "fish_scales": 3.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 8.0,
+    "Fishing_LengthMult": 0.25,
+    "Weapon_FishingReloadSpeedMulti": 0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_legion_sangre": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Gloves_01_Legion_01_1p",
+   "mesh_3p": "MMO_Gloves_01_Legion_01",
+   "mesh_3p_number": 3636,
+   "recipe": "DCR_Apparel_Gloves_LegionSangre",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "leather_t4": 5.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.06,
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_t1": {
+   "max": 100.0,
+   "mesh_1p": "MMO_Gloves_01_Frontier_01_1p",
+   "mesh_1p_number": 2656,
+   "mesh_3p": "MMO_Gloves_01_Frontier_01",
+   "mesh_3p_number": 1541,
+   "recipe": "DCR_Apparel_Gloves_T1",
+   "repair": {
+    "cash": 6.0,
+    "materials": {
+     "cloth": 3.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 4.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_t2": {
+   "max": 150.0,
+   "mesh_1p": "MMO_Gloves_01_Deerskin_01_1p",
+   "mesh_1p_number": 3051,
+   "mesh_3p": "MMO_Gloves_01_Deerskin_01",
+   "mesh_3p_number": 1148,
+   "recipe": "DCR_Apparel_Gloves_T2",
+   "repair": {
+    "cash": 20.0,
+    "materials": {
+     "leather": 10.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 6.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_t3": {
+   "max": 225.0,
+   "mesh_1p": "MMO_Gloves_01_FingerlessCuff_01_1p",
+   "mesh_1p_number": 10195,
+   "mesh_3p": "MMO_Gloves_01_FingerlessCuff_01",
+   "mesh_3p_number": 7723,
+   "mesh_tag_numbers": [
+    8160,
+    6058
+   ],
+   "mesh_tags": [
+    "STUI_Character_Override_Leather_Dark_Grey",
+    "STUI_Character_Override_Worn"
+   ],
+   "recipe": "DCR_Apparel_Gloves_T3",
+   "repair": {
+    "cash": 27.0,
+    "materials": {
+     "leather_t3": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 8.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_t4": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Gloves_01_gunslinger_01_1p",
+   "mesh_1p_number": 5554,
+   "mesh_3p": "MMO_Gloves_01_gunslinger_01",
+   "mesh_3p_number": 1629,
+   "recipe": "DCR_Apparel_Gloves_T4",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "leather_t4": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "gloves_throw_cd_unique": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Gloves_01_gunslinger_01_1p",
+   "mesh_1p_number": 5554,
+   "mesh_3p": "MMO_Gloves_01_gunslinger_01",
+   "mesh_3p_number": 1629,
+   "recipe": "DCR_Apparel_Gloves_ThrowCD_Unique",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Throwing": 0.2,
+    "DamageReduction": 10.0,
+    "ThrownWeaponCDMult": -0.75
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "hat_bear_hat": {
+   "buffs": [
+    {
+     "buff": "IgnoredByBears",
+     "distance": 1250.0,
+     "ignored_by": "Bears"
+    }
+   ],
+   "max": 250.0,
+   "mesh_3p": "MMO_Hat_01_Bearhead_01",
+   "mesh_3p_number": 6879,
+   "recipe": "DCR_Apparel_Hat_BearHat",
+   "repair": {
+    "cash": 35.0,
+    "materials": {
+     "rare_fur": 2.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Animals": 0.2,
+    "DamageReduction": 8.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_fishing_01": {
+   "max": 225.0,
+   "mesh_3p": "MMO_Hat_02_Prospector_01",
+   "recipe": "DCR_Apparel_Hat_Fishing_01",
+   "repair": {
+    "cash": 42.0,
+    "materials": {
+     "leather_t3": 8.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0,
+    "Fishing_LengthMult": 0.35
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_legion_sangre": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Hat_01_LegionSangre_01",
+   "recipe": "DCR_Apparel_Hat_LegionSangre",
+   "repair": {
+    "cash": 95.0,
+    "materials": {
+     "leather_t4": 8.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.06,
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_mining_hat_01": {
+   "max": 225.0,
+   "mesh_3p": "MMO_Hat_01_Mining_01",
+   "recipe": "DCR_Apparel_Hat_MiningHat_01",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "copper_bar": 10.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0,
+    "MiningYield": 0.1
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_raccoon_hat": {
+   "buffs": [
+    {
+     "buff": "Apparel_DamageReductionMultiNight_CoonskinCap",
+     "damage_reduction_multi": 5.0,
+     "when": "night"
+    }
+   ],
+   "max": 175.0,
+   "mesh_3p": "MMO_Hat_01_Raccoon_01",
+   "mesh_3p_number": 3207,
+   "recipe": "DCR_Apparel_Hat_RaccoonHat",
+   "repair": {
+    "cash": 35.0,
+    "materials": {
+     "rare_fur": 2.0
+    }
+   },
+   "stats": {
+    "ClimbingSpeed": 0.15,
+    "DamageReduction": 4.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_t2": {
+   "max": 150.0,
+   "mesh_3p": "MMO_Hat_01_Ranchero_01",
+   "mesh_3p_number": 2952,
+   "recipe": "DCR_Apparel_Hat_T2",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "leather": 15.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 5.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_t3": {
+   "max": 225.0,
+   "mesh_3p": "MMO_Hat_01_Gambler_01",
+   "mesh_3p_number": 10059,
+   "recipe": "DCR_Apparel_Hat_T3",
+   "repair": {
+    "cash": 42.0,
+    "materials": {
+     "leather_t3": 8.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "hat_t4": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Hat_01_FlatBrim_02",
+   "mesh_3p_number": 7066,
+   "recipe": "DCR_Apparel_Hat_T4",
+   "repair": {
+    "cash": 95.0,
+    "materials": {
+     "leather_t4": 8.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Hat"
+   ]
+  },
+  "heal_primitive_poultice": {
+   "recipe": "DCR_Heal_PrimitivePoultice",
+   "types": [
+    "Tool_Heals"
+   ]
+  },
+  "horse_equipment_bags_legendary": {
+   "horse_slots": 36,
+   "recipe": "DCR_HorseEquipment_Bags_Legendary",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Horse_Back"
+   ]
+  },
+  "horse_equipment_bags_tier1": {
+   "horse_slots": 6,
+   "recipe": "DCR_HorseEquipment_Bags_Tier1",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Horse_Back"
+   ]
+  },
+  "horse_equipment_bags_tier2": {
+   "horse_slots": 9,
+   "recipe": "DCR_HorseEquipment_Bags_Tier2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Horse_Back"
+   ]
+  },
+  "horse_equipment_bags_tier3": {
+   "horse_slots": 12,
+   "recipe": "DCR_HorseEquipment_Bags_Tier3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Horse_Back"
+   ]
+  },
+  "horse_equipment_bags_tier4": {
+   "horse_slots": 18,
+   "recipe": "DCR_HorseEquipment_Bags_Tier4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Horse_Back"
+   ]
+  },
+  "horse_equipment_bridle_tier1": {
+   "recipe": "DCR_HorseEquipment_Bridle_Tier1",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Horse_Bridle"
+   ]
+  },
+  "horse_equipment_saddle_extra_trait_unique": {
+   "horse_wear": {
+    "moving": 0.5,
+    "when_hit": true
+   },
+   "max": 450.0,
+   "recipe": "DCR_HorseEquipment_Saddle_ExtraTrait_Unique",
+   "repair": {
+    "cash": 160.0,
+    "materials": {
+     "leather_t4": 16.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 70.0,
+    "HorseTrait_BondExpMulti": 0.2
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Horse_Saddle"
+   ]
+  },
+  "horse_equipment_saddle_tier1": {
+   "horse_wear": {
+    "moving": 0.5,
+    "when_hit": true
+   },
+   "max": 100.0,
+   "recipe": "DCR_HorseEquipment_Saddle_Tier1",
+   "stats": {
+    "DamageReduction": 20.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Horse_Saddle"
+   ]
+  },
+  "horse_equipment_saddle_tier2": {
+   "horse_wear": {
+    "moving": 0.5,
+    "when_hit": true
+   },
+   "max": 150.0,
+   "recipe": "DCR_HorseEquipment_Saddle_Tier2",
+   "repair": {
+    "cash": 60.0,
+    "materials": {
+     "leather": 40.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 30.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Horse_Saddle"
+   ]
+  },
+  "horse_equipment_saddle_tier3": {
+   "horse_wear": {
+    "moving": 0.5,
+    "when_hit": true
+   },
+   "max": 225.0,
+   "recipe": "DCR_HorseEquipment_Saddle_Tier3",
+   "repair": {
+    "cash": 100.0,
+    "materials": {
+     "leather_t3": 20.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 50.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Horse_Saddle"
+   ]
+  },
+  "horse_equipment_saddle_tier4": {
+   "horse_wear": {
+    "moving": 0.5,
+    "when_hit": true
+   },
+   "max": 400.0,
+   "recipe": "DCR_HorseEquipment_Saddle_Tier4",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "leather_t4": 15.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 70.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Horse_Saddle"
+   ]
+  },
+  "horse_equipment_shoes_tier1": {
+   "horse_wear": {
+    "moving": 1.0,
+    "when_hit": false
+   },
+   "max": 100.0,
+   "recipe": "DCR_HorseEquipment_Shoes_Tier1",
+   "stats": {
+    "HorseTrait_GallopSpeedMulti": 0.1
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Horse_Shoes"
+   ]
+  },
+  "inventory_expansion_fishing_bag_t2": {
+   "only": [
+    "FishingBag"
+   ],
+   "recipe": "DCR_InventoryExpansion_FishingBag_T2",
+   "slot_count": 8,
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_Fishing"
+   ]
+  },
+  "inventory_expansion_fishing_bag_t3": {
+   "only": [
+    "FishingBag"
+   ],
+   "recipe": "DCR_InventoryExpansion_FishingBag_T3",
+   "slot_count": 16,
+   "tier": "STUI_ETier_3",
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_Fishing"
+   ]
+  },
+  "inventory_expansion_hunting_bag_t2": {
+   "only": [
+    "HuntingBag"
+   ],
+   "recipe": "DCR_InventoryExpansion_HuntingBag_T2",
+   "slot_count": 12,
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_Hunting"
+   ]
+  },
+  "inventory_expansion_hunting_bag_t3": {
+   "only": [
+    "HuntingBag"
+   ],
+   "recipe": "DCR_InventoryExpansion_HuntingBag_T3",
+   "slot_count": 18,
+   "tier": "STUI_ETier_3",
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_Hunting"
+   ]
+  },
+  "inventory_expansion_hunting_bag_t4": {
+   "only": [
+    "HuntingBag"
+   ],
+   "recipe": "DCR_InventoryExpansion_HuntingBag_T4",
+   "slot_count": 24,
+   "tier": "STUI_ETier_4",
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_Hunting"
+   ]
+  },
+  "inventory_expansion_mining_legendary": {
+   "only": [
+    "Ore"
+   ],
+   "recipe": "DCR_InventoryExpansion_Mining_Legendary",
+   "slot_count": 18,
+   "tier": "STUI_ETier_4",
+   "types": [
+    "PlayerInventory_Expansion"
+   ]
+  },
+  "inventory_expansion_pv_p": {
+   "never": [
+    "pv_p_token"
+   ],
+   "recipe": "DCR_InventoryExpansion_PvP",
+   "slot_count": 2,
+   "types": [
+    "PlayerInventory_Expansion",
+    "PlayerInventory_PvP"
+   ]
+  },
+  "label_test": {
+   "recipe": "DCR_Item_LabelTest",
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ]
+  },
+  "molotov_t3": {
+   "recipe": "DCR_Weapon_Molotov_T3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "molotov_t4": {
+   "recipe": "DCR_Weapon_Molotov_T4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "pants_legion_sangre": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Pants_01_LegionSangre_01",
+   "mesh_3p_number": 3320,
+   "recipe": "DCR_Apparel_Pants_LegionSangre",
+   "repair": {
+    "cash": 120.0,
+    "materials": {
+     "leather_t4": 10.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.08,
+    "DamageReduction": 14.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pants_t0": {
+   "max": 100.0,
+   "mesh_3p": "MMO_Pants_02_Survivor_01",
+   "mesh_3p_number": 4787,
+   "recipe": "DCR_Apparel_Pants_T0",
+   "tier": "STUI_ETier_0",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pants_t1": {
+   "max": 100.0,
+   "mesh_3p": "MMO_Pants_01_Frontier_01",
+   "mesh_3p_number": 1207,
+   "recipe": "DCR_Apparel_Pants_T1",
+   "repair": {
+    "cash": 10.0,
+    "materials": {
+     "cloth": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 6.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pants_t2": {
+   "max": 150.0,
+   "mesh_3p": "MMO_Pants_01_Prospector_Player_02",
+   "mesh_3p_number": 2807,
+   "recipe": "DCR_Apparel_Pants_T2",
+   "repair": {
+    "cash": 30.0,
+    "materials": {
+     "leather": 20.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pants_t3": {
+   "max": 225.0,
+   "mesh_3p": "MMO_Pants_01_Gunslinger_Player_04",
+   "mesh_3p_number": 9026,
+   "recipe": "DCR_Apparel_Pants_T3",
+   "repair": {
+    "cash": 55.0,
+    "materials": {
+     "leather_t3": 10.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 10.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pants_t4": {
+   "max": 400.0,
+   "mesh_3p": "MMO_Pants_02_FormalLong_Player_01",
+   "mesh_3p_number": 5621,
+   "recipe": "DCR_Apparel_Pants_T4",
+   "repair": {
+    "cash": 120.0,
+    "materials": {
+     "leather_t4": 10.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 14.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Pants"
+   ]
+  },
+  "pickaxe_base": {
+   "max": 400.0,
+   "recipe": "DCR_Tool_Pickaxe_Base",
+   "repair": {
+    "cash": 10.0,
+    "materials": {}
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_legendary_thrown": {
+   "max": 800.0,
+   "recipe": "DCR_Tool_Pickaxe_Legendary_Thrown",
+   "repair": {
+    "cash": 140.0,
+    "materials": {
+     "steel_bar": 14.0
+    }
+   },
+   "stats": {
+    "MiningSize": 1.2,
+    "MiningStrength": 30.0,
+    "MiningYield": 0.6
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t1": {
+   "max": 300.0,
+   "recipe": "DCR_Tool_Pickaxe_T1",
+   "repair": {
+    "cash": 10.0,
+    "materials": {
+     "timber_base": 15.0
+    }
+   },
+   "stats": {
+    "MiningStrength": 1.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t2": {
+   "max": 450.0,
+   "recipe": "DCR_Tool_Pickaxe_T2",
+   "repair": {
+    "cash": 15.0,
+    "materials": {
+     "iron_bar": 5.0
+    }
+   },
+   "stats": {
+    "MiningSize": 0.5,
+    "MiningStrength": 3.0,
+    "MiningYield": 0.15
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t3": {
+   "max": 500.0,
+   "recipe": "DCR_Tool_Pickaxe_T3",
+   "repair": {
+    "cash": 40.0,
+    "materials": {
+     "bronze_bar": 5.0
+    }
+   },
+   "stats": {
+    "MiningSize": 0.75,
+    "MiningStrength": 9.0,
+    "MiningYield": 0.3
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t4": {
+   "max": 550.0,
+   "recipe": "DCR_Tool_Pickaxe_T4",
+   "repair": {
+    "cash": 100.0,
+    "materials": {
+     "steel_bar": 10.0
+    }
+   },
+   "stats": {
+    "MiningSize": 1.0,
+    "MiningStrength": 27.0,
+    "MiningYield": 0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t999_diamond_debug_new": {
+   "max": 1000000.0,
+   "recipe": "DCR_Tool_Pickaxe_T999_DiamondDebugNew",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 20.0
+    }
+   },
+   "stats": {
+    "MiningSize": 10.0,
+    "MiningStrength": 1.0,
+    "MiningYield": 0.5
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t999_gold_debug_new": {
+   "max": 1000000.0,
+   "recipe": "DCR_Tool_Pickaxe_T999_GoldDebugNew",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 20.0
+    }
+   },
+   "stats": {
+    "MiningSize": 1.0,
+    "MiningStrength": 27.0,
+    "MiningYield": 0.5
+   },
+   "tier": "STUI_ETier_5",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t999_hardened_diamond_debug_new": {
+   "max": 1000000.0,
+   "recipe": "DCR_Tool_Pickaxe_T999_HardenedDiamondDebugNew",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 20.0
+    }
+   },
+   "stats": {
+    "MiningSize": 10.0,
+    "MiningStrength": 100.0,
+    "MiningYield": 0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pickaxe_t999_no_dmg_debug": {
+   "max": 1000000.0,
+   "recipe": "DCR_Tool_Pickaxe_T999_NoDmgDebug",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "steel_bar": 20.0
+    }
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Mining"
+   ]
+  },
+  "pistol_double_action": {
+   "max": 140.0,
+   "recipe": "DCR_Weapon_PistolDoubleAction",
+   "repair": {
+    "cash": 75.0,
+    "materials": {
+     "bronze_bar": 10.0
+    }
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Secondary"
+   ]
+  },
+  "pistol_great_bison_unique": {
+   "max": 140.0,
+   "recipe": "DCR_Weapon_Pistol_GreatBison_Unique",
+   "repair": {
+    "cash": 450.0,
+    "materials": {
+     "gold_bar": 3.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Secondary"
+   ]
+  },
+  "pistol_single_action": {
+   "max": 140.0,
+   "recipe": "DCR_Weapon_PistolSingleAction",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "iron_bar": 8.0
+    }
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Secondary"
+   ]
+  },
+  "powder_pistol": {
+   "max": 50.0,
+   "recipe": "DCR_Weapon_PowderPistol",
+   "repair": {
+    "cash": 15.0,
+    "materials": {
+     "iron_bar": 3.0
+    }
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Secondary"
+   ]
+  },
+  "powder_rifle": {
+   "max": 50.0,
+   "recipe": "DCR_Weapon_PowderRifle",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "iron_bar": 4.0
+    }
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "recurve_bow": {
+   "max": 125.0,
+   "recipe": "DCR_Weapon_RecurveBow",
+   "repair": {
+    "cash": 37.0,
+    "materials": {
+     "timber_rare": 15.0
+    }
+   },
+   "stats": {
+    "Weapon_ReloadSprint": 1.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "rifle_bolt_action": {
+   "max": 60.0,
+   "recipe": "DCR_Weapon_RifleBoltAction",
+   "repair": {
+    "cash": 150.0,
+    "materials": {
+     "steel_bar": 20.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "rifle_breech_loader": {
+   "max": 100.0,
+   "recipe": "DCR_Weapon_RifleBreechLoader",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "iron_bar": 8.0
+    }
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "rifle_lever_action": {
+   "max": 150.0,
+   "recipe": "DCR_Weapon_RIfleLeverAction",
+   "repair": {
+    "cash": 82.0,
+    "materials": {
+     "bronze_bar": 13.0
+    }
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "rifle_repeater": {
+   "max": 125.0,
+   "recipe": "DCR_Weapon_RifleRepeater",
+   "repair": {
+    "cash": 32.0,
+    "materials": {
+     "copper_bar": 8.0
+    }
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "shirt_black_panther_unique": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Shirt_05_Frontier_01_1p",
+   "mesh_3p": "MMO_Shirt_05_Frontier_01",
+   "mesh_3p_number": 3398,
+   "recipe": "DCR_Apparel_Shirt_BlackPanther_Unique",
+   "repair": {
+    "cash": 310.0,
+    "materials": {
+     "leather_t3": 40.0
+    }
+   },
+   "stats": {
+    "AISightAcquireScalar": -0.5,
+    "AISightAcquireScalarNight": -0.33,
+    "DamageIncrease_UnawareTarget": 1.0,
+    "DamageReduction": 15.0,
+    "FootstepVolumeMulti": -0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_legion_sangre": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Shirt_01_LegionSangre_01_1p",
+   "mesh_3p": "MMO_Shirt_01_LegionSangre_01",
+   "recipe": "DCR_Apparel_Shirt_LegionSangre",
+   "repair": {
+    "cash": 155.0,
+    "materials": {
+     "leather_t4": 13.0
+    }
+   },
+   "stats": {
+    "DamageIncrease_Humanoids": 0.1,
+    "DamageReduction": 17.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_t0": {
+   "max": 100.0,
+   "mesh_1p": "MMO_Shirt_01_Survivor_01_1p",
+   "mesh_1p_number": 5986,
+   "mesh_3p": "MMO_Shirt_01_Survivor_01",
+   "mesh_3p_number": 2601,
+   "recipe": "DCR_Apparel_Shirt_T0",
+   "tier": "STUI_ETier_0",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_t1": {
+   "max": 100.0,
+   "mesh_1p": "MMO_Shirt_05_Frontier_02_1p",
+   "mesh_1p_number": 2655,
+   "mesh_3p": "MMO_Shirt_05_Frontier_02",
+   "mesh_3p_number": 1830,
+   "recipe": "DCR_Apparel_Shirt_T1",
+   "repair": {
+    "cash": 10.0,
+    "materials": {
+     "cloth": 5.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 7.0
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_t2": {
+   "max": 150.0,
+   "mesh_1p": "MMO_Shirt_01_Prospector_02_1p",
+   "mesh_1p_number": 3060,
+   "mesh_3p": "MMO_Shirt_01_Prospector_02",
+   "mesh_3p_number": 2813,
+   "recipe": "DCR_Apparel_Shirt_T2",
+   "repair": {
+    "cash": 40.0,
+    "materials": {
+     "leather": 25.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 8.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_t3": {
+   "max": 225.0,
+   "mesh_1p": "MMO_Shirt_01_Gunslinger_01_1p",
+   "mesh_1p_number": 9915,
+   "mesh_3p": "MMO_Shirt_01_Gunslinger_01",
+   "mesh_3p_number": 5234,
+   "recipe": "DCR_Apparel_Shirt_T3",
+   "repair": {
+    "cash": 70.0,
+    "materials": {
+     "leather_t3": 13.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 12.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shirt_t4": {
+   "max": 400.0,
+   "mesh_1p": "MMO_Shirt_01_Gunslinger_14_1p",
+   "mesh_1p_number": 7445,
+   "mesh_3p": "MMO_Shirt_01_Gunslinger_14",
+   "mesh_3p_number": 3202,
+   "recipe": "DCR_Apparel_Shirt_T4",
+   "repair": {
+    "cash": 155.0,
+    "materials": {
+     "leather_t4": 13.0
+    }
+   },
+   "stats": {
+    "DamageReduction": 17.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Apparel_Shirt"
+   ]
+  },
+  "shotgun_double_barrel": {
+   "max": 60.0,
+   "recipe": "DCR_Weapon_ShotgunDoubleBarrel",
+   "repair": {
+    "cash": 66.0,
+    "materials": {
+     "bronze_bar": 10.0
+    }
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "shotgun_pump": {
+   "max": 100.0,
+   "recipe": "DCR_Weapon_ShotgunPump",
+   "repair": {
+    "cash": 113.0,
+    "materials": {
+     "steel_bar": 15.0
+    }
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "skinning_knife_butcher_unique": {
+   "max": 60.0,
+   "recipe": "DCR_Tool_SkinningKnife_Butcher_Unique",
+   "repair": {
+    "cash": 180.0,
+    "materials": {
+     "steel_bar": 18.0
+    }
+   },
+   "stats": {
+    "Skinning_AlwaysDropsSpecialtyMeat": 1.0,
+    "Skinning_DropsHQPelt": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_IncreasedHQPelt": 1.0,
+    "Skinning_IncreasedSpecialtyMeat": 4.0,
+    "Skinning_IncreasedSpecialtyPart": 1.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Skin"
+   ]
+  },
+  "skinning_knife_t1": {
+   "max": 25.0,
+   "recipe": "DCR_Tool_SkinningKnife_T1",
+   "repair": {
+    "cash": 5.0,
+    "materials": {
+     "timber_base": 5.0
+    }
+   },
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Tool_Skin"
+   ]
+  },
+  "skinning_knife_t2": {
+   "max": 35.0,
+   "recipe": "DCR_Tool_SkinningKnife_T2",
+   "repair": {
+    "cash": 25.0,
+    "materials": {
+     "iron_bar": 10.0
+    }
+   },
+   "stats": {
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_DropsSpecialtyPart": 1.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Tool_Skin"
+   ]
+  },
+  "skinning_knife_t3": {
+   "max": 40.0,
+   "recipe": "DCR_Tool_SkinningKnife_T3",
+   "repair": {
+    "cash": 90.0,
+    "materials": {
+     "bronze_bar": 9.0
+    }
+   },
+   "stats": {
+    "Skinning_DropsHQPelt": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_IncreasedSpecialtyMeat": 1.0,
+    "Skinning_IncreasedSpecialtyPart": 0.4
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Tool_Skin"
+   ]
+  },
+  "skinning_knife_t4": {
+   "max": 50.0,
+   "recipe": "DCR_Tool_SkinningKnife_T4",
+   "repair": {
+    "cash": 180.0,
+    "materials": {
+     "steel_bar": 18.0
+    }
+   },
+   "stats": {
+    "Skinning_DropsHQPelt": 1.0,
+    "Skinning_DropsSpecialtyMeat": 1.0,
+    "Skinning_DropsSpecialtyPart": 1.0,
+    "Skinning_IncreasedHQPelt": 1.0,
+    "Skinning_IncreasedSpecialtyMeat": 4.0,
+    "Skinning_IncreasedSpecialtyPart": 1.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Tool_Skin"
+   ]
+  },
+  "spear": {
+   "max": 130.0,
+   "recipe": "DCR_Weapon_Spear",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "spear_white_stag_unique": {
+   "max": 100.0,
+   "recipe": "DCR_Weapon_Spear_WhiteStag_Unique",
+   "repair": {
+    "cash": 400.0,
+    "materials": {
+     "steel_bar": 40.0
+    }
+   },
+   "stats": {
+    "Weapon_HeadshotMulti_Thrown": 0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Primary"
+   ]
+  },
+  "storage_box_common_t1": {
+   "recipe": "DCR_StorageBox_Common_T1",
+   "slot_count": 18,
+   "tier": "STUI_ETier_1",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "storage_box_common_t2": {
+   "recipe": "DCR_StorageBox_Common_T2",
+   "slot_count": 30,
+   "tier": "STUI_ETier_2",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "storage_box_common_t3": {
+   "recipe": "DCR_StorageBox_Common_T3",
+   "slot_count": 36,
+   "tier": "STUI_ETier_3",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "storage_box_common_t4": {
+   "recipe": "DCR_StorageBox_Common_T4",
+   "slot_count": 42,
+   "tier": "STUI_ETier_4",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "storage_box_rare_t3": {
+   "recipe": "DCR_StorageBox_Rare_T3",
+   "slot_count": 42,
+   "tier": "STUI_ETier_3",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "storage_box_rare_t4": {
+   "recipe": "DCR_StorageBox_Rare_T4",
+   "slot_count": 48,
+   "tier": "STUI_ETier_4",
+   "types": [
+    "CabinetContainer"
+   ]
+  },
+  "test_equip_item": {
+   "recipe": "DCR_TestEquipItem",
+   "types": [
+    "Apparel_Gloves"
+   ]
+  },
+  "tomahawk_base": {
+   "recipe": "DCR_Weapon_Tomahawk_Base",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "tomahawk_legendary_throwing_knives": {
+   "recipe": "DCR_Weapon_Tomahawk_Legendary_ThrowingKnives",
+   "stats": {
+    "Weapon_HeadshotMulti_Thrown": 0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "tomahawk_t1": {
+   "recipe": "DCR_Weapon_Tomahawk_T1",
+   "tier": "STUI_ETier_1",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "tomahawk_t2": {
+   "recipe": "DCR_Weapon_Tomahawk_T2",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "tomahawk_t3": {
+   "recipe": "DCR_Weapon_Tomahawk_T3",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "tomahawk_t4": {
+   "recipe": "DCR_Weapon_Tomahawk_T4",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "Weapon_Auxiliary"
+   ]
+  },
+  "torch": {
+   "max": 100.0,
+   "recipe": "DCR_Weapon_Torch",
+   "types": [
+    "Light"
+   ]
+  },
+  "weapon_lantern": {
+   "max": 200.0,
+   "recipe": "DCR_Weapon_Lantern",
+   "types": [
+    "Light"
+   ]
+  },
+  "weapon_mod_da_pistol_counterweight": {
+   "recipe": "DCR_WeaponMod_DAPistol_Counterweight",
+   "stats": {
+    "Weapon_RateOfFireMulti": 0.2,
+    "Weapon_RecoilMulti": -0.75
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_dual_wield": {
+   "recipe": "DCR_WeaponMod_DAPistol_DualWield",
+   "stats": {
+    "Weapon_EquipmentSlotOverride_Primary": 1.0
+   },
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_large_caliber": {
+   "recipe": "DCR_WeaponMod_DAPistol_LargeCaliber",
+   "stats": {
+    "Weapon_DamageMulti": 0.5,
+    "Weapon_IncreaseMaxAmmoFlat": -2.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_large_cylinder": {
+   "recipe": "DCR_WeaponMod_DAPistol_LargeCylinder",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 2.0
+   },
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_light_stock": {
+   "recipe": "DCR_WeaponMod_DAPistol_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_long_barrel": {
+   "recipe": "DCR_WeaponMod_DAPistol_LongBarrel",
+   "stats": {
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.5,
+    "Weapon_RangeIncreaseMulti": 0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_da_pistol_speed_loader": {
+   "recipe": "DCR_WeaponMod_DAPistol_SpeedLoader",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_DAPistol"
+   ]
+  },
+  "weapon_mod_recurve_bow_custom_grip": {
+   "recipe": "DCR_WeaponMod_RecurveBow_CustomGrip",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_recurve_bow_focused_sight": {
+   "recipe": "DCR_WeaponMod_RecurveBow_FocusedSight",
+   "stats": {
+    "Weapon_ADSZoomMulti": 0.3,
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_recurve_bow_heavy_limbs": {
+   "recipe": "DCR_WeaponMod_RecurveBow_HeavyLimbs",
+   "stats": {
+    "Weapon_ChargeSpeedMulti": -0.3,
+    "Weapon_DamageMulti": 0.2,
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.2
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_recurve_bow_light_limbs": {
+   "recipe": "DCR_WeaponMod_RecurveBow_LightLimbs",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.6
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_recurve_bow_speed_string": {
+   "recipe": "DCR_WeaponMod_RecurveBow_SpeedString",
+   "stats": {
+    "Weapon_ChargeSpeedMulti": 0.3
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_recurve_bow_stealth_string": {
+   "recipe": "DCR_WeaponMod_RecurveBow_StealthString",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_RecurveBow"
+   ]
+  },
+  "weapon_mod_repeater_carbine_ammo_increase": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_AmmoIncrease",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 3.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_repeater_carbine_bayonet": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_Bayonet",
+   "stats": {
+    "MeleeDamageMulti": 4.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_repeater_carbine_light_stock": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_repeater_carbine_long_barrel": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_LongBarrel",
+   "stats": {
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.5,
+    "Weapon_RangeIncreaseMulti": 0.5
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_repeater_carbine_overpressure_rounds": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_OverpressureRounds",
+   "stats": {
+    "Weapon_DamageMulti": 0.15,
+    "Weapon_DurabilityLossMulti": 0.5
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_repeater_carbine_speed_loader": {
+   "recipe": "DCR_WeaponMod_RepeaterCarbine_SpeedLoader",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ]
+  },
+  "weapon_mod_rifle_ammo_increase": {
+   "recipe": "DCR_WeaponMod_Rifle_AmmoIncrease",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 5.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_bolt_greased_bolt": {
+   "recipe": "DCR_WeaponMod_RifleBolt_GreasedBolt",
+   "stats": {
+    "Weapon_RateOfFireMulti": 0.25
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_RifleBolt"
+   ]
+  },
+  "weapon_mod_rifle_bolt_large_ammo_tube": {
+   "recipe": "DCR_WeaponMod_RifleBolt_LargeAmmoTube",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 2.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_RifleBolt"
+   ]
+  },
+  "weapon_mod_rifle_bolt_light_scope": {
+   "recipe": "DCR_WeaponMod_RifleBolt_LightScope",
+   "stats": {
+    "Weapon_ADSTimeMulti": -0.5,
+    "Weapon_ADSZoomMulti": -0.35
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_RifleBolt"
+   ]
+  },
+  "weapon_mod_rifle_bolt_light_stock": {
+   "recipe": "DCR_WeaponMod_RifleBolt_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_RifleBolt"
+   ]
+  },
+  "weapon_mod_rifle_bolt_power_stock": {
+   "recipe": "DCR_WeaponMod_RifleBolt_PowerStock",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_RifleBolt"
+   ]
+  },
+  "weapon_mod_rifle_fast_receiver": {
+   "recipe": "DCR_WeaponMod_Rifle_FastReceiver",
+   "stats": {
+    "Weapon_RateOfFireMulti": 0.25
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_light_stock": {
+   "recipe": "DCR_WeaponMod_Rifle_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_long_barrel": {
+   "recipe": "DCR_WeaponMod_Rifle_LongBarrel",
+   "stats": {
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.5,
+    "Weapon_RangeIncreaseMulti": 0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_reload_speed": {
+   "recipe": "DCR_WeaponMod_Rifle_ReloadSpeed",
+   "stats": {
+    "Weapon_ReloadSpeedMulti": 0.3
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_scope": {
+   "recipe": "DCR_WeaponMod_Rifle_Scope",
+   "stats": {
+    "Weapon_ADSZoomMulti": 0.35
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_rifle_spring_lever": {
+   "recipe": "DCR_WeaponMod_Rifle_SpringLever",
+   "stats": {
+    "Weapon_SpreadMulti": -0.3
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "weapon_mod_sa_pistol_custom_grip": {
+   "recipe": "DCR_WeaponMod_SAPistol_CustomGrip",
+   "stats": {
+    "Weapon_SpreadMulti": -0.5
+   },
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_sa_pistol_large_cylinder": {
+   "recipe": "DCR_WeaponMod_SAPistol_LargeCylinder",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 2.0
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_sa_pistol_long_barrel": {
+   "recipe": "DCR_WeaponMod_SAPistol_LongBarrel",
+   "stats": {
+    "Weapon_ProjectileSpeedIncreaseMulti": 0.5,
+    "Weapon_RangeIncreaseMulti": 0.5
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_sa_pistol_polished_cylinder": {
+   "recipe": "DCR_WeaponMod_SAPistol_PolishedCylinder",
+   "stats": {
+    "Weapon_ReloadSpeedMulti": 0.3
+   },
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_sa_pistol_quick_draw_grip": {
+   "recipe": "DCR_WeaponMod_SAPistol_QuickDrawGrip",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_sa_pistol_quick_hammer": {
+   "recipe": "DCR_WeaponMod_SAPistol_QuickHammer",
+   "tier": "STUI_ETier_2",
+   "types": [
+    "ItemMod_SAPistol"
+   ]
+  },
+  "weapon_mod_shotgun_db_choke": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_Choke",
+   "stats": {
+    "Weapon_SpreadMulti": -0.35
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_db_custom_grip": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_CustomGrip",
+   "stats": {
+    "Weapon_Shotguns_NoIncreasedSpread": 1.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_db_light_stock": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_db_linked_hammers": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_LinkedHammers",
+   "stats": {
+    "Weapon_Shotguns_NumExtraShotsFired": 1.0
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_db_sawed_off": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_SawedOff",
+   "stats": {
+    "Weapon_DrawAndStowTimeMulti": -0.5,
+    "Weapon_EquipmentSlotOverride_Secondary": 1.0,
+    "Weapon_SpreadMulti": 0.5
+   },
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_db_shell_ejector": {
+   "recipe": "DCR_WeaponMod_ShotgunDB_ShellEjector",
+   "tier": "STUI_ETier_3",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_shotgun_pump_choke": {
+   "recipe": "DCR_WeaponMod_ShotgunPump_Choke",
+   "stats": {
+    "Weapon_SpreadMulti": -0.35
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ]
+  },
+  "weapon_mod_shotgun_pump_large_ammo_tube": {
+   "recipe": "DCR_WeaponMod_ShotgunPump_LargeAmmoTube",
+   "stats": {
+    "Weapon_IncreaseMaxAmmoFlat": 2.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ]
+  },
+  "weapon_mod_shotgun_pump_light_stock": {
+   "recipe": "DCR_WeaponMod_ShotgunPump_LightStock",
+   "stats": {
+    "Weapon_ADSMovementSpeedMulti": 0.4,
+    "Weapon_ADSTimeMulti": -0.5
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ]
+  },
+  "weapon_mod_shotgun_pump_slugs": {
+   "recipe": "DCR_WeaponMod_ShotgunPump_Slugs",
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ]
+  },
+  "weapon_mod_shotgun_pump_snap_port": {
+   "recipe": "DCR_WeaponMod_ShotgunPump_SnapPort",
+   "stats": {
+    "Weapon_ReloadSprint": 1.0
+   },
+   "tier": "STUI_ETier_4",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ]
+  },
+  "weapon_mod_test1": {
+   "recipe": "DCR_WeaponMod_Test1",
+   "types": [
+    "ItemMod_Shotgun"
+   ]
+  },
+  "weapon_mod_test2": {
+   "recipe": "DCR_WeaponMod_Test2",
+   "types": [
+    "ItemMod_Rifle"
+   ]
+  },
+  "wooden_bow": {
+   "max": 150.0,
+   "recipe": "DCR_Weapon_WoodenBow",
+   "repair": {
+    "cash": 5.0,
+    "materials": {
+     "timber_base": 5.0
+    }
+   },
+   "stats": {
+    "Weapon_ReloadSprint": 1.0
+   },
+   "types": [
+    "Weapon_Primary"
+   ]
+  }
+ },
+ "materials_not_in_the_item_list": [],
+ "rules": {
+  "defense_cap": 100.0,
+  "defense_quality_bonus": [
+   0.0,
+   1.0,
+   2.0,
+   3.0
+  ],
+  "glider_broken_fall": 1500.0,
+  "glider_wear_per_second": 1.0,
+  "horse_slots_open_at_bond_level": {
+   "back": 6,
+   "saddle": 2,
+   "shoes": 4
+  },
+  "horse_wear_rate": {
+   "canter": 0.01,
+   "gallop": 0.025
+  },
+  "start_clothes": [
+   "pants_t0",
+   "shirt_t0"
+  ]
+ },
+ "slots": {
+  "apparel_boots": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Boots",
+   "types": [
+    "Apparel_Boots"
+   ],
+   "ui_name": "EquipmentSlot_Boots"
+  },
+  "apparel_coat": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Coat",
+   "types": [
+    "Apparel_Coat"
+   ],
+   "ui_name": "EquipmentSlot_Coat"
+  },
+  "apparel_gloves": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Gloves",
+   "types": [
+    "Apparel_Gloves"
+   ],
+   "ui_name": "EquipmentSlot_Gloves"
+  },
+  "apparel_hat": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Hat",
+   "types": [
+    "Apparel_Hat"
+   ],
+   "ui_name": "EquipmentSlot_Hat"
+  },
+  "apparel_pants": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Pants",
+   "types": [
+    "Apparel_Pants"
+   ],
+   "ui_name": "EquipmentSlot_Pants"
+  },
+  "apparel_shirt": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Apparel_Shirt",
+   "types": [
+    "Apparel_Shirt"
+   ],
+   "ui_name": "EquipmentSlot_Shirt"
+  },
+  "glider": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Glider",
+   "types": [
+    "Glider"
+   ],
+   "ui_name": "EquipmentSlot_Glider"
+  },
+  "horse": {
+   "order": 10.0,
+   "recipe": "DCR_EquipmentSlot_Horse",
+   "types": [
+    "Horse"
+   ],
+   "ui_name": "EquipmentSlot_Horse"
+  },
+  "horse_back": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Horse_Back",
+   "types": [
+    "Horse_Back"
+   ],
+   "ui_name": "EquipmentSlot_Back"
+  },
+  "horse_bridle": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Horse_Bridle",
+   "types": [
+    "Horse_Bridle"
+   ],
+   "ui_name": "EquipmentSlot_Bridle"
+  },
+  "horse_saddle": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Horse_Saddle",
+   "types": [
+    "Horse_Saddle"
+   ],
+   "ui_name": "EquipmentSlot_Saddle"
+  },
+  "horse_shoes": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Horse_Shoes",
+   "types": [
+    "Horse_Shoes"
+   ],
+   "ui_name": "EquipmentSlot_Shoes"
+  },
+  "itemmod_dapistol": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_DAPistol",
+   "types": [
+    "ItemMod_DAPistol"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_recurvebow": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_RecurveBow",
+   "types": [
+    "ItemMod_RecurveBow"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_repeatercarbine": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_RepeaterCarbine",
+   "types": [
+    "ItemMod_RepeaterCarbine"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_rifle": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_Rifle",
+   "types": [
+    "ItemMod_Rifle"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_riflebolt": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_RifleBolt",
+   "types": [
+    "ItemMod_RifleBolt"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_sapistol": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_SAPistol",
+   "types": [
+    "ItemMod_SAPistol"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_shotgun": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_Shotgun",
+   "types": [
+    "ItemMod_Shotgun"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "itemmod_shotgunpump": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_ItemMod_ShotgunPump",
+   "types": [
+    "ItemMod_ShotgunPump"
+   ],
+   "ui_name": "EquipmentSlot_Mod"
+  },
+  "light": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Light",
+   "types": [
+    "Light"
+   ],
+   "ui_name": "EquipmentSlot_Light"
+  },
+  "tool_fishing": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Tool_Fishing",
+   "types": [
+    "Tool_Fishing"
+   ],
+   "ui_name": "EquipmentSlot_ToolFishing"
+  },
+  "tool_heals": {
+   "order": 1.0,
+   "recipe": "DCR_EquipmentSlot_Tool_Heals",
+   "types": [
+    "Tool_Heals"
+   ],
+   "ui_name": "EquipmentSlot_Heals"
+  },
+  "tool_mining": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Tool_Mining",
+   "types": [
+    "Tool_Mining"
+   ],
+   "ui_name": "EquipmentSlot_ToolMining"
+  },
+  "tool_skinning": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Tool_Skinning",
+   "types": [
+    "Tool_Skin"
+   ],
+   "ui_name": "EquipmentSlot_ToolSkinning"
+  },
+  "tool_test": {
+   "order": -1.0,
+   "recipe": "DCR_EquipmentSlot_Tool_Test",
+   "types": [
+    "Test"
+   ],
+   "ui_name": null
+  },
+  "tool_wood": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Tool_Wood",
+   "types": [
+    "Tool_Wood"
+   ],
+   "ui_name": "EquipmentSlot_ToolWood"
+  },
+  "weapon_ammo_arrows": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_Arrows",
+   "types": [
+    "Weapon_Ammo_Arrows"
+   ],
+   "ui_name": null
+  },
+  "weapon_ammo_blackpowder": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_BlackPowder",
+   "types": [
+    "Weapon_Ammo_BlackPowder"
+   ],
+   "ui_name": null
+  },
+  "weapon_ammo_fishingbait": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_FishingBait",
+   "types": [
+    "Weapon_Ammo_FishingBait"
+   ],
+   "ui_name": null
+  },
+  "weapon_ammo_pistol": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_Pistol",
+   "types": [
+    "Weapon_Ammo_Pistol"
+   ],
+   "ui_name": null
+  },
+  "weapon_ammo_rifle": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_Rifle",
+   "types": [
+    "Weapon_Ammo_Rifle"
+   ],
+   "ui_name": null
+  },
+  "weapon_ammo_shotgun": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Ammo_Shotgun",
+   "types": [
+    "Weapon_Ammo_Shotgun"
+   ],
+   "ui_name": null
+  },
+  "weapon_auxiliary": {
+   "order": 4.0,
+   "recipe": "DCR_EquipmentSlot_Weapon_Auxiliary",
+   "types": [
+    "Weapon_Auxiliary"
+   ],
+   "ui_name": "EquipmentSlot_AuxWeapon"
+  },
+  "weapon_melee": {
+   "order": 3.0,
+   "recipe": "DCR_EquipmentSlot_Weapon_Melee",
+   "types": [
+    "Weapon_Melee"
+   ],
+   "ui_name": "EquipmentSlot_MeleeWeapon"
+  },
+  "weapon_primary1": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Primary1",
+   "types": [
+    "Weapon_Primary"
+   ],
+   "ui_name": "EquipmentSlot_PrimaryWeapon1"
+  },
+  "weapon_primary2": {
+   "order": null,
+   "recipe": "DCR_EquipmentSlot_Weapon_Primary2",
+   "types": [
+    "Weapon_Primary"
+   ],
+   "ui_name": "EquipmentSlot_PrimaryWeapon2"
+  },
+  "weapon_secondary": {
+   "order": 2.0,
+   "recipe": "DCR_EquipmentSlot_Weapon_Secondary",
+   "types": [
+    "Weapon_Secondary"
+   ],
+   "ui_name": "EquipmentSlot_SecondaryWeapon"
+  }
+ },
+ "sources": {
+  "buffs": "ITF_IBuffProvider.BuffsIn; the numbers from the DCR_Buff_* recipe and the script it plays",
+  "glider": "ITF_IGlider.SpeedMulti, TerminalVelocity; ground_launch: DR_Glider_Legendary_VerticalBoost",
+  "horse_slots": "ITF_IHorseBags.NumSlots",
+  "horse_traits": "the traits that are not IsNegative (all_STUI.txt, kind STU_HorseTrait) and their Effects: DR_Component_GrantRandomHorseTrait picks one of them at random",
+  "horse_wear": "ITF_IHorseEquipment.DurabilityLossWhileMovingScalar, LosesDurabilityWhenMountDamaged",
+  "max": "ITF_IDurability.BaseMaxDurability",
+  "mesh_3p": "ITF_IComponent_Clothing.InMeshMixerObject3P",
+  "mesh_3p_number": "the mesh object's number in Alta.adic, by its name in data/decode_names.json (MEASURED); absent: it has none",
+  "never": "ITF_IItemContainer.BaseItemFilter.DisallowedTypes",
+  "only": "ITF_IItemContainer.BaseItemFilter.RequiredTypes_Any of the bag's recipe; bag_filters lists the items whose ITF_IItem.Filters has that word",
+  "repair": "ITF_IDurability.RepairRecipe (Currency_Repair, Material_Repair)",
+  "rules": "defense_cap: DR_Attributes state 3. defense_quality_bonus: the steps of C_Quality_ArmorDamageReductionBonus (MEASURED, game-side 09); which quality has which step is INFERRED. start_clothes: DR_PlayerContainers actions 55 to 58. horse_slots_open_at_bond_level: DR_Horse BondRewards. horse_wear_rate: DR_Component_HorseEquipment actions 25, 26. glider_*: DR_Glider states 3 to 6 and action 13; GliderOwner state 14 (1500 when broken).",
+  "slot_count": "ITF_IItemContainer.InitialSlotCount",
+  "slots": "DCR_EquipmentSlot_*: ITF_IEquipmentSlot.EquipTypes, UISlotName",
+  "stats": "STU_AltaStat_Value lists of the recipe (which list: not kept)",
+  "types": "ITF_IEquipable.ValidEquipTypes of the item's recipe"
+ }
+}

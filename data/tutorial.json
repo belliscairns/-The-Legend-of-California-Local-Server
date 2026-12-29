@@ -1,0 +1,718 @@
+{
+ "about": "The game's own tutorial tips, in its own order. Game data: small table, extracted offline on 23 December 2026 from the owner's own files. Everything under 'game', and name/text/trigger/count/optional/netid, is READ; everything under 'server' is this server's own reading of it (INFERRED): which event of ds/world/events.py stands for the game's trigger. Note: project-status/swarm-findings/progression-2026-12-23/tutorial.md",
+ "read_from": {
+  "order": "STUI_TutorialTipsList.Tips (emulator_out/swarm4/game-side/reader/out/all_STUI.txt)",
+  "tips": "the CRI_ assets under /Game/Alta/Gameplay/Systems/Tutorial/TutorialTips (classes AltaCriteria, AltaCriteriaObjective, AltaCriteriaTriggerCondition; members from the class dump)",
+  "texts": "string table Content (emulator_out/swarm4/downed/hud/Content.utf8.csv)",
+  "netid": "alta-local-server/data/decode_names.json (the game's number dictionary Alta.adic)",
+  "script": "emulator_out/swarm4/game-side/reader/out/DR_TutorialTips.txt"
+ },
+ "script": {
+  "name": "DR_TutorialTips",
+  "netid": 2886,
+  "on": "the player's body (DR_PlayerBody state 136 creates it)",
+  "setting": "DSS_ShowTutorial",
+  "saved": [
+   "CompletedTips"
+  ],
+  "inward_distance": 3000,
+  "seconds_before_done": 2,
+  "cheats": [
+   "Tutorial.Complete",
+   "Tutorial.CompleteAll"
+  ]
+ },
+ "return": {
+  "name": "Head Back to Safety",
+  "objective": "Return to a Tier 1 area",
+  "description": "You've wandered into a more dangerous area. Follow the marker back to Tier 1.",
+  "marker_title": "Tier 1",
+  "marker_subtitle": "Return to a Tier 1 area",
+  "marker": "DR_NavigationMarker_TutorialReturn",
+  "marker_netid": 4135
+ },
+ "tips": [
+  {
+   "key": "TutorialTip_LootBeachDebris",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_LootBeachDebris",
+   "netid": 4569,
+   "name": "Loot Debris",
+   "name_key": "TutorialTip_LootBeachDebris.Name",
+   "objectives": [
+    {
+     "text": "Loot Debris from the beach",
+     "text_key": "TutorialTip_LootBeachDebris.Objectives.0.OverrideText",
+     "trigger": "CRD_Interact",
+     "count": 3,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_WorldObject",
+      "Types": [
+       "STUI_TWorldObjectType_BeachDebris"
+      ]
+     },
+     "server": {
+      "events": [
+       "loot",
+       "gather"
+      ],
+      "source": [
+       "debris",
+       "beach_debris",
+       "beach debris"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_Spear",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_Spear",
+   "netid": 4632,
+   "name": "Craft a Spear",
+   "name_key": "TutorialTip_Spear.Name",
+   "objectives": [
+    {
+     "text": "Equip a Spear",
+     "text_key": "TutorialTip_Spear.Objectives.0.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Weapon_Spear"
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "keys": [
+        "spear"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Open the Crafting Panel",
+     "text_key": "TutorialTip_Spear.Objectives.1.OverrideText",
+     "trigger": "CRD_Custom",
+     "count": 1,
+     "optional": true,
+     "watch_script": [
+      "DR_TutorialTIp_WatchCraftingPanel"
+     ],
+     "game": {
+      "condition": "STU_CriteriaCondition_Custom",
+      "Identifier": "STUI_ECustomCriteriaId_OpenCraftingPanel"
+     },
+     "server": {
+      "panel": "crafting"
+     }
+    },
+    {
+     "text": "Gather Wood",
+     "text_key": "TutorialTip_Spear.Objectives.2.OverrideText",
+     "trigger": "CRD_ItemEntersInventory",
+     "count": 5,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Timber_Base"
+     },
+     "server": {
+      "events": [
+       "gather",
+       "loot",
+       "craft",
+       "buy"
+      ],
+      "item": {
+       "keys": [
+        "timber_base"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Craft a Spear",
+     "text_key": "TutorialTip_Spear.Objectives.3.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Weapon_Spear"
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "keys": [
+        "spear"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_Heal",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_Heal",
+   "netid": 4809,
+   "name": "Heal Yourself",
+   "name_key": "TutorialTip_Heal.Name",
+   "objectives": [
+    {
+     "text": "Equip a Bandage",
+     "text_key": "TutorialTip_Heal.Objectives.0.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Tool_Bandage_T2"
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "keys": [
+        "bandage_t2"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Gather Cloth",
+     "text_key": "TutorialTip_Heal.Objectives.1.OverrideText",
+     "trigger": "CRD_ItemEntersInventory",
+     "count": 4,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Item_Cloth"
+     },
+     "server": {
+      "events": [
+       "gather",
+       "loot",
+       "craft",
+       "buy"
+      ],
+      "item": {
+       "keys": [
+        "cloth"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Craft a Bandage",
+     "text_key": "TutorialTip_Heal.Objectives.2.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Tool_Bandage_T2"
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "keys": [
+        "bandage_t2"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_Axe",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_Axe",
+   "netid": 4813,
+   "name": "Equip an Axe",
+   "name_key": "TutorialTip_Axe.Name",
+   "objectives": [
+    {
+     "text": "Equip an Axe",
+     "text_key": "TutorialTip_Axe.Objectives.0.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Tool_Axe"
+      ]
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "sort": "axe"
+      }
+     }
+    },
+    {
+     "text": "Craft an Axe",
+     "text_key": "TutorialTip_Axe.Objectives.1.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Tool_Axe"
+      ]
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "sort": "axe"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_SkinAnimal",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_SkinAnimal",
+   "netid": 4808,
+   "name": "Skin an Animal",
+   "name_key": "TutorialTip_SkinAnimal.Name",
+   "objectives": [
+    {
+     "text": "Skin an Animal",
+     "text_key": "TutorialTip_SkinAnimal.Objectives.0.OverrideText",
+     "trigger": "CRD_Skin",
+     "count": 1,
+     "optional": false,
+     "game": {},
+     "server": {
+      "events": [
+       "skin",
+       "gather"
+      ],
+      "source": [
+       "body"
+      ]
+     }
+    },
+    {
+     "text": "Craft a Skinning Knife",
+     "text_key": "TutorialTip_SkinAnimal.Objectives.1.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Tool_SkinningKnife_T1"
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "keys": [
+        "skinning_knife_t1"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Kill an Animal",
+     "text_key": "TutorialTip_SkinAnimal.Objectives.2.OverrideText",
+     "trigger": "CRD_Eliminate",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Agent",
+      "Types": [
+       "STUI_TAgentType_Critter"
+      ]
+     },
+     "server": {
+      "events": [
+       "kill"
+      ],
+      "kind": "animal"
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_Eat",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_Eat",
+   "netid": 4769,
+   "name": "Eat Something",
+   "name_key": "TutorialTip_Eat.Name",
+   "objectives": [
+    {
+     "text": "Eat Food",
+     "text_key": "TutorialTip_Eat.Objectives.0.OverrideText",
+     "trigger": "CRD_Consume",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Food"
+      ]
+     },
+     "server": {
+      "events": [
+       "eat"
+      ],
+      "item": {
+       "kind": "food"
+      }
+     }
+    },
+    {
+     "text": "Craft a Campfire",
+     "text_key": "TutorialTip_Eat.Objectives.1.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_ProcessingStation_Campfire"
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "keys": [
+        "processing_station_campfire"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Place a Campfire",
+     "text_key": "TutorialTip_Eat.Objectives.2.OverrideText",
+     "trigger": "CRD_Place",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_ProcessingStation_Campfire"
+     },
+     "server": {
+      "events": [
+       "place"
+      ],
+      "item": {
+       "keys": [
+        "processing_station_campfire"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Cook Food",
+     "text_key": "TutorialTip_Eat.Objectives.3.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Food"
+      ]
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "kind": "food"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_GearUp",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_GearUp",
+   "netid": 4687,
+   "name": "Gear Up",
+   "name_key": "TutorialTip_GearUp.Name",
+   "objectives": [
+    {
+     "text": "Equip a Bow",
+     "text_key": "TutorialTip_GearUp.Objectives.0.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Bow"
+      ]
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "sort": "bow"
+      }
+     }
+    },
+    {
+     "text": "Craft Arrows",
+     "text_key": "TutorialTip_GearUp.Objectives.1.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 5,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Arrow"
+      ]
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "sort": "arrows"
+      }
+     }
+    },
+    {
+     "text": "Equip a Frontier Shirt",
+     "text_key": "TutorialTip_GearUp.Objectives.2.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Shirt"
+      ],
+      "Tier": [
+       ">=",
+       1
+      ]
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "sort": "shirt",
+       "tier": [
+        ">=",
+        1
+       ]
+      }
+     }
+    },
+    {
+     "text": "Equip Frontier Pants",
+     "text_key": "TutorialTip_GearUp.Objectives.3.OverrideText",
+     "trigger": "CRD_Equip",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Types": [
+       "STU_TItemType_Pants"
+      ],
+      "Tier": [
+       ">=",
+       1
+      ]
+     },
+     "server": {
+      "events": [
+       "equip"
+      ],
+      "item": {
+       "sort": "pants",
+       "tier": [
+        ">=",
+        1
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_KillLoot",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_KillLoot",
+   "netid": 4801,
+   "name": "Fight the Outlanders",
+   "name_key": "TutorialTip_KillLoot.Name",
+   "objectives": [
+    {
+     "text": "Kill Outlanders",
+     "text_key": "TutorialTip_KillLoot.Objectives.0.OverrideText",
+     "trigger": "CRD_Eliminate",
+     "count": 3,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Agent",
+      "Types": [
+       "STUI_TAgentType_Humanoid"
+      ],
+      "Tier": [
+       "==",
+       1
+      ]
+     },
+     "server": {
+      "events": [
+       "kill"
+      ],
+      "kind": "person",
+      "tier": [
+       "==",
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTip_Camp",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTip_Camp",
+   "netid": 4738,
+   "name": "Establish Camp",
+   "name_key": "TutorialTip_Camp.Name",
+   "objectives": [
+    {
+     "text": "Place a Tent",
+     "text_key": "TutorialTip_Camp.Objectives.0.OverrideText",
+     "trigger": "CRD_Build",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Building",
+      "BuildingType": "STUI_TBuildingType_Camp"
+     },
+     "server": {
+      "events": [
+       "place"
+      ],
+      "item": {
+       "keys": [
+        "building_tent"
+       ]
+      }
+     }
+    },
+    {
+     "text": "Craft a Tent",
+     "text_key": "TutorialTip_Camp.Objectives.1.OverrideText",
+     "trigger": "CRD_Craft",
+     "count": 1,
+     "optional": true,
+     "game": {
+      "condition": "STU_CriteriaCondition_Item",
+      "Item": "DCR_Building_Tent"
+     },
+     "server": {
+      "events": [
+       "craft"
+      ],
+      "item": {
+       "keys": [
+        "building_tent"
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTips_OpenChallengesPanel",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTips_OpenChallengesPanel",
+   "netid": 4740,
+   "name": "Open Challenges Panel <action id=\"Journal\"/>",
+   "name_key": "TutorialTips_OpenChallengesPanel.Name",
+   "objectives": [
+    {
+     "text": "Open the Personal Progress Panel <action id=\"Challenges_Personal\"/>",
+     "text_key": "TutorialTips_OpenChallengesPanel.Objectives.0.OverrideText",
+     "trigger": "CRD_Custom",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Custom",
+      "Identifier": "STUI_ECustomCriteriaId_OpenChallengePanel_Personal"
+     },
+     "server": {
+      "panel": "challenges_personal"
+     }
+    },
+    {
+     "text": "Open the Company Progress Panel <action id=\"Challenges_Party\"/>",
+     "text_key": "TutorialTips_OpenChallengesPanel.Objectives.1.OverrideText",
+     "trigger": "CRD_Custom",
+     "count": 1,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Custom",
+      "Identifier": "STUI_ECustomCriteriaId_OpenChallengePanel_Party"
+     },
+     "server": {
+      "panel": "challenges_party"
+     }
+    }
+   ]
+  },
+  {
+   "key": "TutorialTips_CompleteCompanyChallenges",
+   "asset": "/Game/Alta/Gameplay/Systems/Tutorial/TutorialTips/CRI_TutorialTips_CompleteCompanyChallenges",
+   "netid": 4594,
+   "name": "Complete Tier I",
+   "name_key": "TutorialTips_CompleteCompanyChallenges.Name",
+   "objectives": [
+    {
+     "text": "Complete Company Challenges",
+     "text_key": "TutorialTips_OpenChallengesPanel.Objectives.2.OverrideText",
+     "trigger": "CRD_Custom",
+     "count": 7,
+     "optional": false,
+     "game": {
+      "condition": "STU_CriteriaCondition_Custom",
+      "Identifier": "STUI_ECustomCriteriaId_OpenChallengePanel_CompletePartyChallenges"
+     },
+     "server": {
+      "events": [
+       "challenge"
+      ],
+      "challenge": {
+       "set": "company",
+       "tier": 1
+      }
+     }
+    }
+   ],
+   "watch_script": [
+    "DR_TutorialTIp_WatchChallengePanel"
+   ]
+  }
+ ],
+ "texts_without_a_tip": {
+  "TutorialTip_Backpack.Name": "Upgrade Backpack",
+  "TutorialTip_Backpack.Objectives.0.Description": "Explore Tier 1 areas to find Outposts where you can buy a Backpack upgrade along with other supplies. Outposts are only open during the day.",
+  "TutorialTip_Backpack.Objectives.0.OverrideText": "Purchase a Backpack from an Outpost",
+  "TutorialTip_Backpack.Objectives.1.OverrideText": "Use a Backpack to upgrade",
+  "TutorialTip_KillLoot.Objectives.1.OverrideText": "Gather Canvas Scraps"
+ }
+}

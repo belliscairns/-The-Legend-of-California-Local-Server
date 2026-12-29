@@ -1,0 +1,398 @@
+{
+"Ammo Box": [
+"Content",
+"LootContainer_Chest_AmmoCrate.Name"
+],
+"Bear": [
+"Content",
+"Decoration_BearStatue.Name"
+],
+"Bedroll": [
+"Content",
+"Furniture_Bedroll.Name"
+],
+"Bird Nest": [
+"Content",
+"LootContainer_BirdNest.Name"
+],
+"Blast Furnace": [
+"Content",
+"ProcessingStation_BlastFurnace.Name"
+],
+"Braced Storage Box": [
+"Content",
+"StorageBox_Common_T3.Name"
+],
+"Butcher Crate": [
+"Content",
+"LootContainer_Flavor_ButcherCrate.Name"
+],
+"Cabinet": [
+"Content",
+"Furniture_Cabinet.Name"
+],
+"Camp Cot": [
+"Content",
+"Furniture_CampCot.Name"
+],
+"Camp Storage": [
+"Content",
+"StorageCrate.Name"
+],
+"Camp Supplies": [
+"Content",
+"LootContainer_CampSupplies.Name"
+],
+"Campfire": [
+"Content",
+"ProcessingStation_Campfire.Name"
+],
+"Cast Iron Skillet": [
+"Content",
+"Furniture_Skillet.Name"
+],
+"Cave Truffle": [
+"Content",
+"LootContainer_Cave_Mushroom.Name"
+],
+"Ceiling Sconce": [
+"Content",
+"Decoration_Lighting_SconceCeiling_A2.Name"
+],
+"Closed. Open at 7": [
+"Content",
+"ClosedSign.Name"
+],
+"Construction Pile": [
+"Content",
+"LootContainer_Flavor_ConstructionPile.Name"
+],
+"Contraband Cache": [
+"Content",
+"LootContainer_Chest_PvP.Name"
+],
+"Dining Chair": [
+"Content",
+"Furniture_DiningChair.Name"
+],
+"Double Bed": [
+"Content",
+"Furniture_Bed_Double.Name"
+],
+"Double Cabinet": [
+"Content",
+"Furniture_Cabinet_Double.Name"
+],
+"Double Stamp Mill": [
+"Content",
+"ProcessingStation_StampMill_Double.Name"
+],
+"Dr. Li's Apothercary Chest": [
+"Content",
+"StorageBox_Rare_T4.Name"
+],
+"Drafting Table": [
+"Content",
+"DraftingTable.Name"
+],
+"Dutch Oven": [
+"Content",
+"Furniture_DutchOven.Name"
+],
+"Food Crate": [
+"Content",
+"LootContainer_Chest_FoodCrate.Name"
+],
+"Four-poster Bed": [
+"Content",
+"Furniture_Bed_Poster.Name"
+],
+"Framed Photograph: \"": [
+"Content",
+"Furniture_PictureFrame_03.Name"
+],
+"Frontier Cookbook": [
+"Content",
+"Furniture_Cookbook.Name"
+],
+"Hideout Stash": [
+"Content",
+"LootContainer_Chest_HideoutStash.Name"
+],
+"Hunting Trophy Mount": [
+"Content",
+"Furniture_TrophyPlaque_AnimalHead.Name"
+],
+"Industrial Furnace": [
+"Content",
+"ProcessingStation_IndustrialFurnace.Name"
+],
+"Iron Stove": [
+"Content",
+"ProcessingStation_Stove.Name"
+],
+"Kiln": [
+"Content",
+"ProcessingStation_Kiln.Name"
+],
+"Kitchen Mill": [
+"Content",
+"ProcessingStation_GrainMill.Name"
+],
+"Kitchen Stove": [
+"Content",
+"ProcessingStation_KitchenStove.Name"
+],
+"Lantern (A)": [
+"Content",
+"Decoration_Lighting_Lantern_A.Name"
+],
+"Lantern (B)": [
+"Content",
+"Decoration_Lighting_OS_Lantern_A.Name"
+],
+"Log Holder": [
+"Content",
+"LogHolder.Name"
+],
+"Log Sled": [
+"Content",
+"LogSled.Name"
+],
+"Long Sconce Cable": [
+"Content",
+"Decoration_Lighting_SconceCeiling_Cable_2m.Name"
+],
+"Lost Sailor's Footlocker": [
+"Content",
+"StorageBox_Rare_T3.Name"
+],
+"Lumber Pile": [
+"Content",
+"LootContainer_Flavor_LumberPile.Name"
+],
+"Mailbox": [
+"Content",
+"Mailbox.Name"
+],
+"Makeshift Storage Box": [
+"Content",
+"StorageBox_Common_T1.Name"
+],
+"Makeshift Workbench": [
+"Content",
+"Workbench_Cabin.Name"
+],
+"Manage Stables": [
+"Content",
+"Item_PlayerStables_Controller.Name"
+],
+"Medical Supplies": [
+"Content",
+"LootContainer_Flavor_MedSupplies.Name"
+],
+"Medium Chest": [
+"Content",
+"LootContainer_Chest_Medium.Name"
+],
+"Mine Cart": [
+"Content",
+"LootContainer_Flavor_MineCrate.Name"
+],
+"Molcajete": [
+"Content",
+"Furniture_Molcajete.Name"
+],
+"Mysterious Box": [
+"Content",
+"LootContainer_Bundle_LegendaryGlider.Name"
+],
+"Nightstand": [
+"Content",
+"Furniture_Nightstand.Name"
+],
+"Ore Bucket": [
+"Content",
+"LootContainer_Flavor_MineBucket.Name"
+],
+"Outpost Bed": [
+"Content",
+"Outpost_Bed_Iron.Name"
+],
+"Pantry": [
+"Content",
+"StorageCabinet_Remote_Pantry.Name"
+],
+"Pastry Board": [
+"Content",
+"Furniture_PastryBoard.Name"
+],
+"Pedal Powered Saw": [
+"Content",
+"ProcessingStation_Saw_PedalPowered.Name"
+],
+"Player Piano": [
+"Content",
+"Furniture_Piano.Name"
+],
+"Primitive Furnace": [
+"Content",
+"ProcessingStation_PrimitiveFurnace.Name"
+],
+"Primitive Tanning Rack": [
+"Content",
+"ProcessingStation_TanningRack.Name"
+],
+"Rectangular Dining Table": [
+"Content",
+"Furniture_DiningTable_Rectangle_Large.Name"
+],
+"Reinforced Storage Box": [
+"Content",
+"StorageBox_Common_T4.Name"
+],
+"Research Station": [
+"Content",
+"ResearchStation.Name"
+],
+"Rocking Chair": [
+"Content",
+"Furniture_RockingChair.Name"
+],
+"Salvage Station": [
+"Content",
+"SalvageStation.Name"
+],
+"Sawmill": [
+"Content",
+"ProcessingStation_SawMill.Name"
+],
+"Ship's Treasure": [
+"Content",
+"SPOI_ShipwreckLoot.Name"
+],
+"Shipping Bin": [
+"Content",
+"ShippingBin.Name"
+],
+"Short Sconce Cable": [
+"Content",
+"Decoration_Lighting_SconceCeiling_Cable_1m.Name"
+],
+"Sign": [
+"Content",
+"Sign_Blank.Name"
+],
+"Single Bed": [
+"Content",
+"Furniture_Bed_Single.Name"
+],
+"Small Chest": [
+"Content",
+"LootContainer_Chest_Small.Name"
+],
+"Smelting Bin": [
+"Content",
+"StorageCabinet_Remote_SmeltingBin.Name"
+],
+"Stagecoach": [
+"Content",
+"Stagecoach_Ranch.Name"
+],
+"Stamp Mill": [
+"Content",
+"ProcessingStation_StampMill.Name"
+],
+"Stolen Coins": [
+"Content",
+"SPOI_SafehouseLoot.Name"
+],
+"Storage Cabinet": [
+"Content",
+"StorageCabinet.Name"
+],
+"Storage Cabinet Remote": [
+"Content",
+"StorageCabinet_Remote_StorageShed.Name"
+],
+"Stronghold Chest": [
+"Content",
+"LootContainer_POI_MainChest.Name"
+],
+"Sturdy Storage Box": [
+"Content",
+"StorageBox_Common_T2.Name"
+],
+"Supply Box": [
+"Content",
+"LootContainer_Chest_SupplyBox.Name"
+],
+"TEMP Player Tent Placeable": [
+"Content",
+"Temp_PlayerTentCustomizable.Name"
+],
+"Table Lamp": [
+"Content",
+"Prop_Lamp_Table.Name"
+],
+"Tanning Rack": [
+"Content",
+"ProcessingStation_TanningRackLarge.Name"
+],
+"Template": [
+"Content",
+"FurnitureTemplate.Name"
+],
+"Tent": [
+"Content",
+"Building_Tent.Name"
+],
+"Tiffany Lamp": [
+"Content",
+"Prop_Lamp_Tiffany.Name"
+],
+"Toolbox": [
+"Content",
+"LootContainer_Flavor_Toolbox.Name"
+],
+"Trading Post Sign": [
+"Content",
+"TradingPost_Sign.Name"
+],
+"Wall Lamp": [
+"Content",
+"Furniture_WallLight_01.Name"
+],
+"War Chest": [
+"Content",
+"LootContainer_InvasionDungeon_MainChest.Name"
+],
+"Wardrobe": [
+"Content",
+"Furniture_Wardrobe.Name"
+],
+"Wash Basin": [
+"Content",
+"Furniture_Cabinet_Sink.Name"
+],
+"Weapon Modification Table": [
+"Content",
+"WeaponModBench.Name"
+],
+"Weapon Wall Mount": [
+"Content",
+"Furniture_TrophyPlaque_GunMount.Name"
+],
+"Wood Pile": [
+"Content",
+"LootContainer_Flavor_WoodPile.Name"
+],
+"Woodworking Table": [
+"Content",
+"CarpenterBench.Name"
+],
+"Workbench": [
+"Content",
+"Workbench.Name"
+]
+}

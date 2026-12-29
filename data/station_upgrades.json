@@ -1,0 +1,1062 @@
+{
+ "about": "READ: IUpgradeable.Upgrades of the game's processing stations (all_DCR.txt), by emulator_out/swarm6/events/extract_upgrades.py. speed adds to 1, lanes adds to 1; the other stats have the game's names.",
+ "stations": {
+  "processing_station_blast_furnace": {
+   "asset": "DCR_ProcessingStation_BlastFurnace",
+   "line": 39414,
+   "count": 5,
+   "upgrades": [
+    {
+     "title": "Bronze Tuyere Jackets (+20% Speed)",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "bronze_bar",
+       30.0
+      ],
+      [
+       "silver_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       15.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Charging Hopper Gates (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "bronze_bar",
+       50.0
+      ],
+      [
+       "silver_bar",
+       20.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Gold-Lined Airflow Control Valves (+20% Speed)",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "gold_bar",
+       5.0
+      ],
+      [
+       "silver_bar",
+       25.0
+      ],
+      [
+       "component_building_common",
+       60.0
+      ]
+     ]
+    },
+    {
+     "title": "Steel Skip Hoist Support Rail (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "steel_bar",
+       25.0
+      ],
+      [
+       "silver_bar",
+       50.0
+      ],
+      [
+       "component_building_rare_t4",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Quartz Refractory Lining (+30% Speed)",
+     "stats": {
+      "speed": 0.3
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "glass_fragment",
+       50.0
+      ],
+      [
+       "silver_bar",
+       35.0
+      ],
+      [
+       "component_building_common",
+       100.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_industrial_furnace": {
+   "asset": "DCR_ProcessingStation_IndustrialFurnace",
+   "line": 39666,
+   "count": 11,
+   "upgrades": [
+    {
+     "title": "Ironclad Bellows (+20% Crafting Speed)",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "iron_bar",
+       10.0
+      ],
+      [
+       "lead_bar",
+       5.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    },
+    {
+     "title": "Iron Studded Muffle Sleeve (Recipes: Silver Bar, Gold Bar)",
+     "stats": {},
+     "recipes": [
+      "metal_silver_bar",
+      "metal_gold_bar"
+     ],
+     "costs": [
+      [
+       "leather",
+       30.0
+      ],
+      [
+       "iron_bar",
+       6.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Lead-Balanced Hopper Frame (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "lead_bar",
+       5.0
+      ],
+      [
+       "silver_bar",
+       5.0
+      ],
+      [
+       "component_building_common",
+       10.0
+      ]
+     ]
+    },
+    {
+     "title": "Alloy Crucible Holes (Recipes: Tin Bar, Bronze Bar)",
+     "stats": {},
+     "recipes": [
+      "metal_tin_bar",
+      "metal_bronze"
+     ],
+     "costs": [
+      [
+       "copper_bar",
+       10.0
+      ],
+      [
+       "silver_bar",
+       4.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Silver-Tipped Blast Nozzles (-20% Fuel Consumption)",
+     "stats": {
+      "ModFuelConsumption": -0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "silver_bar",
+       5.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Copper Coil Heat Circulator (+30% Speed))",
+     "stats": {
+      "speed": 0.3
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "copper_bar",
+       5.0
+      ],
+      [
+       "silver_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       10.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Valve Seats (+40% Speed)",
+     "stats": {
+      "speed": 0.4
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "bronze_bar",
+       10.0
+      ],
+      [
+       "component_building_common",
+       20.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Expansion Rails (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "bronze_bar",
+       20.0
+      ],
+      [
+       "silver_bar",
+       30.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Precision Feeder Contacts (+50% Speed)",
+     "stats": {
+      "speed": 0.5
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "silver_bar",
+       15.0
+      ],
+      [
+       "glass_fragment",
+       10.0
+      ],
+      [
+       "component_building_common",
+       30.0
+      ]
+     ]
+    },
+    {
+     "title": "Steel Stack Extension (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "steel_bar",
+       15.0
+      ],
+      [
+       "silver_bar",
+       30.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Gold-Plated Valve Seats (+60% Speed)",
+     "stats": {
+      "speed": 0.6
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "gold_bar",
+       5.0
+      ],
+      [
+       "silver_bar",
+       35.0
+      ],
+      [
+       "component_building_common",
+       30.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_kiln": {
+   "asset": "DCR_ProcessingStation_Kiln",
+   "line": 39836,
+   "count": 6,
+   "upgrades": [
+    {
+     "title": "Iron Heating Hoppers (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "iron_bar",
+       12.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    },
+    {
+     "title": "Hide Reinforced Insulation (+25% Speed)",
+     "stats": {
+      "speed": 0.25
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "leather_t3",
+       10.0
+      ],
+      [
+       "copper_bar",
+       8.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Syngas Recirculator (-40% Fuel Consumption)",
+     "stats": {
+      "ModFuelConsumption": -0.4
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_rare",
+       15.0
+      ],
+      [
+       "silver_bar",
+       5.0
+      ],
+      [
+       "component_building_common",
+       10.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Annealing Chamber (Recipe: Glass Pane)",
+     "stats": {},
+     "recipes": [
+      "glass_glass_fragment"
+     ],
+     "costs": [
+      [
+       "bronze_bar",
+       10.0
+      ],
+      [
+       "silver_bar",
+       5.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Refractive Plating (Recipe: Coke)",
+     "stats": {},
+     "recipes": [
+      "fire_coke"
+     ],
+     "costs": [
+      [
+       "bronze_bar",
+       25.0
+      ],
+      [
+       "gold_bar",
+       4.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Cylindrical Steel Retort Array (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "steel_bar",
+       15.0
+      ],
+      [
+       "tallow",
+       10.0
+      ],
+      [
+       "component_building_common",
+       15.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_saw_mill": {
+   "asset": "DCR_ProcessingStation_SawMill",
+   "line": 40112,
+   "count": 7,
+   "upgrades": [
+    {
+     "title": "Iron Braced Supports (+1 Logs Queued)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "lumber_base",
+       60.0
+      ],
+      [
+       "iron_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    },
+    {
+     "title": "Copper-Tipped Saw Blades (+100% Speed)",
+     "stats": {
+      "speed": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "copper_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       15.0
+      ]
+     ]
+    },
+    {
+     "title": "High Friction Belt (+15% Specialty Wood Yield)",
+     "stats": {
+      "Crafting_NamedWoodChanceMult": 0.15
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "leather_t3",
+       20.0
+      ],
+      [
+       "silver_bar",
+       5.0
+      ],
+      [
+       "sap",
+       4.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze-forged Saw Blades (+100% Speed)",
+     "stats": {
+      "speed": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_special_finewood",
+       40.0
+      ],
+      [
+       "bronze_bar",
+       10.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    },
+    {
+     "title": "Angled Log Guides (+25% Specialty Wood Yield)",
+     "stats": {
+      "Crafting_NamedWoodChanceMult": 0.25
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_rare",
+       20.0
+      ],
+      [
+       "component_building_common",
+       15.0
+      ]
+     ]
+    },
+    {
+     "title": "Steel Cast Hopper (+1 Logs Queued)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_special_finewood",
+       75.0
+      ],
+      [
+       "steel_bar",
+       20.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Pressurized Speed Adjuster (+25% Overall Yield)",
+     "stats": {
+      "Crafting_AddProcessingYieldScalar": 0.25
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_special_redwood",
+       75.0
+      ],
+      [
+       "gold_bar",
+       5.0
+      ],
+      [
+       "component_building_rare_t4",
+       2.0
+      ],
+      [
+       "sap",
+       5.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_saw_pedal_powered_old_automatic": {
+   "asset": "DCR_ProcessingStation_Saw_PedalPowered_OldAutomatic",
+   "line": 40283,
+   "count": 4,
+   "upgrades": [
+    {
+     "title": "Iron Braced Supports (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "iron_bar",
+       10.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    },
+    {
+     "title": "Copper-Tipped Saw Blades (+100% Speed)",
+     "stats": {
+      "speed": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "copper_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       15.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Cast Hopper (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "bronze_bar",
+       10.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Steel-forged Saw Blades (+100% Speed)",
+     "stats": {
+      "speed": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "steel_bar",
+       10.0
+      ],
+      [
+       "component_building_common",
+       5.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_stamp_mill": {
+   "asset": "DCR_ProcessingStation_StampMill",
+   "line": 40352,
+   "count": 7,
+   "upgrades": [
+    {
+     "title": "Sturdy Iron Flywheel (+20% Processing Speed)",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "iron_bar",
+       30.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Copper Treated Stamps (Recipe: Crush Limestone)",
+     "stats": {},
+     "recipes": [
+      "crush_stone_t2"
+     ],
+     "costs": [
+      [
+       "copper_bar",
+       10.0
+      ],
+      [
+       "component_tool_common_t2_t3",
+       10.0
+      ]
+     ]
+    },
+    {
+     "title": "Copper Lined Feed Box (+1 Slot)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "copper_bar",
+       15.0
+      ],
+      [
+       "component_building_rare_t2_t3",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Plated Support Beams (Recipe: Crush Basalt)",
+     "stats": {},
+     "recipes": [
+      "crush_stone_t3"
+     ],
+     "costs": [
+      [
+       "bronze_bar",
+       10.0
+      ],
+      [
+       "component_tool_common_t2_t3",
+       15.0
+      ],
+      [
+       "stone_t2",
+       25.0
+      ]
+     ]
+    },
+    {
+     "title": "Bronze Reinforced Stamp Heads (Recipe: Crush Dense Iron Ore)",
+     "stats": {},
+     "recipes": [
+      "crush_pure_iron_ore"
+     ],
+     "costs": [
+      [
+       "bronze_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       10.0
+      ],
+      [
+       "stone_t3",
+       35.0
+      ]
+     ]
+    },
+    {
+     "title": "Hardened Steel Stamps (Recipe: Crush Granite)",
+     "stats": {},
+     "recipes": [
+      "crush_stone_t4"
+     ],
+     "costs": [
+      [
+       "steel_bar",
+       10.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Gold Engine Contacts (+30% Processing Speed)",
+     "stats": {
+      "speed": 0.3
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "gold_bar",
+       3.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_stamp_mill_double": {
+   "asset": "DCR_ProcessingStation_StampMill_Double",
+   "line": 40468,
+   "count": 3,
+   "upgrades": [
+    {
+     "title": "+20% Processing Speed",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "iron_bar",
+       30.0
+      ],
+      [
+       "component_weapon_rare_t1_t2_t3",
+       3.0
+      ]
+     ]
+    },
+    {
+     "title": "+1 Slot",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "copper_bar",
+       15.0
+      ],
+      [
+       "component_building_common",
+       20.0
+      ]
+     ]
+    },
+    {
+     "title": "+50% Processing Speed",
+     "stats": {
+      "speed": 0.5
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "gold_bar",
+       1.0
+      ],
+      [
+       "component_building_common",
+       20.0
+      ]
+     ]
+    }
+   ]
+  },
+  "processing_station_tanning_rack_large": {
+   "asset": "DCR_ProcessingStation_TanningRackLarge",
+   "line": 40654,
+   "count": 7,
+   "upgrades": [
+    {
+     "title": "Fur Tiered Rack (+20% Speed)",
+     "stats": {
+      "speed": 0.2
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "rare_fur",
+       3.0
+      ],
+      [
+       "lumber_base",
+       75.0
+      ],
+      [
+       "component_building_common",
+       20.0
+      ]
+     ]
+    },
+    {
+     "title": "Brine Mixing Basin (Recipe: Salt-Cured Leather)",
+     "stats": {},
+     "recipes": [
+      "tanning_leather_t3"
+     ],
+     "costs": [
+      [
+       "rare_antler",
+       5.0
+      ],
+      [
+       "tallow",
+       25.0
+      ],
+      [
+       "salt",
+       5.0
+      ],
+      [
+       "component_building_common",
+       10.0
+      ]
+     ]
+    },
+    {
+     "title": "Large Stretching Frame (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "lumber_base",
+       100.0
+      ],
+      [
+       "rare_antler",
+       3.0
+      ],
+      [
+       "rare_fur",
+       2.0
+      ]
+     ]
+    },
+    {
+     "title": "Feather Peg Rack (+40% Speed)",
+     "stats": {
+      "speed": 0.4
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "rare_feather_raptor",
+       5.0
+      ],
+      [
+       "bone",
+       100.0
+      ],
+      [
+       "component_building_common",
+       25.0
+      ]
+     ]
+    },
+    {
+     "title": "Horn Tallow Applicator (Recipe: Renderhide Leather)",
+     "stats": {},
+     "recipes": [
+      "tanning_leather_t4",
+      "tanning_condition_leather_t4"
+     ],
+     "costs": [
+      [
+       "rare_horn",
+       5.0
+      ],
+      [
+       "leather_strap",
+       50.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ]
+     ]
+    },
+    {
+     "title": "Striped Support Beam (+1 Lane)",
+     "stats": {
+      "lanes": 1.0
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "timber_special_finewood",
+       100.0
+      ],
+      [
+       "rare_antler",
+       4.0
+      ],
+      [
+       "component_building_rare_t4",
+       1.0
+      ],
+      [
+       "component_building_common",
+       25.0
+      ]
+     ]
+    },
+    {
+     "title": "Lined Focusing Lens (+40% Speed)",
+     "stats": {
+      "speed": 0.4
+     },
+     "recipes": [],
+     "costs": [
+      [
+       "component_building_rare_t4",
+       1.0
+      ],
+      [
+       "rare_fur",
+       5.0
+      ],
+      [
+       "glass_fragment",
+       10.0
+      ],
+      [
+       "component_building_common",
+       50.0
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

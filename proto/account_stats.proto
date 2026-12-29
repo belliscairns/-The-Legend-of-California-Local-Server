@@ -1,0 +1,104 @@
+// Recovered from embedded FileDescriptorProto in AltaClient-Win64-Test.exe
+// SEEN: file offset 217100896 (0xcf0b260), serialized length 2598 bytes.
+// Names, field numbers, labels and types are copied from the descriptor; nothing added.
+// Message/field comments are not present in the descriptor (no SourceCodeInfo).
+syntax = "proto3";
+
+package headframe.gateway.v1;
+
+option csharp_namespace = "Headframe.Gateway.Proto";
+
+enum AccountStatsAcquireOutcomeProto {
+  ACCOUNT_STATS_ACQUIRE_OUTCOME_PROTO_UNSPECIFIED = 0;
+  ACCOUNT_STATS_ACQUIRE_OUTCOME_PROTO_ACQUIRED = 1;
+  ACCOUNT_STATS_ACQUIRE_OUTCOME_PROTO_HELD_BY_OTHER = 2;
+}
+
+enum AccountStatsWriteOutcomeProto {
+  ACCOUNT_STATS_WRITE_OUTCOME_PROTO_UNSPECIFIED = 0;
+  ACCOUNT_STATS_WRITE_OUTCOME_PROTO_APPLIED = 1;
+  ACCOUNT_STATS_WRITE_OUTCOME_PROTO_STALE_SEQUENCE = 2;
+}
+
+enum AccountStatsReleaseOutcomeProto {
+  ACCOUNT_STATS_RELEASE_OUTCOME_PROTO_UNSPECIFIED = 0;
+  ACCOUNT_STATS_RELEASE_OUTCOME_PROTO_RELEASED = 1;
+  ACCOUNT_STATS_RELEASE_OUTCOME_PROTO_NOT_HELD = 2;
+}
+
+message AccountStatKeyProto {
+  string domain = 1;
+  string key = 2;
+  string sub_key = 3;
+}
+
+message AccountStatProto {
+  AccountStatKeyProto key = 1;
+  optional int64 count = 2;
+  optional bool complete = 3;
+  string updated_at = 4;
+  uint64 sequence = 5;
+}
+
+message AccountStatWriteEntryProto {
+  AccountStatKeyProto key = 1;
+  optional int64 count = 2;
+  optional bool complete = 3;
+}
+
+message AccountStatsLeaseInfoProto {
+  string holder = 1;
+  uint64 fence = 2;
+  string acquired_at = 3;
+  string expires_at = 4;
+}
+
+message AccountStatsAcquireRequest {
+  string puid = 1;
+  repeated string domains = 2;
+}
+
+message AccountStatsAcquireResponse {
+  AccountStatsAcquireOutcomeProto outcome = 1;
+  string puid = 2;
+  string namespace = 3;
+  string lease_token = 4;
+  uint64 fence = 5;
+  string expires_at = 6;
+  repeated AccountStatProto rows = 7;
+  string next_cursor = 8;
+  AccountStatsLeaseInfoProto current_holder = 9;
+}
+
+message AccountStatsReadRequest {
+  string lease_token = 1;
+  string cursor = 2;
+  repeated string domains = 3;
+}
+
+message AccountStatsReadResponse {
+  repeated AccountStatProto rows = 1;
+  string next_cursor = 2;
+}
+
+message AccountStatsWriteRequest {
+  string lease_token = 1;
+  uint64 sequence = 2;
+  repeated AccountStatWriteEntryProto entries = 3;
+}
+
+message AccountStatsWriteResponse {
+  AccountStatsWriteOutcomeProto outcome = 1;
+  uint64 applied_sequence = 2;
+  uint32 applied_count = 3;
+  string expires_at = 4;
+}
+
+message AccountStatsReleaseRequest {
+  string lease_token = 1;
+}
+
+message AccountStatsReleaseResponse {
+  AccountStatsReleaseOutcomeProto outcome = 1;
+  string puid = 2;
+}

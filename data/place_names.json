@@ -1,0 +1,1829 @@
+{
+"about": "Made by emulator_out/swarm5/discover/names.py from the game's own files: what each kind of place is called and by which forms (DR_CombatPoi states 6 and 60).",
+"kinds": {
+"AbandonedMine": {
+"display": "Mine",
+"filters": [
+"SZ"
+],
+"radius": 3044
+},
+"Asistencia": {
+"display": "Asistencia",
+"filters": [
+"SZ",
+"Inverted_SZ"
+],
+"radius": 2814
+},
+"Battlefield": {
+"display": "Martyr's Last Stand",
+"filters": [],
+"radius": 10689
+},
+"Boomtown": {
+"display": "Blackwell",
+"filters": [],
+"radius": 7384
+},
+"Chalet": {
+"display": "Chalet",
+"filters": [
+"SZ",
+"LN_DisplayName",
+"DisplayName_LN"
+],
+"radius": 1916
+},
+"CoastalBattery": {
+"display": "Battery",
+"filters": [
+"SZ",
+"LN_DisplayName"
+],
+"radius": 3203
+},
+"Distillery": {
+"display": "Lost Isle Distillery",
+"filters": [],
+"radius": 6298
+},
+"Farmhouse": {
+"display": "Farmhouse",
+"filters": [
+"LN_DisplayName"
+],
+"radius": 2695
+},
+"FishingHut": {
+"display": "Fishing Hut",
+"filters": [
+"SZ"
+],
+"radius": 2950
+},
+"FishingOutfitter": {
+"display": "Fishing Outfitter",
+"filters": [
+"SZ",
+"LN_DisplayName"
+],
+"radius": 2276
+},
+"FishingVillage": {
+"display": "Yu Hoi Chuen",
+"filters": [],
+"radius": 6438
+},
+"FlouringMill": {
+"display": "Flouring Mill",
+"filters": [
+"SZ",
+"LN_DisplayName"
+],
+"radius": 2226
+},
+"GhostTown": {
+"display": "Loma Dorada",
+"filters": [],
+"radius": 7023
+},
+"GrainElevator": {
+"display": "Grain Elevator",
+"filters": [
+"SZ",
+"LN_DisplayName"
+],
+"radius": 2460
+},
+"Hacienda": {
+"display": "Hacienda Montevino",
+"filters": [],
+"radius": 6341
+},
+"HillTown": {
+"display": "Yellow Pine",
+"filters": [],
+"radius": 7282
+},
+"Hospital": {
+"display": "Hospital",
+"filters": [
+"SZ"
+],
+"radius": 1784
+},
+"Hotel": {
+"display": "Hotel",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 2488
+},
+"LightStation": {
+"display": "Point Delgado",
+"filters": [],
+"radius": 8345
+},
+"Lighthouse": {
+"display": "Lighthouse",
+"filters": [
+"SZ"
+],
+"radius": 2948
+},
+"LumberYard": {
+"display": "Frontier Lumber Co.",
+"filters": [],
+"radius": 6110
+},
+"MachineShop": {
+"display": "Machine Shop",
+"filters": [
+"MachineShop",
+"ApostropheS_DisplayName_FN",
+"ApostropheS_DisplayName_LN",
+"ApostropheS_DisplayName_NN",
+"SZ"
+],
+"radius": 3050
+},
+"Mansion": {
+"display": "Mansion",
+"filters": [
+"Mansion",
+"LN_DisplayName"
+],
+"radius": 2790
+},
+"MilitaryFort": {
+"display": "Fortress Sangre",
+"filters": [],
+"radius": 9781
+},
+"MiningComplex": {
+"display": "Grand Dominion Mine",
+"filters": [],
+"radius": 10802
+},
+"Mission": {
+"display": "Misión de Isla Solitaria",
+"filters": [],
+"radius": 6417
+},
+"MonumentWorks": {
+"display": "Monument Works",
+"filters": [
+"MonumentWorks",
+"LN_DisplayName"
+],
+"radius": 3164
+},
+"Observatory": {
+"display": "Summit Observatory",
+"filters": [],
+"radius": 6111
+},
+"OilWorks": {
+"display": "Apex Oil Works",
+"filters": [],
+"radius": 10605
+},
+"PortTown": {
+"display": "Wright's Landing",
+"filters": [],
+"radius": 11100
+},
+"PoultryHouse": {
+"display": "Poultry House",
+"filters": [
+"SZ"
+],
+"radius": 2183
+},
+"Presidio": {
+"display": "Presidio del Pacífico",
+"filters": [],
+"radius": 5438
+},
+"PrimitiveCaveCamp": {
+"display": "Cave Camp",
+"filters": [],
+"radius": 3130
+},
+"PrimitiveFishingCamp": {
+"display": "Fishing Camp",
+"filters": [],
+"radius": 2897
+},
+"PrimitiveFort": {
+"display": "Fort Grizzly",
+"filters": [],
+"radius": 4559
+},
+"PrimitiveMiningCamp": {
+"display": "Mining Camp",
+"filters": [],
+"radius": 2568
+},
+"PrimitiveTrainingCamp": {
+"display": "Training Camp",
+"filters": [],
+"radius": 2757
+},
+"PrimitiveTrapperCamp": {
+"display": "Trapper Camp",
+"filters": [],
+"radius": 2070
+},
+"Prison": {
+"display": "Dread Rock",
+"filters": [],
+"radius": 10489
+},
+"Quarry": {
+"display": "Marchetti Quarry",
+"filters": [],
+"radius": 7032
+},
+"RailYard": {
+"display": "Rattlesnake Junction",
+"filters": [],
+"radius": 6697
+},
+"RailwayOffice": {
+"display": "Railway Office",
+"filters": [
+"SZ"
+],
+"radius": 2468
+},
+"Resort": {
+"display": "Bellavista Resort",
+"filters": [],
+"radius": 8932
+},
+"Shipyard": {
+"display": "Empire Shipyard",
+"filters": [],
+"radius": 10266
+},
+"SpanishCasa": {
+"display": "Casa",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 2246
+},
+"SpanishDepot": {
+"display": "Depot",
+"filters": [
+"SZ"
+],
+"radius": 3010
+},
+"SpanishVillage": {
+"display": "Alta Mesa",
+"filters": [],
+"radius": 7072
+},
+"WesternTown": {
+"display": "McCarthy",
+"filters": [],
+"radius": 5973
+},
+"Barn": {
+"display": "Barn",
+"filters": [
+"ApostropheS_DisplayName_LN",
+"SZ"
+],
+"radius": 1009
+},
+"CaveA": {
+"display": "Cave",
+"filters": [
+"SZ"
+],
+"radius": 1397
+},
+"ConstructionHouseA": {
+"display": "Construction Site",
+"filters": [
+"SZ"
+],
+"radius": 1816
+},
+"CottageA": {
+"display": "Cottage",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 999
+},
+"CottageB": {
+"display": "Cottage",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 598
+},
+"CottageC": {
+"display": "Cottage",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 553
+},
+"Firehouse": {
+"display": "Firehouse",
+"filters": [
+"SZ"
+],
+"radius": 860
+},
+"FishingHovel": {
+"display": "Fishing Dock",
+"filters": [
+"SZ",
+"ApostropheS_DisplayName_NN",
+"ApostropheS_DisplayName_FN"
+],
+"radius": 2079
+},
+"GeneralStore": {
+"display": "General Store",
+"filters": [
+"SZ",
+"ApostropheS_DisplayName_FN",
+"ApostropheS_DisplayName_LN",
+"ApostropheS_DisplayName_NN"
+],
+"radius": 1289
+},
+"GraveyardA": {
+"display": "Graveyard",
+"filters": [
+"SZ"
+],
+"radius": 1210
+},
+"GraveyardB": {
+"display": "Graveyard",
+"filters": [
+"SZ"
+],
+"radius": 2143
+},
+"LookoutTower": {
+"display": "Watchtower",
+"filters": [
+"SZ"
+],
+"radius": 938
+},
+"Manor": {
+"display": "Manor",
+"filters": [
+"LN_DisplayName"
+],
+"radius": 1726
+},
+"MilitaryTower": {
+"display": "Atalaya",
+"filters": [
+"SZ"
+],
+"radius": 1176
+},
+"MoonshineShack": {
+"display": "Moonshine Shack",
+"filters": [
+"ApostropheS_DisplayName_NN",
+"ApostropheS_DisplayName_LN",
+"ApostropheS_DisplayName_FN"
+],
+"radius": 1149
+},
+"OilWell": {
+"display": "Oil Well",
+"filters": [
+"SZ"
+],
+"radius": 1869
+},
+"PostOffice": {
+"display": "Post Office",
+"filters": [
+"SZ"
+],
+"radius": 1402
+},
+"PrimitiveCantine": {
+"display": "Cantine",
+"filters": [],
+"radius": 1781
+},
+"PrimitiveChalet": {
+"display": "Longhouse",
+"filters": [],
+"radius": 1603
+},
+"PrimitiveDockA": {
+"display": "Dock",
+"filters": [],
+"radius": 2442
+},
+"PrimitiveFishingCabin": {
+"display": "Fishing Cabin",
+"filters": [],
+"radius": 1750
+},
+"PrimitiveHouseA": {
+"display": "Hunting Cabin",
+"filters": [],
+"radius": 1305
+},
+"PrimitiveHouseB": {
+"display": "Hunting Cabin",
+"filters": [],
+"radius": 1080
+},
+"PrimitiveLandingA": {
+"display": "Boat Landing",
+"filters": [],
+"radius": 2560
+},
+"PrimitiveLongHouseA": {
+"display": "Longhouse",
+"filters": [],
+"radius": 2048
+},
+"Saloon": {
+"display": "Saloon",
+"filters": [
+"ApostropheS_DisplayName_FN",
+"ApostropheS_DisplayName_LN",
+"ApostropheS_DisplayName_NN",
+"ApostropheS_FN",
+"ApostropheS_LN",
+"ApostropheS_NN"
+],
+"radius": 1121
+},
+"ShipwreckA": {
+"display": "Shipwreck",
+"filters": [
+"Shipwreck"
+],
+"radius": 2682
+},
+"ShipwreckB": {
+"display": "Shipwreck",
+"filters": [
+"Shipwreck"
+],
+"radius": 2267
+},
+"ShipwreckC": {
+"display": "Shipwreck",
+"filters": [
+"Shipwreck"
+],
+"radius": 2101
+},
+"SpanishCantina": {
+"display": "Cantina",
+"filters": [
+"Inverted_SZ",
+"ApostropheS_DisplayName_FN",
+"ApostropheS_DisplayName_LN",
+"ApostropheS_DisplayName_NN",
+"ApostropheS_FN",
+"ApostropheS_LN",
+"ApostropheS_NN"
+],
+"radius": 1248
+},
+"SpanishChapel": {
+"display": "Capilla",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 1646
+},
+"SpanishHouseA": {
+"display": "Casa",
+"filters": [
+"DisplayName_LN"
+],
+"radius": 1347
+},
+"SpanishHouseB": {
+"display": "Casa",
+"filters": [
+"DisplayName_LN"
+],
+"radius": 1645
+},
+"SpanishHouseC": {
+"display": "Casa",
+"filters": [
+"DisplayName_LN"
+],
+"radius": 1637
+},
+"SpanishJail": {
+"display": "Cárcel",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 1395
+},
+"SpanishRuinsA": {
+"display": "Ruinas",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 2408
+},
+"SpanishRuinsB": {
+"display": "Ruinas",
+"filters": [
+"Inverted_SZ"
+],
+"radius": 2254
+},
+"Stable": {
+"display": "Horse Shed",
+"filters": [
+"SZ"
+],
+"radius": 1144
+},
+"Stockpile": {
+"display": "Stockpile",
+"filters": [
+"SZ"
+],
+"radius": 1760
+},
+"TrainStationA": {
+"display": "Station",
+"filters": [
+"SZ"
+],
+"radius": 2140
+},
+"WesternChapel": {
+"display": "Chapel",
+"filters": [
+"SZ"
+],
+"radius": 1221
+},
+"WesternHouseA": {
+"display": "House",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 962
+},
+"WesternHouseB": {
+"display": "House",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 1015
+},
+"WesternHouseC": {
+"display": "House",
+"filters": [
+"House"
+],
+"radius": 1534
+},
+"WesternHouseD": {
+"display": "House",
+"filters": [
+"House",
+"LN_DisplayName"
+],
+"radius": 1066
+},
+"WesternJail": {
+"display": "Jail",
+"filters": [
+"SZ"
+],
+"radius": 991
+},
+"Outpost_Armor": {
+"display": "Outpost",
+"filters": [],
+"radius": 1805
+},
+"Outpost_Food": {
+"display": "Santiago's",
+"filters": [],
+"always": true,
+"radius": 1369
+},
+"Outpost_General": {
+"display": "Outpost",
+"filters": [],
+"radius": 1633
+},
+"Outpost_Horse": {
+"display": "Stables",
+"filters": [],
+"radius": 2044
+},
+"Outpost_Prospector": {
+"display": "Outpost",
+"filters": [],
+"radius": 2212
+},
+"Outpost_Weapons": {
+"display": "Outpost",
+"filters": [],
+"radius": 1789
+},
+"Outpost_Woodworking": {
+"display": "Outpost",
+"filters": [],
+"radius": 2229
+}
+},
+"forms": [
+{
+"form": "{FirstName}'s",
+"filters": [
+"ApostropheS_FN"
+]
+},
+{
+"form": "{LastName}'s",
+"filters": [
+"ApostropheS_LN"
+]
+},
+{
+"form": "{Nickname}'s",
+"filters": [
+"ApostropheS_NN"
+]
+},
+{
+"form": "{DisplayName} {LastName}",
+"filters": [
+"DisplayName_LN"
+]
+},
+{
+"form": "{LastName} Granite",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{Subzone} Granite",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{EnemyGroup} Hideout",
+"filters": [
+"House"
+]
+},
+{
+"form": "{LastName} Homestead",
+"filters": [
+"House"
+]
+},
+{
+"form": "{Nickname}'s Drop House",
+"filters": [
+"House"
+]
+},
+{
+"form": "{Nickname}'s Stash House",
+"filters": [
+"House"
+]
+},
+{
+"form": "{LastName} Ironworks",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{Subzone} Ironworks",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{LastName} {DisplayName}",
+"filters": [
+"LN_DisplayName"
+]
+},
+{
+"form": "{LastName} Estate",
+"filters": [
+"Mansion"
+]
+},
+{
+"form": "{Subzone} Machine Works",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{LastName} Machinery",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{Subzone} Machinery",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "Dutfield Mansion",
+"filters": [
+"Mansion"
+]
+},
+{
+"form": "Hernandez Mansion",
+"filters": [
+"Mansion"
+]
+},
+{
+"form": "Wellington Mansion",
+"filters": [
+"Mansion"
+]
+},
+{
+"form": "Ziegler Mansion",
+"filters": [
+"Mansion"
+]
+},
+{
+"form": "{LastName} Marble",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{Subzone} Marble",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{LastName} Metalworks",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{Subzone} Metalworks",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{FirstName}'s {DisplayName}",
+"filters": [
+"ApostropheS_DisplayName_FN"
+]
+},
+{
+"form": "{LastName}'s {DisplayName}",
+"filters": [
+"ApostropheS_DisplayName_LN"
+]
+},
+{
+"form": "{Nickname}'s {DisplayName}",
+"filters": [
+"ApostropheS_DisplayName_NN"
+]
+},
+{
+"form": "{EnemyGroup} {DisplayName}",
+"filters": [
+"EG"
+]
+},
+{
+"form": "{Subzone} {DisplayName}",
+"filters": [
+"SZ"
+]
+},
+{
+"form": "{Zone} {DisplayName}",
+"filters": [
+"Z"
+]
+},
+{
+"form": "{LastName} Quarry Works",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{Subzone} Quarry Works",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{DisplayName} {Subzone}",
+"filters": [
+"Inverted_SZ"
+]
+},
+{
+"form": "Easy Wind",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "Always Lucky",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "High Time",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "Kaze-maru",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "Mule of the Sea",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "Pride of the Pacific",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. All For Naught",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Bastion",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Calypso",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Divided Sky",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Frozen Heart",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Golden Lantern",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Hammerhead",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Harrowing Gale",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Journey's End",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Last Resort",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Lusty",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Minnow",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Morning Glory",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. No Mercy",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Parts Unknown",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Piper's Gate",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Prometheus",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Purgatory",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Pyrrhic Victory",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Regretful",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Rude Boy",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Still Water",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Titan",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Triumphant",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Untouchable",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "S.S. Yawning Frog",
+"filters": [
+"Shipwreck"
+]
+},
+{
+"form": "{LastName} Stone Works",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{Subzone} Stone Works",
+"filters": [
+"MonumentWorks"
+]
+},
+{
+"form": "{Nickname}'s Workshop",
+"filters": [
+"MachineShop"
+]
+},
+{
+"form": "{Subzone} Workshop",
+"filters": [
+"MachineShop"
+]
+}
+],
+"first": [
+"Ash",
+"Charlie",
+"Dakota",
+"Francis",
+"Jean",
+"Jesse",
+"Jody",
+"Kit",
+"Marion",
+"Pat",
+"Ridley",
+"Robin",
+"Rowan",
+"Sammy",
+"Shea",
+"Sky",
+"Winter",
+"Akira",
+"Albert",
+"Alexander",
+"Alvin",
+"André",
+"Andrew",
+"Anthony",
+"Antonio",
+"Archie",
+"Arthur",
+"Arturo",
+"Augustin",
+"Bart",
+"Ben",
+"Benjamin",
+"Bernard",
+"Bernardo",
+"Bert",
+"Bob",
+"Calvin",
+"Carl",
+"Cecil",
+"Cesar",
+"Charles",
+"Chester",
+"Clarence",
+"Claude",
+"Clifford",
+"Clyde",
+"Dan",
+"Daniel",
+"Dave",
+"David",
+"Donald",
+"Earl",
+"Ed",
+"Eddie",
+"Edgar",
+"Edward",
+"Edwin",
+"Elmer",
+"Emmanuel",
+"Emmett",
+"Enrique",
+"Ernest",
+"Ernst",
+"Eugene",
+"Ferdinand",
+"Fernando",
+"Floyd",
+"Francisco",
+"Frank",
+"Fred",
+"Friedrich",
+"Fritz",
+"George",
+"Gilbert",
+"Glenn",
+"Grover",
+"Guillermo",
+"Gustavo",
+"Guy",
+"Hans",
+"Harold",
+"Harry",
+"Haruto",
+"Harvey",
+"Hector",
+"Heinrich",
+"Helmut",
+"Henri",
+"Henry",
+"Herbert",
+"Herman",
+"Hermann",
+"Hiroshi",
+"Homer",
+"Horace",
+"Howard",
+"Hubert",
+"Hugh",
+"Ichiro",
+"Ignacio",
+"Isaac",
+"Jack",
+"Jacob",
+"James",
+"Jim",
+"Jiro",
+"Joaquin",
+"Joe",
+"Johann",
+"John",
+"Johnnie",
+"Jose",
+"Joseph",
+"Juan",
+"Julius",
+"Karl",
+"Kazuo",
+"Kenneth",
+"Kenshin",
+"Kiyoshi",
+"Klaus",
+"Koji",
+"Kurt",
+"Lawrence",
+"Leo",
+"Leon",
+"Leonard",
+"Leonardo",
+"Leroy",
+"Lester",
+"Lewis",
+"Lloyd",
+"Louis",
+"Ludwig",
+"Luis",
+"Luther",
+"Martin",
+"Marvin",
+"Masao",
+"Matthew",
+"Maurice",
+"Max",
+"Melvin",
+"Michael",
+"Miguel",
+"Milton",
+"Morris",
+"Nathan",
+"Nicholas",
+"Noboru",
+"Norman",
+"Oliver",
+"Oscar",
+"Otis",
+"Otto",
+"Patrick",
+"Paul",
+"Percy",
+"Peter",
+"Philip",
+"Philippe",
+"Pierre",
+"Ralph",
+"Raymond",
+"Raymundo",
+"Richard",
+"Robert",
+"Roy",
+"Rudolf",
+"Rufus",
+"Russell",
+"Ryo",
+"Saburo",
+"Salvador",
+"Samuel",
+"Santiago",
+"Satoshi",
+"Shigeru",
+"Shin",
+"Stanley",
+"Stephen",
+"Takeshi",
+"Theodore",
+"Thomas",
+"Tom",
+"Toshio",
+"Vernon",
+"Victor",
+"Vincente",
+"Virgil",
+"Wallace",
+"Walter",
+"Warren",
+"Wesley",
+"Wilbur",
+"Wilhelm",
+"Will",
+"Willard",
+"William",
+"Willie",
+"Willis",
+"Yukio",
+"Yutaka",
+"Ada",
+"Addie",
+"Agnes",
+"Agustina",
+"Aki",
+"Alice",
+"Alma",
+"Amanda",
+"Amelia",
+"Ana Maria",
+"Ann",
+"Anna",
+"Anne",
+"Annie",
+"Baba",
+"Beatrice",
+"Beatriz",
+"Bernice",
+"Bertha",
+"Bessie",
+"Beulah",
+"Blanche",
+"Carmen",
+"Caroline",
+"Carrie",
+"Catalina",
+"Catherine",
+"Charlotte",
+"Chiki",
+"Clara",
+"Colette",
+"Constanza",
+"Cora",
+"Daisy",
+"Della",
+"Dora",
+"Dorothy",
+"Edith",
+"Edna",
+"Effie",
+"Eleanor",
+"Elizabeth",
+"Ella",
+"Ellen",
+"Elsie",
+"Elvira",
+"Emily",
+"Emma",
+"Estelle",
+"Esther",
+"Ethel",
+"Etta",
+"Eva",
+"Evelyn",
+"Fannie",
+"Flora",
+"Florence",
+"Francisca",
+"Fuku",
+"Georgia",
+"Gertrude",
+"Gladys",
+"Grace",
+"Hana",
+"Harriet",
+"Hatsu",
+"Hattie",
+"Hazel",
+"Helen",
+"Henrietta",
+"Hilda",
+"Hime",
+"Ida",
+"Ima",
+"Inés",
+"Inez",
+"Irene",
+"Iva",
+"Jane",
+"Jennie",
+"Josephine",
+"Juana",
+"Julia",
+"Katherine",
+"Kathryn",
+"Katie",
+"Kiku",
+"Kin",
+"Kitsu",
+"Laura",
+"Lela",
+"Lena",
+"Leona",
+"Leonor",
+"Lillian",
+"Lillie",
+"Lizzie",
+"Lola",
+"Loretta",
+"Lottie",
+"Louise",
+"Lucille",
+"Lucy",
+"Lula",
+"Lydia",
+"Mabel",
+"Mae",
+"Maggie",
+"Magi",
+"Mamie",
+"Manuela",
+"Margaret",
+"Margarita",
+"Marguerite",
+"María",
+"Marie",
+"Martha",
+"Mary",
+"Matsu",
+"Mattie",
+"Maud",
+"Maude",
+"May",
+"Mencía",
+"Mildred",
+"Minnie",
+"Mollie",
+"Myrtle",
+"Nancy",
+"Nannie",
+"Nellie",
+"Nettie",
+"Nina",
+"Nora",
+"Olive",
+"Ora",
+"Pauline",
+"Pearl",
+"Rachel",
+"Rebecca",
+"Rosa",
+"Rose",
+"Rosie",
+"Ruby",
+"Ruth",
+"Sadie",
+"Sallie",
+"Sarah",
+"Sen",
+"Stella",
+"Susan",
+"Susie",
+"Teresa",
+"Theresa",
+"Vera",
+"Viola",
+"Virginia",
+"Ynes",
+"Ysabel"
+],
+"last": [
+"Aguilar",
+"Aguirre",
+"Allen",
+"Anderson",
+"Angelica",
+"Ashdown",
+"Ayla",
+"Bagley",
+"Baker",
+"Barrera",
+"Becker",
+"Beechworth",
+"Beltran",
+"Bennett",
+"Bernal",
+"Bethelbert",
+"Bianchi",
+"Bicker",
+"Blair",
+"Blakewell",
+"Bravo",
+"Brown",
+"Byrne",
+"Canning",
+"Cano",
+"Cardenas",
+"Carrillo",
+"Carter",
+"Caruso",
+"Castaneda",
+"Castro",
+"Chambers",
+"Chen",
+"Clark",
+"Clarke",
+"Colombo",
+"Conti",
+"Cook",
+"Cooper",
+"Costa",
+"D'Angelo",
+"Davies",
+"Davis",
+"de Boer",
+"de Leon",
+"de Luca",
+"de Vries",
+"Doherty",
+"Doyle",
+"Dubois",
+"Edwards",
+"Elmstone",
+"Esposito",
+"Evans",
+"Ferrara",
+"Fischer",
+"Fontana",
+"Fraser",
+"Gagnon",
+"Gallagher",
+"Gallo",
+"García",
+"Giordano",
+"Godwin",
+"Green",
+"Griffith",
+"Griffiths",
+"Hall",
+"Harris",
+"Harrison",
+"Hayashi",
+"Hayward",
+"Hendriks",
+"Hernandez",
+"Hill",
+"Hogwood",
+"Huang",
+"Hughes",
+"Inoue",
+"Ito",
+"Jackson",
+"James",
+"Jansen",
+"Johnson",
+"Jones",
+"Kelly",
+"Kennedy",
+"Kimura",
+"King",
+"Kobayashi",
+"Koning",
+"Kramer",
+"Laurent",
+"Lee",
+"Lewis",
+"Li",
+"Lin",
+"Liu",
+"Lombardi",
+"Longo",
+"Lopez",
+"Lynch",
+"MacDonald",
+"MacKenzie",
+"Makino",
+"Mancini",
+"Marino",
+"Marquez",
+"Martin",
+"Martini",
+"Meyer",
+"Mitchell",
+"Miura",
+"Moreau",
+"Moretti",
+"Morgan",
+"Morris",
+"Mulder",
+"Müller",
+"Murphy",
+"Murray",
+"Nakamura",
+"Navarro",
+"Norris",
+"Oba",
+"O'Brien",
+"O'Connor",
+"O'Neill",
+"O'Reilly",
+"O'Sullivan",
+"Parker",
+"Peters",
+"Philbert",
+"Phillips",
+"Prescott",
+"Price",
+"Quinn",
+"Ramos",
+"Reid",
+"Ricci",
+"Rios",
+"Rizzo",
+"Roberts",
+"Robinson",
+"Robles",
+"Romano",
+"Ross",
+"Rossi",
+"Russo",
+"Ryan",
+"Sala",
+"Sandoval",
+"Sasaki",
+"Sato",
+"Schmidt",
+"Schneider",
+"Schulz",
+"Shaw",
+"Shimizu",
+"Smith",
+"Sun",
+"Suzuki",
+"Takahashi",
+"Tanaka",
+"Taylor",
+"Thompson",
+"Tremblay",
+"Turner",
+"van der Meer",
+"Villa",
+"Wagner",
+"Wakefield",
+"Walker",
+"Walsh",
+"Wang",
+"Ward",
+"Watanabe",
+"Watson",
+"Weber",
+"Whipple",
+"White",
+"Whittock",
+"Williams",
+"Wilson",
+"Wood",
+"Wu",
+"Xu",
+"Yamada",
+"Yamamoto",
+"Yang",
+"Young",
+"Zhang",
+"Zhao",
+"Zhou"
+],
+"nick": [
+"Ace",
+"Angel",
+"Arrow",
+"Badger",
+"Beto",
+"Billy",
+"Blaze",
+"Blood",
+"Blue",
+"Bones",
+"Bourbon",
+"Bronco",
+"Bubba",
+"Buck",
+"Bugsy",
+"Cal",
+"Chepe",
+"Chief",
+"Chilly",
+"Choo Choo",
+"Cinnamon",
+"Colorado",
+"Cookie",
+"Coyote",
+"Curly",
+"Dane",
+"Dee",
+"Dee Dee",
+"Deepwater",
+"Diablo",
+"Diamond",
+"Doc",
+"Dusty",
+"Dutch",
+"Eagle-Eye",
+"Fingers",
+"Foxie",
+"Frenchie",
+"Gale",
+"Gambler",
+"Ghost",
+"Gold",
+"Goldie",
+"Goldtooth",
+"Gringo",
+"Grit",
+"Gritty",
+"Grizzly",
+"Grumpy",
+"Gunner",
+"Hammer",
+"Happy",
+"Hawk-Eye",
+"Haystack",
+"Highland",
+"Hightower",
+"Hitch",
+"Hollow",
+"Hook",
+"Hoppy",
+"Hops",
+"Indigo",
+"Inferno",
+"Irish",
+"Ironclad",
+"Irongut",
+"Ironside",
+"Ivy",
+"Jackrabbit",
+"Jade",
+"Jester",
+"Joey",
+"Joker",
+"Jubilee",
+"Judge",
+"Keystone",
+"Killer",
+"Klamath",
+"Kodiak",
+"Lalo",
+"Leather",
+"Lefty",
+"Legend",
+"Lightfoot",
+"Lobo",
+"Lone Star",
+"Longshot",
+"Lucho",
+"Lucky",
+"Lynx",
+"Maestro",
+"Magic",
+"Maverick",
+"Meadow",
+"Mesa",
+"Micky",
+"Mo",
+"Modoc",
+"Mojave",
+"Mole",
+"Moon",
+"Moonshine",
+"Moose",
+"Mountain",
+"Mouse",
+"Mousie",
+"Mustang",
+"Nacho",
+"Nevada",
+"Nickel",
+"Nightshade",
+"Noble",
+"Nomad",
+"Oak",
+"Oasis",
+"Omega",
+"One Eye",
+"Onyx",
+"Opal",
+"Orion",
+"Outback",
+"Outlaw",
+"Packrat",
+"Pancho",
+"Pepper",
+"Pinky",
+"Pinto",
+"Poppy",
+"Prarie",
+"Pumpkin",
+"Purple",
+"Quick",
+"Quickdraw",
+"Rainy",
+"Ranger",
+"Ray Ray",
+"Rebel",
+"Red",
+"Redwood",
+"Ricky",
+"Righty",
+"River",
+"Rusty",
+"Sage",
+"Salty",
+"Santa",
+"Scout",
+"Shorty",
+"Sierra",
+"Silver",
+"Skeeter",
+"Skinny",
+"Sleepy",
+"Slowpoke",
+"Snake",
+"Southpaw",
+"Speedy",
+"Spicy",
+"Stone",
+"Strawberry",
+"Sundance",
+"Sunrise",
+"Swede",
+"Sweetness",
+"Tex",
+"The Kid",
+"Thorny",
+"Timber",
+"Tipsy",
+"Trailblazer",
+"Valentine",
+"West",
+"Whiskey",
+"Wolf",
+"Wrangler",
+"Yankee"
+],
+"groups": [
+"Outlander",
+"Los Desperado",
+"Syndicate",
+"Legión Sangre"
+]
+}
