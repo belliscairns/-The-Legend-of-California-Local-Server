@@ -1,6 +1,7 @@
 # The Legend of California: local server
 
 Play your own copy of **The Legend of California Playtest** on your own PC, by yourself.
+
 (The only reason the .exe it patched and needs replacing is to add our local sever entry on the community server list.)
 
 The game only came with the player's half: it has no server you can run. This is that missing server, written in Python.
@@ -12,14 +13,13 @@ IT'S UNFINISHED WITH A LOT OF BUGS HOWEVER, THE GAME IS FULLY PLAYABLE
 - **Joined from the game's own menu**, under **Play, Community, Local**.
 - **Your character is saved** on your PC.
 
-> A fan project, still being built, and not connected to the game's makers. The game itself are not in this repository.
+>This is an unofficial fan project, not affiliated with or endorsed by Kintsugiyama. It does not represent the real game or its servers, and it is provided "as is", with no warranty: use it at your own risk.
 
 ## What you need
 
 | The game, playtest version 0.1.25612 
 | The changed `AltaClient-Win64-Test.exe` in alta-local-server\patched exe 
-| [Python](https://www.python.org/downloads/) 3.12 or newer 
-| Internet, once | Only to setup can fetch the Python packages. 
+| [Python](https://www.python.org/downloads/) 3.12 or newer
 
 ## Set up (once)
 
