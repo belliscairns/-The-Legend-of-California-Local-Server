@@ -9,7 +9,7 @@ It's reversed from the games code using Ghidra with Claude & the Wiki
 
 IT'S UNFINISHED WITH A LOT OF BUGS HOWEVER, THE GAME IS FULLY PLAYABLE
 
-I ENDORSE ANYONE TO CONTINUE THIS BIG PROJECT AS I'M STOPPING HERE WITH A LOT OF THE GROUNDWORK DONE
+This python server also doubles as an MCP 
 
 - **Only on your PC.** It talks to `127.0.0.1` and sends nothing to the internet.
 - **Joined from the game's own menu**, under **Play, Community, Local**.
@@ -22,6 +22,12 @@ I ENDORSE ANYONE TO CONTINUE THIS BIG PROJECT AS I'M STOPPING HERE WITH A LOT OF
 | The game, playtest version 0.1.25612 
 | The changed `AltaClient-Win64-Test.exe` in alta-local-server\patched exe 
 | [Python](https://www.python.org/downloads/) 3.12 or newer
+
+## Use it with Claude (optional)
+
+The server has a built-in MCP server, so Claude can run chat commands and read the log to help you find problems while you play. It only accepts connections from your own PC, but anything Claude reads is sent to Anthropic. Start `run_server.bat`, then run this once in the server folder:
+
+`claude mcp add --transport http alta-local-server http://127.0.0.1:5110/mcp`
 
 ## Set up (once)
 
